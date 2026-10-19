@@ -25,6 +25,31 @@ namespace {
 bool moved_this_turn = false;
 bool cast_exclusive_this_turn = false;
 
+// Snapshot of what we can see, filled by refresh_vision() (defined with the
+// camp code below) at the start of each turn and after every move.
+struct seen_camp {
+    const cambc::camp* camp;
+    vec2 position;
+    float health;
+    bool awake;
+    int group; // index into camp_targets(), or -1
+};
+
+struct seen_ally {
+    vec2 position;
+    float strength, focus, health;
+};
+
+struct turn_state {
+    cambc::bitboard visible;
+    std::vector<cambc::camp> camps;
+    std::vector<seen_camp> live_camps;
+    std::vector<cambc::champion> allies; // includes self
+    std::vector<seen_ally> live_allies;
+    std::vector<signed char> takeable;   // per group, -1 = not computed yet
+} turn;
+void refresh_vision();
+
 // Run one engine action; a rejected action is logged and skipped instead of
 // throwing out of play_turn and forfeiting the rest of the turn.
 template <class F>
@@ -85,7 +110,10 @@ bool move_towards_closest(cambc::bitboard goals) {
 
         moved = step != me.position() && attempt([&] { return me.move_absolute(step); });
     }
-    moved_this_turn |= moved;
+    if (moved) {
+        moved_this_turn = true;
+        refresh_vision(); // new position, new vision
+    }
     return moved;
 }
 
@@ -141,21 +169,31 @@ shard_path path_for(stat s) {
     }
 }
 
-// Build order taken from the team that beat us in every ladder match:
-// Monster emblem (+10% camp damage), Jungle emblem of our stat and a Jungle
-// emblem of health (-30% camp damage taken), then Power shards forever.
+// One Monster emblem (+10% camp damage) for early farming, then Power shards
+// of our main stat forever (an emblem's worth of Power counts as 6 shards).
+// v2 also bought two Jungle emblems, which only reduce camp damage; across 20
+// ladder games the champions killing us were stacking 10-12 Power emblems.
 cambc::item_type next_purchase(stat s, const cambc::enum_map<cambc::item_type>& owned) {
     const auto path = path_for(s);
     if (owned[path.monster_emblem] == 0) return path.monster_shard;
-    if (owned[path.jungle_emblem] == 0) return path.jungle_shard;
-    if (s != stat::health && owned[cambc::item_type::jungle_emblem_of_health] == 0)
-        return cambc::item_type::jungle_shard_of_health;
     return path.power_shard;
 }
 
 void buy_items() {
     auto& me = cambc::self();
     const auto s = primary_stat(me.champion_name());
+
+    // Carry one altar lock (10 gold) once the first emblem is done, to cancel
+    // enemy tributes. Consumables can only be bought on spawn or while dead.
+    const auto path = path_for(s);
+    attempt([&] {
+        if (me.item_count()[path.monster_emblem] == 0) return false;
+        if (me.consumables()[cambc::consumable_type::altar_lock].count() > 0) return false;
+        if (!me.can_buy(cambc::consumable_type::altar_lock)) return false;
+        me.buy(cambc::consumable_type::altar_lock);
+        return true;
+    });
+
     for (int i = 0; i < 40; ++i) {
         const auto item = next_purchase(s, me.item_count());
         if (me.gold_count() < item.cost() || !me.can_buy(item)) return;
@@ -208,7 +246,7 @@ bool try_damage_ability_on(const Target& target) {
 // targeting ourselves is engine error 30).
 bool try_heal_support() {
     auto& me = cambc::self();
-    const auto allies = cambc::vision::champions(team::ally);
+    const auto& allies = turn.allies;
 
     for (auto& ability : me.abilities()) {
         if (!ability.is_heal() || !ability.can_target_allies() || !castable(ability)) continue;
@@ -325,6 +363,7 @@ struct camp_target {
     bool monolith;
     float health, strength; // summed over the group's camps, design values
     int champions_needed;
+    std::vector<vec2> spawn_list; // spawns.positions(), computed once
 };
 
 // Rough fight model: each monster hits its own nearest champion, so incoming
@@ -366,48 +405,101 @@ const std::vector<camp_target>& camp_targets() {
                 health += stats.health;
                 strength += stats.strength;
             }
-            result.push_back({ group, group.spawn_tiles(), group.gem_value(), monolith,
-                               health, strength, estimate_needed(health, strength) });
+            const auto spawns = group.spawn_tiles();
+            result.push_back({ group, spawns, group.gem_value(), monolith,
+                               health, strength, estimate_needed(health, strength), spawns.positions() });
         }
         return result;
     }();
     return targets;
 }
 
-// Can the allies near this group (including us) kill it before the tank dies?
-// Uses live stats, so it gets braver as champions buy items.
-bool can_take(const camp_target& target) {
-    if (target.strength <= 0) return true;
+// ---------------------------------------------------------------- per-turn snapshot
 
-    float camp_health = 0;
-    bool any_visible = false;
-    for (const auto& camp : cambc::vision::camps()) {
-        if (!alive_and_visible(camp) || !target.spawns.is_set(camp.spawn_position())) continue;
-        if (awake(camp)) return true; // fight already started: finish it
-        camp_health += camp.health();
-        any_visible = true;
-    }
-    if (!any_visible) camp_health = target.health;
+// Every SDK query costs fuel. v2 re-fetched vision, camps and allies inside
+// nested loops and ran out of its 100k per-turn budget hundreds of times a
+// game (each time the champion is suspended and effectively skips turns).
+// Read everything once per turn, and again only after we move.
 
-    // Allies within 6 tiles: close enough to join within a couple of turns.
-    float dps = 0, pooled_health = 0;
-    int present = 0;
-    for (const auto& ally : cambc::vision::champions(team::ally)) {
+// Camp spawn tile -> group index, built once.
+int group_at(vec2 tile) {
+    static const auto lookup = [] {
+        std::vector<int> table(static_cast<std::size_t>(cambc::map::width() * cambc::map::height()), -1);
+        const auto& targets = camp_targets();
+        for (std::size_t i = 0; i < targets.size(); ++i)
+            for (auto spawn : targets[i].spawn_list)
+                table[static_cast<std::size_t>(spawn.y * cambc::map::width() + spawn.x)] = static_cast<int>(i);
+        return table;
+    }();
+    if (!cambc::map::is_in_bounds(tile)) return -1;
+    return lookup[static_cast<std::size_t>(tile.y * cambc::map::width() + tile.x)];
+}
+
+void refresh_vision() {
+    turn.visible = cambc::vision::visible_tiles();
+    turn.camps = cambc::vision::camps();
+    turn.live_camps.clear();
+    for (const auto& camp : turn.camps)
         attempt([&] {
-            if (!ally.is_visible() || !ally.is_alive()) return false;
-            bool near = false;
-            for (auto tile : target.spawns.positions()) near |= distance(ally.position(), tile) <= 6;
-            if (!near) return false;
-            dps += ally.strength() + ally.focus() / 4;
-            pooled_health += ally.health();
-            ++present;
+            if (!alive_and_visible(camp)) return false;
+            turn.live_camps.push_back({ &camp, camp.position(), camp.health(), awake(camp), group_at(camp.spawn_position()) });
             return true;
         });
-    }
-    // Trust the claim plan once the planned headcount has arrived; the live
-    // estimate alone was cautious enough to leave packs untouched all game.
-    if (present >= target.champions_needed) return true;
-    return dps > 0 && camp_health / dps < safety * pooled_health / target.strength;
+
+    turn.allies = cambc::vision::champions(team::ally);
+    turn.live_allies.clear();
+    for (const auto& ally : turn.allies)
+        attempt([&] {
+            if (!ally.is_visible() || !ally.is_alive()) return false;
+            turn.live_allies.push_back({ ally.position(), ally.strength(), ally.focus(), ally.health() });
+            return true;
+        });
+
+    turn.takeable.assign(camp_targets().size(), -1);
+}
+
+int distance_to_group(vec2 from, const camp_target& target) {
+    int nearest = 1 << 20;
+    for (auto tile : target.spawn_list) nearest = std::min(nearest, distance(from, tile));
+    return nearest;
+}
+
+// Can the allies near this group (including us) kill it before the pooled
+// health runs out? Uses live stats, so it gets braver as champions buy items.
+// Computed at most once per group per snapshot.
+bool can_take(std::size_t index) {
+    auto& memo = turn.takeable[index];
+    if (memo >= 0) return memo;
+
+    const auto& target = camp_targets()[index];
+    bool result = [&] {
+        if (target.strength <= 0) return true;
+
+        float camp_health = 0;
+        bool any_visible = false;
+        for (const auto& camp : turn.live_camps) {
+            if (camp.group != static_cast<int>(index)) continue;
+            if (camp.awake) return true; // fight already started: finish it
+            camp_health += camp.health;
+            any_visible = true;
+        }
+        if (!any_visible) camp_health = target.health;
+
+        // Allies within 6 tiles: close enough to join within a couple of turns.
+        float dps = 0, pooled_health = 0;
+        int present = 0;
+        for (const auto& ally : turn.live_allies) {
+            if (distance_to_group(ally.position, target) > 6) continue;
+            dps += ally.strength + ally.focus / 4;
+            pooled_health += ally.health;
+            ++present;
+        }
+        // Trust the claim plan once the planned headcount has arrived.
+        if (present >= target.champions_needed) return true;
+        return dps > 0 && camp_health / dps < safety * pooled_health / target.strength;
+    }();
+    memo = result ? 1 : 0;
+    return result;
 }
 
 // Round each group is next expected to be farmable, learned whenever we see
@@ -418,7 +510,7 @@ std::vector<std::uint32_t>& ready_round() {
 }
 
 std::optional<cambc::map::camp_group_state> visible_state(const camp_target& target) {
-    if ((target.spawns & cambc::vision::visible_tiles()).is_empty()) return std::nullopt;
+    if ((target.spawns & turn.visible).is_empty()) return std::nullopt;
     try {
         return target.group.state();
     } catch (const std::exception&) {
@@ -438,12 +530,10 @@ void remember_respawns() {
 // Standing on a defeated group's spawn tile is a capture in progress; leaving
 // or chasing resets the five-round timer.
 bool capturing() {
-    const auto here = cambc::self().position();
-    for (const auto& target : camp_targets())
-        if (target.spawns.is_set(here))
-            if (auto state = visible_state(target))
-                return std::holds_alternative<cambc::map::camp_group_reward_available>(*state);
-    return false;
+    const int index = group_at(cambc::self().position());
+    if (index < 0) return false;
+    const auto state = visible_state(camp_targets()[static_cast<std::size_t>(index)]);
+    return state && std::holds_alternative<cambc::map::camp_group_reward_available>(*state);
 }
 
 // ---------------------------------------------------------------- team claims
@@ -451,6 +541,7 @@ bool capturing() {
 // Shared memory byte i holds (claimed camp group + 1) for ally slot i, so
 // champions spread across camps instead of splitting one reward five ways.
 constexpr std::uint8_t no_claim = 0;
+constexpr int claim_slots = 8;
 
 int my_slot() {
     static const int slot = [] {
@@ -470,7 +561,7 @@ std::array<std::uint8_t, 8> read_claims() {
 
 void write_claim(std::uint8_t value) {
     const int slot = my_slot();
-    if (slot >= 8) return;
+    if (slot >= claim_slots) return;
     attempt([&] { cambc::shared_memory.write(slot, std::span{&value, 1}); return true; });
 }
 
@@ -487,7 +578,7 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
 
     auto others_claiming = [&](std::size_t i) {
         int count = 0;
-        for (int s = 0; s < 8; ++s)
+        for (int s = 0; s < claim_slots; ++s)
             if (s != slot && claims[s] == i + 1) ++count;
         return count;
     };
@@ -503,8 +594,7 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
         int best_score = 0;
         for (std::size_t i = 0; i < targets.size(); ++i) {
             if (!available(i, allow_overfill)) continue;
-            int nearest = 1 << 20;
-            for (auto tile : targets[i].spawns.positions()) nearest = std::min(nearest, distance(here, tile));
+            const int nearest = distance_to_group(here, targets[i]);
             const int score = nearest * 8 - static_cast<int>(targets[i].gems) - 30 * std::min(others_claiming(i), 1);
             if (!best || score < best_score) { best = i; best_score = score; }
         }
@@ -513,45 +603,37 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
     return std::nullopt;
 }
 
-const camp_target* group_of(const cambc::camp& camp) {
-    for (const auto& target : camp_targets())
-        if (target.spawns.is_set(camp.spawn_position())) return &target;
-    return nullptr;
-}
-
 // Hit the weakest camp in reach, but never wake a group we can't finish.
 bool engage_camp_in_range_unguarded() {
-    const auto camps = cambc::vision::camps();
+    const auto here = cambc::self().position();
     const auto attack_tiles = cambc::self().attack_tiles();
-    auto winnable = [](const cambc::camp& camp) {
-        const auto* group = group_of(camp);
-        return !group || (!group->monolith && can_take(*group));
+    auto winnable = [](const seen_camp& camp) {
+        if (camp.group < 0) return true;
+        const auto index = static_cast<std::size_t>(camp.group);
+        return !camp_targets()[index].monolith && can_take(index);
     };
 
-    const cambc::camp* target = nullptr;
-    for (auto& camp : camps)
-        if (alive_and_visible(camp) && attack_tiles.is_set(camp.position()) && winnable(camp)
-            && (!target || camp.health() < target->health()))
+    const seen_camp* target = nullptr;
+    for (const auto& camp : turn.live_camps)
+        if (attack_tiles.is_set(camp.position) && (!target || camp.health < target->health) && winnable(camp))
             target = &camp;
     // Abilities reach 4 tiles, further than most basic attacks.
     if (!target)
-        for (auto& camp : camps)
-            if (alive_and_visible(camp) && distance(cambc::self().position(), camp.position()) <= 4 && winnable(camp)
-                && (!target || camp.health() < target->health()))
+        for (const auto& camp : turn.live_camps)
+            if (distance(here, camp.position) <= 4 && (!target || camp.health < target->health) && winnable(camp))
                 target = &camp;
-    return target && hit(*target);
+    return target && hit(*target->camp);
 }
 
 bool engage_camp_in_range() {
     return attempt([] { return engage_camp_in_range_unguarded(); });
 }
 
-// Awake monsters within their attack range (3) of us: they're hitting us.
+// Awake monsters within reach of us (attack range 3, plus a step): they're hitting us.
 bool under_camp_attack() {
     const auto here = cambc::self().position();
-    for (const auto& camp : cambc::vision::camps())
-        if (alive_and_visible(camp) && awake(camp) && distance(here, camp.position()) <= camp.attack_range() + 1)
-            return true;
+    for (const auto& camp : turn.live_camps)
+        if (camp.awake && distance(here, camp.position) <= 4) return true;
     return false;
 }
 
@@ -559,18 +641,86 @@ bool under_camp_attack() {
 
 constexpr std::uint32_t bank_threshold = 40;
 
+// Enemy altar locks block our tributes (ours don't). v2 skipped any locked
+// altar and wandered with a full bag; the ladder team placed 7-11 locks a game.
+std::vector<vec2> enemy_lock_positions() {
+    std::vector<vec2> result;
+    attempt([&] {
+        for (const auto& lock : cambc::vision::altar_locks(team::enemy)) result.push_back(lock.position());
+        return true;
+    });
+    return result;
+}
+
+// Tribute at an adjacent altar, breaking an enemy lock on it with basic
+// attacks (three hits) if needed; otherwise walk to the nearest altar,
+// preferring ones we haven't seen locked.
 void bank_gems() {
     auto& me = cambc::self();
-    cambc::bitboard goals;
-    goals.clear();
+    const auto locks = enemy_lock_positions();
+    auto locked = [&](vec2 altar) { return std::find(locks.begin(), locks.end(), altar) != locks.end(); };
+
+    cambc::bitboard open_goals, all_goals;
+    open_goals.clear();
+    all_goals.clear();
     for (auto altar : cambc::map::altars().positions()) {
-        if (cambc::vision::has_altar_lock(altar)) continue;
-        if (distance(me.position(), altar) <= cambc::constants::submit_gems_range
-            && attempt([&] { me.submit_gems(altar); return true; }))
-            return;
-        goals |= tiles_around(altar, cambc::constants::submit_gems_range);
+        if (distance(me.position(), altar) <= cambc::constants::submit_gems_range) {
+            if (!locked(altar)) {
+                if (attempt([&] { me.submit_gems(altar); return true; })) return;
+            } else if (me.can_attack()
+                       && attempt([&] { me.attack(cambc::vision::altar_lock_at(altar)); return true; })) {
+                return;
+            }
+        }
+        const auto ring = tiles_around(altar, cambc::constants::submit_gems_range);
+        all_goals |= ring;
+        if (!locked(altar)) open_goals |= ring;
     }
-    move_towards_closest(goals);
+    move_towards_closest(open_goals.is_empty() ? all_goals : open_goals);
+}
+
+// Drop our altar lock on an altar where a visible enemy is channelling a
+// tribute: placing a lock cancels their channel. Placement range is 2 tiles.
+bool try_lock_enemy_tribute(const std::vector<cambc::champion>& enemies) {
+    auto& me = cambc::self();
+    const auto& lock = me.consumables()[cambc::consumable_type::altar_lock];
+    if (attempt([&] { return lock.count() == 0; })) return false;
+
+    const auto locks = enemy_lock_positions();
+    for (const auto& enemy : enemies) {
+        const bool tributing = attempt([&] { return enemy.is_visible() && enemy.is_submitting_gems(); });
+        if (!tributing) continue;
+        for (auto altar : cambc::map::altars().positions()) {
+            if (distance(enemy.position(), altar) > cambc::constants::submit_gems_range) continue;
+            if (distance(me.position(), altar) > 2) continue;
+            if (attempt([&] { return cambc::vision::has_altar_lock(altar); })) continue;
+            if (attempt([&] { return lock.use(altar); })) return true;
+        }
+    }
+    return false;
+}
+
+// ---------------------------------------------------------------- fights
+
+// Fighting power near `center`: health times damage output, summed. Health
+// and damage both matter: a team with twice of each wins by about four times.
+float ally_power_near(vec2 center) {
+    float power = 0;
+    for (const auto& ally : turn.live_allies)
+        if (distance(ally.position, center) <= 5)
+            power += ally.health * (ally.strength + ally.focus / 4);
+    return power;
+}
+
+float enemy_power_near(const std::vector<cambc::champion>& enemies, vec2 center) {
+    float power = 0;
+    for (const auto& enemy : enemies)
+        attempt([&] {
+            if (!enemy.is_visible() || !enemy.is_alive() || distance(enemy.position(), center) > 5) return false;
+            power += enemy.health() * (enemy.strength() + enemy.focus() / 4);
+            return true;
+        });
+    return power;
 }
 
 } // namespace
@@ -593,6 +743,7 @@ void Bot::play_turn() {
         initialized = true;
     }
 
+    refresh_vision();
     remember_respawns();
 
     // Leave channels running and skip turns where we cannot act at all.
@@ -604,13 +755,39 @@ void Bot::play_turn() {
     const bool at_spawn = cambc::map::spawn_region(team::ally).is_set(me.position());
     const auto* threat = weakest_within(enemies, 4);
 
+    // Tavi's passive lets him buy shards anywhere on the map.
+    if (!at_spawn && me.passive() == cambc::passive_type::remote_shop) buy_items();
+
     if (at_spawn) {
         buy_items();
         // Spawn heals us; leave topped up instead of walking out half dead.
         if (!threat && me.health() < me.max_health() * 0.9f) return;
     }
 
-    if (!at_spawn && me.health() < me.max_health() * 0.35f) {
+    // Fight evaluation: v2 traded with anything in reach and lost most of its
+    // champion fights (24 of 27 deaths in one ladder game were to champions).
+    const float ours = ally_power_near(me.position());
+    const float theirs = enemy_power_near(enemies, me.position());
+    const bool outmatched = theirs > ours * 1.2f;
+    const float health_fraction = me.health() / me.max_health();
+    const bool enemies_close = theirs > 0;
+
+    // Damage doesn't interrupt a tribute (only stuns, death or a new lock do),
+    // so with gems in hand next to an altar, start the channel before anything
+    // else: retreating from a contested altar loses the trip and often the bag.
+    if (me.gem_count() > 0 && me.can_attack()) {
+        const auto locks = enemy_lock_positions();
+        for (auto altar : cambc::map::altars().positions())
+            if (distance(me.position(), altar) <= cambc::constants::submit_gems_range
+                && std::find(locks.begin(), locks.end(), altar) == locks.end()
+                && attempt([&] { me.submit_gems(altar); return true; })) {
+                write_claim(no_claim);
+                return;
+            }
+    }
+
+    // Retreat: badly hurt, or hurt and losing the local fight.
+    if (!at_spawn && (health_fraction < 0.35f || (enemies_close && outmatched && health_fraction < 0.7f))) {
         write_claim(no_claim);
         claimed_camp.reset();
         // Damage cancels recall, so first walk out of reach: monsters don't
@@ -620,13 +797,15 @@ void Bot::play_turn() {
             if (threat) hit(*threat);
             return;
         }
-        attempt([&] { me.recall(); return true; });
+        if (health_fraction < 0.7f) attempt([&] { me.recall(); return true; });
+        else move_towards_closest(cambc::map::spawn_region(team::ally));
         return;
     }
 
     try_heal_support();
+    try_lock_enemy_tribute(enemies);
 
-    // Fight back against anyone already in reach; never walk away mid-trade.
+    // Fight back against anyone already in reach.
     if (threat && hit(*threat)) return;
 
     // Hold an in-progress capture: leaving resets the timer.
@@ -643,15 +822,10 @@ void Bot::play_turn() {
         return;
     }
 
-    // Chase only with numbers on our side, healthy, and nothing to lose.
+    // Chase only with a clear power edge around the target, healthy, and
+    // nothing to lose.
     if (const auto* target = weakest_within(enemies, 5); target && me.gem_count() == 0 && !hurt) {
-        const auto allies = cambc::vision::champions(team::ally);
-        const auto near = [&](const auto& units) {
-            return std::count_if(units.begin(), units.end(), [&](const auto& unit) {
-                return unit.is_visible() && unit.is_alive() && distance(unit.position(), target->position()) <= 5;
-            });
-        };
-        if (near(allies) >= near(enemies)) {
+        if (ally_power_near(target->position()) > enemy_power_near(enemies, target->position()) * 1.3f) {
             if (try_dash_toward(*target)) { hit(*target); return; }
             if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { hit(*target); return; }
         }
@@ -666,6 +840,7 @@ void Bot::play_turn() {
     }
 
     if (engage_camp_in_range()) { waiting_turns = 0; return; }
+
 
     const auto previous = claimed_camp;
     claimed_camp = choose_camp(claimed_camp);
