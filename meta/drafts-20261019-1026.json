@@ -1,0 +1,2572 @@
+{
+ "scraped_at": "20261019-1026",
+ "top": 10,
+ "games": [
+  {
+   "match_id": "222a4318-bdd4-43cb-99fc-118b357b058b",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2310,
+   "map": "rows",
+   "rounds": 350,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1174,
+   "draft": [
+    "stellar",
+    "prism",
+    "cassi_and_issac",
+    "varg"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "tavi",
+    "varg",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "722839b3-45d9-43cd-986e-397f0589bcca",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2310,
+   "map": "corners",
+   "rounds": 740,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1030,
+   "draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "ryth",
+    "stellar",
+    "prism",
+    "ren",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "9a312ecc-d368-4bc1-ac96-d373072844e1",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2310,
+   "map": "swirl",
+   "rounds": 438,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1044,
+   "draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "c1c1e13e-3ea2-4c73-8759-23de2954f9a2",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2310,
+   "map": "interlock",
+   "rounds": 488,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1020,
+   "draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "e63c7e4c-fa2d-4121-b6ee-8adc29483cd3",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2310,
+   "map": "stampede",
+   "rounds": 831,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 396,
+   "draft": [
+    "stellar",
+    "tavi",
+    "prism",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "stellar",
+    "tavi",
+    "prism",
+    "cassi_and_issac",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "b734920d-3b1f-4bc9-abcf-b405ad36d61e",
+   "rank": 2,
+   "team": "Mite",
+   "rating": 2051,
+   "map": "interlock",
+   "rounds": 522,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1032,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "stellar"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "cfc5691e-f5f3-421e-ace9-74a71bd58fd6",
+   "rank": 2,
+   "team": "Mite",
+   "rating": 2051,
+   "map": "fragment",
+   "rounds": 579,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1017,
+   "draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "d41db512-de37-4c6a-8651-ab66334fa0b1",
+   "rank": 2,
+   "team": "Mite",
+   "rating": 2051,
+   "map": "collision",
+   "rounds": 609,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 300,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "01f76c40-1aa6-4a5f-a98a-cdb21e5c3d76",
+   "rank": 2,
+   "team": "Mite",
+   "rating": 2051,
+   "map": "packs",
+   "rounds": 482,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1018,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "30e9403c-0b2e-4cd2-95ae-db9178fe92b2",
+   "rank": 2,
+   "team": "Mite",
+   "rating": 2051,
+   "map": "rushbait_v2",
+   "rounds": 597,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "stellar"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "b734920d-3b1f-4bc9-abcf-b405ad36d61e",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "interlock",
+   "rounds": 522,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 584,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "cfc5691e-f5f3-421e-ace9-74a71bd58fd6",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "fragment",
+   "rounds": 579,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 306,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "d41db512-de37-4c6a-8651-ab66334fa0b1",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "collision",
+   "rounds": 609,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "01f76c40-1aa6-4a5f-a98a-cdb21e5c3d76",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "packs",
+   "rounds": 482,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 672,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "30e9403c-0b2e-4cd2-95ae-db9178fe92b2",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "rushbait_v2",
+   "rounds": 597,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 784,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "f1679e7f-652a-43df-b5d3-e454a9458649",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "expanse",
+   "rounds": 469,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 920,
+   "draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "cf950118-7963-4292-b837-782d9069c8f0",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "swirl",
+   "rounds": 457,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 36,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "d19f429f-7ba4-44b8-ac8d-7154a37abf75",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "elkring",
+   "rounds": 512,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 774,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "1df62751-a4fa-4a72-8cdd-28f193e6a627",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "collision",
+   "rounds": 601,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 374,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "6e132859-f3b8-4b7c-84f7-b4bd0e646767",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "ambush",
+   "rounds": 524,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 928,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "72a938b7-c00d-4379-bab8-4b3425770dc7",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "contest",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 200,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "tavi",
+    "willow",
+    "stellar",
+    "ren",
+    "prism"
+   ]
+  },
+  {
+   "match_id": "ffb817b7-2a60-4648-b87f-e3be2e537021",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "rushbait_v2",
+   "rounds": 526,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1046,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "2a63221d-a343-4eae-8bb8-f0abeb0d0b5b",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "ambush",
+   "rounds": 538,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "d1a51330-2a40-4075-915d-a4e6af4b3aa8",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "expanse",
+   "rounds": 446,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 876,
+   "draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "bb2d703b-d856-4611-9dcd-0244cb14433a",
+   "rank": 3,
+   "team": "Nyx",
+   "rating": 2045,
+   "map": "rows",
+   "rounds": 348,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 792,
+   "draft": [
+    "varg",
+    "vendetta",
+    "cassi_and_issac",
+    "willow"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "1684ee64-ba61-4d59-b104-f6310a9da823",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "stampede",
+   "rounds": 729,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1080,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "prism"
+   ]
+  },
+  {
+   "match_id": "a0d97477-9cf1-4888-bda3-ae88822ea1ba",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "contest",
+   "rounds": 1824,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren",
+    "varg"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "fb7f1f6d-9025-4142-833a-10a69b820c6b",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "lanes",
+   "rounds": 514,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1044,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "d3f2e546-a083-4c50-9932-78f9bceb5a59",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "eight",
+   "rounds": 639,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1096,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "4bd68e78-5782-4789-845e-ff303aae7913",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "corners",
+   "rounds": 613,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 626,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren",
+    "varg"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "008f0263-0fb9-419c-9b26-c466c03a4974",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "fragment",
+   "rounds": 903,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 867,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "55b6d343-a67c-414a-9ecf-79103fe9c67a",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "eight",
+   "rounds": 517,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1002,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "4b2a27da-9291-4aca-9281-35e5d73b5faa",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "expanse",
+   "rounds": 504,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1032,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "7da58664-8bb1-4514-abee-e7cfa77aeaa7",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "pilgrimage",
+   "rounds": 907,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "tavi",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "e3d012e1-008a-43d6-bcb7-fa7f7f55c89e",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "rows",
+   "rounds": 358,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 858,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "hello",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "tavi",
+    "varg",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "3a1403a0-695f-4efb-b685-5bc26c84efb9",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "monolith",
+   "rounds": 480,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 930,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "ee641d5f-298c-4540-b1cb-a2ba1a4952d5",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "stampede",
+   "rounds": 560,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "tavi",
+    "prism",
+    "cassi_and_issac",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "17a8200e-1bb5-457e-be34-fb65f43c4651",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "expanse",
+   "rounds": 489,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 944,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "b5750f06-f84b-4a3b-b33d-3d8e82fd64fe",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "ambush",
+   "rounds": 533,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 774,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "e5865f82-4ab7-4d42-949a-fd49b597f24f",
+   "rank": 4,
+   "team": "Univardisty of Shingtonwash",
+   "rating": 2042,
+   "map": "interlock",
+   "rounds": 545,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1060,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "5c09801c-3487-4990-b2fc-c7b7734d0b6f",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "collision",
+   "rounds": 648,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 352,
+   "draft": [
+    "stellar",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "d765eacd-7c79-47db-b1d2-ab126eff5524",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "interlock",
+   "rounds": 680,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 814,
+   "draft": [
+    "tavi",
+    "stellar",
+    "prism",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "98b406e6-0153-4c79-84a0-57d30128528b",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "pilgrimage",
+   "rounds": 592,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1006,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "procless",
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "dc31de92-c3a8-4e9c-bd48-fa919e3552ef",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "ambush",
+   "rounds": 514,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "procless",
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "7355cfcb-a742-407a-868b-0f510dbb0f80",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "rushbait_v2",
+   "rounds": 553,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1022,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "procless",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "8715be08-c19b-4f9f-a5a2-7af3150ec0ab",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "corners",
+   "rounds": 704,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 538,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ryth"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "d83f1a7b-8fe3-40d1-a8d3-da32be781beb",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "pilgrimage",
+   "rounds": 531,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "34f88f35-cf9c-447c-8f11-e8aa33cca056",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "interlock",
+   "rounds": 666,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 572,
+   "draft": [
+    "tavi",
+    "stellar",
+    "prism",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "bae7f07f-6998-46d7-9fcd-e0e9c8124775",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "rushbait_v2",
+   "rounds": 555,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "d617105a-fe71-417b-85f6-23848ae8c9bb",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "stampede",
+   "rounds": 870,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1104,
+   "draft": [
+    "stellar",
+    "prism",
+    "willow",
+    "ryth",
+    "tavi"
+   ],
+   "opponent": "new team(4)",
+   "opponent_draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "prism"
+   ]
+  },
+  {
+   "match_id": "72a938b7-c00d-4379-bab8-4b3425770dc7",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "contest",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 400,
+   "draft": [
+    "tavi",
+    "willow",
+    "stellar",
+    "ren",
+    "prism"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "ffb817b7-2a60-4648-b87f-e3be2e537021",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "rushbait_v2",
+   "rounds": 526,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 548,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "2a63221d-a343-4eae-8bb8-f0abeb0d0b5b",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "ambush",
+   "rounds": 538,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 947,
+   "draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "d1a51330-2a40-4075-915d-a4e6af4b3aa8",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "expanse",
+   "rounds": 446,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1016,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "bb2d703b-d856-4611-9dcd-0244cb14433a",
+   "rank": 5,
+   "team": "Sneaky Bush Campers",
+   "rating": 2001,
+   "map": "rows",
+   "rounds": 348,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1023,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "vendetta"
+   ],
+   "opponent": "Nyx",
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "cassi_and_issac",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "c991b74c-6562-4212-a4c1-7486bbffe990",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "collision",
+   "rounds": 548,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 352,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "dfc1d2e3-0e66-4012-a414-8d9285a45f70",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "stampede",
+   "rounds": 843,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1260,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ryth",
+    "tavi",
+    "ren"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "prism",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "7b9c89d9-9f91-4be8-a763-481bf49f2543",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "fragment",
+   "rounds": 688,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1041,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "14431a5f-2dfa-4786-b1ff-9385fa7956f6",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "interlock",
+   "rounds": 541,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1032,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "43608350-9263-4845-9ce8-951beab9e22d",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "contest",
+   "rounds": 1952,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "tavi",
+    "ryth"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "tavi",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "1f608836-bb45-407e-8683-53a2b14500fd",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "collision",
+   "rounds": 587,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1104,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "meow",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "218a694a-e58e-47fe-ab5a-985940ac68a9",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "interlock",
+   "rounds": 563,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1020,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "meow",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "559cc12e-d99f-4dab-9a49-2c4820d82c25",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "rows",
+   "rounds": 392,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 924,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "meow",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "68c7e64d-6380-4247-96bc-bb4976c5dd3e",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "rushbait_v2",
+   "rounds": 639,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 892,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "meow",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "6e7b9920-1ef8-40cd-8715-6b86b47a9738",
+   "rank": 6,
+   "team": "Tartarus",
+   "rating": 1960,
+   "map": "swirl",
+   "rounds": 377,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1068,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "meow",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "5c09801c-3487-4990-b2fc-c7b7734d0b6f",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "collision",
+   "rounds": 648,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1038,
+   "draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "stellar",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "d765eacd-7c79-47db-b1d2-ab126eff5524",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "interlock",
+   "rounds": 680,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1066,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "tavi",
+    "stellar",
+    "prism",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "98b406e6-0153-4c79-84a0-57d30128528b",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "pilgrimage",
+   "rounds": 592,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 976,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "dc31de92-c3a8-4e9c-bd48-fa919e3552ef",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "ambush",
+   "rounds": 514,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 832,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "7355cfcb-a742-407a-868b-0f510dbb0f80",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "rushbait_v2",
+   "rounds": 553,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 922,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "805c6e48-1771-4624-8c5d-f22498e0ae4f",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "contest",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gold",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "prism",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "9b67d0cb-6854-4a2b-a0c8-4a5a7ec02159",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "corners",
+   "rounds": 582,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1016,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "6f934737-df27-4736-803d-bf0d7a8f414f",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "fragment",
+   "rounds": 694,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 583,
+   "draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "b4be4989-530d-45d5-9848-0f30a8ca773c",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "elkring",
+   "rounds": 456,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 576,
+   "draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "66902f90-bb48-4ddc-82c1-a81261bd5185",
+   "rank": 7,
+   "team": "procless",
+   "rating": 1959,
+   "map": "swirl",
+   "rounds": 561,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 688,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "Mite",
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "cassi_and_issac",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "1684ee64-ba61-4d59-b104-f6310a9da823",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "stampede",
+   "rounds": 729,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 360,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "prism"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "a0d97477-9cf1-4888-bda3-ae88822ea1ba",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "contest",
+   "rounds": 1824,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "fb7f1f6d-9025-4142-833a-10a69b820c6b",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "lanes",
+   "rounds": 514,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 774,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "d3f2e546-a083-4c50-9932-78f9bceb5a59",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "eight",
+   "rounds": 639,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 198,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "4bd68e78-5782-4789-845e-ff303aae7913",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "corners",
+   "rounds": 613,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "8715be08-c19b-4f9f-a5a2-7af3150ec0ab",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "corners",
+   "rounds": 704,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "d83f1a7b-8fe3-40d1-a8d3-da32be781beb",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "pilgrimage",
+   "rounds": 531,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 628,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "34f88f35-cf9c-447c-8f11-e8aa33cca056",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "interlock",
+   "rounds": 666,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "tavi",
+    "stellar",
+    "prism",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "bae7f07f-6998-46d7-9fcd-e0e9c8124775",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "rushbait_v2",
+   "rounds": 555,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 758,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "d617105a-fe71-417b-85f6-23848ae8c9bb",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "stampede",
+   "rounds": 870,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 576,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "prism"
+   ],
+   "opponent": "Sneaky Bush Campers",
+   "opponent_draft": [
+    "stellar",
+    "prism",
+    "willow",
+    "ryth",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "1995224a-9c38-4140-8174-bad0f40fdec2",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "collision",
+   "rounds": 558,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 300,
+   "draft": [
+    "varg",
+    "stellar",
+    "ryth"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "8d98bd81-6e05-48ab-8ffd-d29b27bddc15",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "pilgrimage",
+   "rounds": 570,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "varg",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "e24136d8-f081-4e8d-b9ae-9ec612e4c01f",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "ambush",
+   "rounds": 570,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1014,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "prism"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "varg",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "ded73966-de8b-49e4-868d-26a02a394411",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "corners",
+   "rounds": 479,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "varg",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "3c68a3cc-7208-460e-ab2c-65fb2ac18b94",
+   "rank": 8,
+   "team": "new team(4)",
+   "rating": 1947,
+   "map": "interlock",
+   "rounds": 580,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1006,
+   "draft": [
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Let's LARP again",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "c991b74c-6562-4212-a4c1-7486bbffe990",
+   "rank": 9,
+   "team": "Let's LARP again",
+   "rating": 1936,
+   "map": "collision",
+   "rounds": 548,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Tartarus",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "dfc1d2e3-0e66-4012-a414-8d9285a45f70",
+   "rank": 9,
+   "team": "Let's LARP again",
+   "rating": 1936,
+   "map": "stampede",
+   "rounds": 843,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 900,
+   "draft": [
+    "prism",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "tavi"
+   ],
+   "opponent": "Tartarus",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ryth",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "7b9c89d9-9f91-4be8-a763-481bf49f2543",
+   "rank": 9,
+   "team": "Let's LARP again",
+   "rating": 1936,
+   "map": "fragment",
+   "rounds": 688,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 387,
+   "draft": [
+    "cassi_and_issac",
+    "ren",
+    "stellar"
+   ],
+   "opponent": "Tartarus",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "14431a5f-2dfa-4786-b1ff-9385fa7956f6",
+   "rank": 9,
+   "team": "Let's LARP again",
+   "rating": 1936,
+   "map": "interlock",
+   "rounds": 541,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 546,
+   "draft": [
+    "cassi_and_issac",
+    "ren",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "Tartarus",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "43608350-9263-4845-9ce8-951beab9e22d",
+   "rank": 9,
+   "team": "Let's LARP again",
+   "rating": 1936,
+   "map": "contest",
+   "rounds": 1952,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 400,
+   "draft": [
+    "cassi_and_issac",
+    "ren",
+    "tavi",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Tartarus",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "tavi",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "222a4318-bdd4-43cb-99fc-118b357b058b",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "rows",
+   "rounds": 350,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 924,
+   "draft": [
+    "cassi_and_issac",
+    "tavi",
+    "varg",
+    "stellar"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "prism",
+    "cassi_and_issac",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "722839b3-45d9-43cd-986e-397f0589bcca",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "corners",
+   "rounds": 740,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 312,
+   "draft": [
+    "ryth",
+    "stellar",
+    "prism",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "9a312ecc-d368-4bc1-ac96-d373072844e1",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "swirl",
+   "rounds": 438,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 176,
+   "draft": [
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "c1c1e13e-3ea2-4c73-8759-23de2954f9a2",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "interlock",
+   "rounds": 488,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 248,
+   "draft": [
+    "cassi_and_issac",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "e63c7e4c-fa2d-4121-b6ee-8adc29483cd3",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "stampede",
+   "rounds": 831,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1044,
+   "draft": [
+    "stellar",
+    "tavi",
+    "prism",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_draft": [
+    "stellar",
+    "tavi",
+    "prism",
+    "cassi_and_issac",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "008f0263-0fb9-419c-9b26-c466c03a4974",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "fragment",
+   "rounds": 903,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "55b6d343-a67c-414a-9ecf-79103fe9c67a",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "eight",
+   "rounds": 517,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 226,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "tavi",
+    "ren",
+    "willow"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "4b2a27da-9291-4aca-9281-35e5d73b5faa",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "expanse",
+   "rounds": 504,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 876,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "7da58664-8bb1-4514-abee-e7cfa77aeaa7",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "pilgrimage",
+   "rounds": 907,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 670,
+   "draft": [
+    "cassi_and_issac",
+    "stellar",
+    "tavi",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "e3d012e1-008a-43d6-bcb7-fa7f7f55c89e",
+   "rank": 10,
+   "team": "hello",
+   "rating": 1936,
+   "map": "rows",
+   "rounds": 358,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "cassi_and_issac",
+    "tavi",
+    "varg",
+    "stellar"
+   ],
+   "opponent": "Univardisty of Shingtonwash",
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "varg",
+    "tavi"
+   ]
+  }
+ ]
+}
