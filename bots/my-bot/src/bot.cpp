@@ -170,12 +170,13 @@ shard_path path_for(stat s) {
 }
 
 // One Monster emblem (+10% camp damage) for early farming, then Power shards
-// of our main stat forever (an emblem's worth of Power counts as 6 shards).
-// v2 also bought two Jungle emblems, which only reduce camp damage; across 20
-// ladder games the champions killing us were stacking 10-12 Power emblems.
+// of our main stat forever (an emblem's worth of Power counts as 6 shards),
+// with one Durability emblem of health (-10% damage taken) in between: every
+// opponent beating v4 on the ladder bought exactly that.
 cambc::item_type next_purchase(stat s, const cambc::enum_map<cambc::item_type>& owned) {
     const auto path = path_for(s);
     if (owned[path.monster_emblem] == 0) return path.monster_shard;
+    if (owned[cambc::item_type::durability_emblem_of_health] == 0) return cambc::item_type::durability_shard_of_health;
     return path.power_shard;
 }
 
@@ -582,8 +583,12 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
             if (s != slot && claims[s] == i + 1) ++count;
         return count;
     };
+    // A respawning group counts as available if it will be back by the time
+    // we walk there (one tile per turn): on big maps champions spent 40-50% of
+    // their turns walking, so leaving only once the timer expires wastes trips.
     auto available = [&](std::size_t i, bool allow_overfill) {
-        if (targets[i].monolith || ready_round()[i] > now) return false;
+        if (targets[i].monolith) return false;
+        if (ready_round()[i] > now + static_cast<std::uint32_t>(distance_to_group(here, targets[i]))) return false;
         return allow_overfill || others_claiming(i) < targets[i].champions_needed;
     };
 
@@ -700,29 +705,6 @@ bool try_lock_enemy_tribute(const std::vector<cambc::champion>& enemies) {
     return false;
 }
 
-// ---------------------------------------------------------------- fights
-
-// Fighting power near `center`: health times damage output, summed. Health
-// and damage both matter: a team with twice of each wins by about four times.
-float ally_power_near(vec2 center) {
-    float power = 0;
-    for (const auto& ally : turn.live_allies)
-        if (distance(ally.position, center) <= 5)
-            power += ally.health * (ally.strength + ally.focus / 4);
-    return power;
-}
-
-float enemy_power_near(const std::vector<cambc::champion>& enemies, vec2 center) {
-    float power = 0;
-    for (const auto& enemy : enemies)
-        attempt([&] {
-            if (!enemy.is_visible() || !enemy.is_alive() || distance(enemy.position(), center) > 5) return false;
-            power += enemy.health() * (enemy.strength() + enemy.focus() / 4);
-            return true;
-        });
-    return power;
-}
-
 } // namespace
 
 void Bot::play_turn() {
@@ -764,13 +746,7 @@ void Bot::play_turn() {
         if (!threat && me.health() < me.max_health() * 0.9f) return;
     }
 
-    // Fight evaluation: v2 traded with anything in reach and lost most of its
-    // champion fights (24 of 27 deaths in one ladder game were to champions).
-    const float ours = ally_power_near(me.position());
-    const float theirs = enemy_power_near(enemies, me.position());
-    const bool outmatched = theirs > ours * 1.2f;
     const float health_fraction = me.health() / me.max_health();
-    const bool enemies_close = theirs > 0;
 
     // Damage doesn't interrupt a tribute (only stuns, death or a new lock do),
     // so with gems in hand next to an altar, start the channel before anything
@@ -786,8 +762,10 @@ void Bot::play_turn() {
             }
     }
 
-    // Retreat: badly hurt, or hurt and losing the local fight.
-    if (!at_spawn && (health_fraction < 0.35f || (enemies_close && outmatched && health_fraction < 0.7f))) {
+    // Retreat only when badly hurt. v4 also backed off whenever it looked
+    // outmatched; the teams beating it on the ladder just keep fighting, and a
+    // local bot playing their way beat v4 24 of 34 games.
+    if (!at_spawn && health_fraction < 0.35f) {
         write_claim(no_claim);
         claimed_camp.reset();
         // Damage cancels recall, so first walk out of reach: monsters don't
@@ -814,21 +792,26 @@ void Bot::play_turn() {
         return;
     }
 
-    // Bank before carrying enough to be worth killing us for.
+    // Bank before carrying enough to be worth killing us for. Once we decide
+    // to bank we stay committed until the bag is empty: in v3, a champion that
+    // stepped toward an altar was pulled back to its camp claim next turn, and
+    // shuffled between the two all game with gems in hand.
     const bool hurt = me.health() < me.max_health() * 0.6f;
-    if (me.gem_count() >= bank_threshold || (me.gem_count() > 0 && hurt)) {
+    if (me.gem_count() == 0) banking = false;
+    if (me.gem_count() >= bank_threshold || (me.gem_count() > 0 && hurt)) banking = true;
+    if (banking) {
         write_claim(no_claim);
+        claimed_camp.reset();
+        waiting_turns = 0;
         bank_gems();
         return;
     }
 
-    // Chase only with a clear power edge around the target, healthy, and
-    // nothing to lose.
-    if (const auto* target = weakest_within(enemies, 5); target && me.gem_count() == 0 && !hurt) {
-        if (ally_power_near(target->position()) > enemy_power_near(enemies, target->position()) * 1.3f) {
-            if (try_dash_toward(*target)) { hit(*target); return; }
-            if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { hit(*target); return; }
-        }
+    // Hunt: go after the weakest enemy within 8 tiles. (v4 only chased with a
+    // clear power edge; guarding against bad odds tested no better than this.)
+    if (const auto* target = weakest_within(enemies, 8); target) {
+        if (try_dash_toward(*target)) { hit(*target); return; }
+        if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { hit(*target); return; }
     }
 
     // Go shopping once a full emblem's worth of gold is waiting.
@@ -847,7 +830,7 @@ void Bot::play_turn() {
     if (claimed_camp != previous) waiting_turns = 0;
     if (!claimed_camp) {
         write_claim(no_claim);
-        if (me.gem_count() > 0) bank_gems();
+        if (me.gem_count() > 0) { banking = true; bank_gems(); }
         return;
     }
     write_claim(static_cast<std::uint8_t>(*claimed_camp + 1));
@@ -861,9 +844,20 @@ void Bot::play_turn() {
     // Arrived but the group is too strong for who's here. Don't idle: bank
     // what we carry, or go heal and shop, while the rest of the claimants walk
     // over. Give the group up for a while if they still don't show.
-    ++waiting_turns;
-    if (waiting_turns > 5 && me.gem_count() > 0) {
+    // The give-up check comes first: in v3 it sat after the bank branch's
+    // return and never ran, so champions waited at one camp for 200+ turns.
+    if (++waiting_turns > 25) {
+        ready_round()[*claimed_camp] = cambc::round_number() + 40;
+        claimed_camp.reset();
+        waiting_turns = 0;
         write_claim(no_claim);
+        return;
+    }
+    if (waiting_turns > 5 && me.gem_count() > 0) {
+        banking = true;
+        write_claim(no_claim);
+        claimed_camp.reset();
+        waiting_turns = 0;
         bank_gems();
         return;
     }
@@ -874,10 +868,5 @@ void Bot::play_turn() {
         waiting_turns = 0;
         attempt([&] { me.recall(); return true; });
         return;
-    }
-    if (waiting_turns > 25) {
-        ready_round()[*claimed_camp] = cambc::round_number() + 40;
-        claimed_camp.reset();
-        waiting_turns = 0;
     }
 }

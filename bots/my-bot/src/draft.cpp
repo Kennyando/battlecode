@@ -3,18 +3,18 @@
 #include <algorithm>
 #include <array>
 
-// Fixed draft order. Stellar and Varg appeared in every lineup that beat us
-// on the ladder (Stellar was their top killer, Varg their top gem banker).
-// Ryth is the durable frontline; Ren and Tavi were the opponents' low-death
-// bankers. No Cassi & Issac: they die together, and across 20 v2 ladder games
-// they were 170 of our 322 deaths while banking the fewest gems.
+// Fixed draft order, matching the lineups that kept beating us on the ladder:
+// Cassi & Issac (two bodies for one pick), Varg (top gem banker), Stellar
+// (top killer), Tavi, Ryth. v3/v4 dropped Cassi & Issac because v2 fed them
+// as double kills, but played aggressively and together they won 24 of 34
+// local games against v4.
 void play_draft() {
     static constexpr std::array<cambc::champion_draft, 5> priority{
-        cambc::champion_draft::stellar,
+        cambc::champion_draft::cassi_and_issac,
         cambc::champion_draft::varg,
-        cambc::champion_draft::ryth,
-        cambc::champion_draft::ren,
+        cambc::champion_draft::stellar,
         cambc::champion_draft::tavi,
+        cambc::champion_draft::ryth,
     };
 
     const auto chosen = cambc::draft::current_draft(cambc::team::ally);
