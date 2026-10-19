@@ -1,13 +1,11 @@
 #pragma once
 
-// Per-champion state survives between turns. Pick one stat and keep buying it.
+// Role (stat priority, scheduling priority) is derived from champion_name(),
+// so the only per-champion state we keep is whether we've set priority yet.
 class Bot {
-    int chosen_stat = -1;
-
-    // Spend only on power shards of the randomly chosen stat.
-    void buy_items();
+    bool initialized = false;
 
 public:
-    // Priorities: shop and recall, attack enemies in range, bank gems, then farm.
+    // Init once, shop, retreat, heal, fight (ability combo + focus fire), bank gems, farm.
     void play_turn();
 };
