@@ -1,6 +1,7 @@
 // Champion decisions. main.cpp dispatches here after the draft.
 #include <cambc.h>
 #include "bot.h"
+#include "params.h"
 #include <algorithm>
 #include <cmath>
 #include <array>
@@ -434,9 +435,9 @@ struct camp_target {
 // overstated two elk (4 needed; opponents take them with 2-3) and hid that
 // four elk are too many for four (corridors: 44 deaths a game to that pack).
 // safety = 0.75 gives 3 for two elk, 4 for three elk, 5 for four elk.
-constexpr float assumed_dps = 70.0f;   // per champion: basic attack plus spells
-constexpr float assumed_tank = 1100.0f;
-constexpr float safety = 0.75f;
+using params::assumed_dps;
+using params::assumed_tank;
+using params::safety;
 
 // Monster stats from the SDK (engine 1.0.0). camp.base_stats() needs the camp
 // in vision (engine error 98), so it can't be used to precompute the whole map.
@@ -483,8 +484,8 @@ int estimate_needed(const std::vector<monster_stats>& camps, float dps = assumed
 // (corridors' four-elk pack needs ~7 by the model) is never taken on
 // headcount alone, only when live stats say we win; v10 clamped the estimate
 // to 4 and sent four fresh champions into that pack all game.
-constexpr int max_claimants = 4;
-constexpr std::uint16_t near_walk = 6;
+using params::max_claimants;
+using params::near_walk;
 
 const std::vector<camp_target>& camp_targets() {
     static const auto targets = [] {
@@ -619,7 +620,7 @@ bool can_take(std::size_t index) {
         int present = 0;
         for (const auto& ally : turn.live_allies) {
             if (!target.near.is_set(ally.position)) continue;
-            dps += ally.strength + ally.focus / 4;
+            dps += ally.strength + ally.focus * params::focus_weight;
             pooled_health += ally.health;
             ++present;
         }
@@ -743,7 +744,7 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
     }();
     // Champions like us it would take, by our live stats: shrinks as we buy
     // items, so a pack skipped early comes back into play later.
-    const float my_dps = cambc::self().strength() + cambc::self().focus() / 4;
+    const float my_dps = cambc::self().strength() + cambc::self().focus() * params::focus_weight;
     const float my_tank = cambc::self().max_health();
     // Our stats only change when we buy, so keep the estimates until they do:
     // recomputing them every call was ~10k fuel a turn on corridors.
@@ -799,8 +800,9 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
         for (std::size_t i = 0; i < targets.size(); ++i) {
             if (!available(i, allow_overfill)) continue;
             const int nearest = distance_of(i);
-            if (gems_first && gold_only(i) && nearest > 6) continue;
-            const int score = nearest * 8 - static_cast<int>(targets[i].gems) - 30 * std::min(others_claiming(i), 1);
+            if (gems_first && gold_only(i) && nearest > params::gold_detour) continue;
+            const int score = nearest * params::distance_weight - static_cast<int>(targets[i].gems)
+                - params::claim_bonus * std::min(others_claiming(i), 1);
             if (!best || score < best_score) { best = i; best_score = score; }
         }
         return best;
@@ -847,7 +849,7 @@ bool under_camp_attack() {
 
 // ---------------------------------------------------------------- gems
 
-constexpr std::uint32_t bank_threshold = 40;
+using params::bank_threshold;
 
 // Enemy altar locks block our tributes (ours don't). v2 skipped any locked
 // altar and wandered with a full bag; the ladder team placed 7-11 locks a game.
@@ -926,6 +928,9 @@ bool try_lock_enemy_tribute(const std::vector<cambc::champion>& enemies) {
 } // namespace
 
 void Bot::play_turn() {
+    // Tuning games only measure the opening, so end them early (statistics
+    // are only written for finished games).
+    if (params::resign_round && cambc::round_number() >= params::resign_round) cambc::resign();
     moved_this_turn = false;
     cast_exclusive_this_turn = false;
     auto& me = cambc::self();
@@ -953,7 +958,7 @@ void Bot::play_turn() {
 
     const auto enemies = exposed(cambc::vision::champions(team::enemy));
     const bool at_spawn = cambc::map::spawn_region(team::ally).is_set(me.position());
-    const auto* threat = weakest_within(enemies, 4);
+    const auto* threat = weakest_within(enemies, params::threat_radius);
 
     // Tavi's passive lets him buy shards anywhere on the map.
     if (!at_spawn && me.passive() == cambc::passive_type::remote_shop) buy_items();
@@ -961,7 +966,7 @@ void Bot::play_turn() {
     if (at_spawn) {
         buy_items();
         // Spawn heals us; leave topped up instead of walking out half dead.
-        if (!threat && me.health() < me.max_health() * 0.9f) return;
+        if (!threat && me.health() < me.max_health() * params::spawn_heal_health) return;
     }
 
     const float health_fraction = me.health() / me.max_health();
@@ -983,7 +988,7 @@ void Bot::play_turn() {
     // Retreat only when badly hurt. v4 also backed off whenever it looked
     // outmatched; the teams beating it on the ladder just keep fighting, and a
     // local bot playing their way beat v4 24 of 34 games.
-    if (!at_spawn && health_fraction < 0.35f) {
+    if (!at_spawn && health_fraction < params::retreat_health) {
         write_claim(no_claim);
         claimed_camp.reset();
         // Damage cancels recall, so first walk out of reach: monsters don't
@@ -1019,7 +1024,7 @@ void Bot::play_turn() {
     // (no enemies around yet) that started 34 altar trips across 12 maps with
     // a median bag of 22 gems, 9% of all opening turns plus the walks back.
     // Low health on its own is handled by the retreat at 35%.
-    const bool hurt = me.health() < me.max_health() * 0.6f;
+    const bool hurt = me.health() < me.max_health() * params::hurt_health;
     const bool small_bag = me.gem_count() < bank_threshold; // one wolf group pays 22
     if (me.gem_count() == 0) banking = false;
     if (me.gem_count() >= bank_threshold || (me.gem_count() > 0 && hurt && (!small_bag || !enemies.empty())))
@@ -1034,13 +1039,13 @@ void Bot::play_turn() {
 
     // Hunt: go after the weakest enemy within 8 tiles. (v4 only chased with a
     // clear power edge; guarding against bad odds tested no better than this.)
-    if (const auto* target = weakest_within(enemies, 8); target) {
+    if (const auto* target = weakest_within(enemies, params::hunt_radius); target) {
         if (try_dash_toward(*target)) { hit(*target); return; }
         if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { hit(*target); return; }
     }
 
     // Go shopping once a full emblem's worth of gold is waiting.
-    if (!at_spawn && me.gold_count() >= 150 && me.gem_count() == 0 && enemies.empty()) {
+    if (!at_spawn && me.gold_count() >= params::shop_gold && me.gem_count() == 0 && enemies.empty()) {
         write_claim(no_claim);
         claimed_camp.reset();
         attempt([&] { me.recall(); return true; });
@@ -1071,8 +1076,8 @@ void Bot::play_turn() {
     // over. Give the group up for a while if they still don't show.
     // The give-up check comes first: in v3 it sat after the bank branch's
     // return and never ran, so champions waited at one camp for 200+ turns.
-    if (++waiting_turns > 25) {
-        ready_round()[*claimed_camp] = cambc::round_number() + 40;
+    if (++waiting_turns > params::give_up_turns) {
+        ready_round()[*claimed_camp] = cambc::round_number() + params::give_up_cooldown;
         claimed_camp.reset();
         waiting_turns = 0;
         write_claim(no_claim);
@@ -1087,7 +1092,7 @@ void Bot::play_turn() {
         return;
     }
     if (waiting_turns > 5 && enemies.empty()
-        && (me.health() < me.max_health() * 0.8f || me.gold_count() >= 150)) {
+        && (me.health() < me.max_health() * 0.8f || me.gold_count() >= params::shop_gold)) {
         write_claim(no_claim);
         claimed_camp.reset();
         waiting_turns = 0;
