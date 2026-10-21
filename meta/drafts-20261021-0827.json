@@ -1,0 +1,5408 @@
+{
+ "scraped_at": "20261021-0827",
+ "top": 10,
+ "games": [
+  {
+   "match_id": "8c2104c5-e7a2-4c60-90b6-7aafea5a8674",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01starfish",
+   "rounds": 1550,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1140,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 348,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "3ccd1af8-b8f7-48fb-be5a-00b4ae5b27c5",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "00eight",
+   "rounds": 1035,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 360,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "bb5439e9-4297-4298-96f5-dd00d7e0ff05",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "00corners",
+   "rounds": 814,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1020,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 112,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "2eb85af3-f951-471f-8615-9a786b0bb42e",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "00rows",
+   "rounds": 1542,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1017,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 950,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "cf6d74c6-80a6-4791-beed-e68643623785",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01concentrated_wealth",
+   "rounds": 1368,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1030,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 243,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "98bd1317-9c7e-499e-a089-c55a3adce636",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 864,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 776,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1038,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "f01bb9be-60e9-4002-b6de-a43412895f4b",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01shortcut",
+   "rounds": 1335,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1074,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ],
+   "opponent": "procless",
+   "opponent_score": 621,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "815a22f8-7900-41de-953d-43e69e3e6fa5",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "00lanes",
+   "rounds": 1019,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 806,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1017,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "ca4ddcee-6d39-48cc-a260-eac3a48f0017",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "00contest",
+   "rounds": 1172,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 0,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "78db18c3-a37d-449a-aaba-e5098cb6994d",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01concentrated_wealth",
+   "rounds": 1237,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1011,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 540,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "ef9ea176-e8d3-4837-9b59-93088d47e1c5",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "a",
+   "map": "00swirl",
+   "rounds": 973,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1047,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 61,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "0b5f78ef-a2de-4f28-bd78-636aa95b285b",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "a",
+   "map": "00quadrants",
+   "rounds": 640,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 947,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 1030,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "5ad0ec41-d694-411f-9249-fead63a623d9",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "a",
+   "map": "01shortcut",
+   "rounds": 1133,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 290,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "d129f412-7a6b-4b96-b711-b970c04e5376",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "a",
+   "map": "01starvation",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 784,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 600,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "372d11a4-fd79-4bde-9df7-d023de975f69",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "a",
+   "map": "00pilgrimage",
+   "rounds": 1962,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1037,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 979,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "18b77843-47fb-4ea4-a0d9-fbc3e7d481a5",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01hooks",
+   "rounds": 1185,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 33,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "9b1ab2ad-eeef-4c0d-897a-c690b5fa43ca",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01starvation",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 608,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 716,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "09861828-e3a2-466d-ba0d-a37d0e077d6c",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01the_farm",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 392,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 258,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "8ca2e0bc-5db8-4ed3-b4aa-e9ad2319b1c5",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 432,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 136,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "3bb41d5e-e79d-4eb7-8203-b1399d43c5a6",
+   "rank": 1,
+   "team": "Intercontinental Fish",
+   "rating": 2265,
+   "side": "b",
+   "map": "00quadrants",
+   "rounds": 571,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 902,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 1026,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "c36709fe-76d6-4a0c-a5b9-7d9878027c49",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00swirl",
+   "rounds": 879,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 86,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 1005,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "ec777c13-47b8-406f-8d00-9dcc778800fd",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "01big_world",
+   "rounds": 906,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1019,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 538,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "d5f70653-6f39-4dcf-a2ef-3b1e4b282339",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00elkring",
+   "rounds": 861,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 924,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "prism"
+   ]
+  },
+  {
+   "match_id": "6e454dd8-aa14-4f8a-a342-cf24d9c99d75",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00corners",
+   "rounds": 782,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 363,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 1014,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "c589febe-af98-4572-941f-45cf6d28d103",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "01starfish",
+   "rounds": 1290,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 626,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 1009,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "17f04960-26bf-40ef-8a0f-ff12d9b503f9",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00contest",
+   "rounds": 1924,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 600,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "e4f029b4-d1df-47b0-a457-54c2f6ec089d",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00interlock",
+   "rounds": 1057,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 200,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 1015,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "bef5b802-08b0-4897-80ca-a392ffd7a769",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00quadrants",
+   "rounds": 582,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1027,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 955,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "9c1b7cc3-3d48-4080-a36f-bac058e2ec8e",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00elkring",
+   "rounds": 963,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 891,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "bdce5d30-b186-475c-b855-b8831f29a076",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "b",
+   "map": "00pilgrimage",
+   "rounds": 1683,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1021,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 906,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "236e6c5a-d7b8-4677-93aa-0dea8368332b",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01corridors",
+   "rounds": 1066,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1058,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 278,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "f8cbb071-60bd-4af0-b0fa-811c52f242e2",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01shortcut",
+   "rounds": 964,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1022,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 284,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "1ba14b01-d03f-4fe6-8d8b-abdefc87bb44",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01islands",
+   "rounds": 906,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1028,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 470,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "3cefcc74-2e1a-42a0-ab5c-00792c1bf38d",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "00reverse_spiral",
+   "rounds": 1126,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 339,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "f1d9cdce-7f3b-40bc-8163-b577330453d8",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "00packs",
+   "rounds": 1180,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 736,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1006,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "0c4314c6-2618-43b8-8077-c8be62256924",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "00elkring",
+   "rounds": 848,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "procless",
+   "opponent_score": 968,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "3a284bee-faa3-4c65-b44e-e876db93ff3b",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01concentrated_wealth",
+   "rounds": 1425,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1046,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "procless",
+   "opponent_score": 937,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "13246634-b23c-47b6-9447-8ba41c6f9e7c",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01gold_rush",
+   "rounds": 1500,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 165,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "a9974988-4270-40bd-b79b-1703887f289b",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01elk_arena",
+   "rounds": 1650,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 396,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1044,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "040e76e5-8ad2-47bf-ab02-6a9d75173a3b",
+   "rank": 2,
+   "team": ":3",
+   "rating": 2162,
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 1166,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 99,
+   "draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "fa41372a-da29-4cd7-b68d-fb6ea9cdc8ac",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00monolith",
+   "rounds": 1367,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1006,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 555,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "34c7f15e-51f3-41c1-bef2-4fef004f833f",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 1399,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1998,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 662,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "373ce02b-2d3b-46dd-861b-e8fda67ad51f",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "01broken_curve",
+   "rounds": 986,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1011,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 734,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "4de77b26-284d-4737-8f6e-d947892c5d47",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00split",
+   "rounds": 794,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1015,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 576,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "e20c68da-1b3d-4b4b-829d-18ce2f9d7312",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00fragment",
+   "rounds": 1581,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1014,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 10,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "98bd1317-9c7e-499e-a089-c55a3adce636",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "01broken_curve",
+   "rounds": 864,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1038,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 776,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "f01bb9be-60e9-4002-b6de-a43412895f4b",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "01shortcut",
+   "rounds": 1335,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 621,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1074,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "815a22f8-7900-41de-953d-43e69e3e6fa5",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00lanes",
+   "rounds": 1019,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1017,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 806,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "ca4ddcee-6d39-48cc-a260-eac3a48f0017",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00contest",
+   "rounds": 1172,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "78db18c3-a37d-449a-aaba-e5098cb6994d",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "01concentrated_wealth",
+   "rounds": 1237,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 540,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1011,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "3a84a404-e30b-4fb3-ae68-17dff8b87393",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00swirl",
+   "rounds": 1716,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 964,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 1010,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "f566db52-901a-486c-9e71-930080afbab8",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 1689,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 83,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 1698,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "7ec13bd4-3a7a-4e6e-b153-326f438d376a",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00pilgrimage",
+   "rounds": 1759,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 426,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "8c1d83f6-d11a-483b-8b13-57d321af040b",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00corners",
+   "rounds": 809,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 307,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "17476e9d-325d-4c4b-a8b3-b174fde67e8a",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "a",
+   "map": "00ambush",
+   "rounds": 1178,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1007,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 656,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "0c4314c6-2618-43b8-8077-c8be62256924",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "b",
+   "map": "00elkring",
+   "rounds": 848,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 968,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "3a284bee-faa3-4c65-b44e-e876db93ff3b",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "b",
+   "map": "01concentrated_wealth",
+   "rounds": 1425,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 937,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1046,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "13246634-b23c-47b6-9447-8ba41c6f9e7c",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "b",
+   "map": "01gold_rush",
+   "rounds": 1500,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": ":3",
+   "opponent_score": 165,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "a9974988-4270-40bd-b79b-1703887f289b",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "b",
+   "map": "01elk_arena",
+   "rounds": 1650,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1044,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ],
+   "opponent": ":3",
+   "opponent_score": 396,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "040e76e5-8ad2-47bf-ab02-6a9d75173a3b",
+   "rank": 3,
+   "team": "procless",
+   "rating": 2112,
+   "side": "b",
+   "map": "01hooks",
+   "rounds": 1166,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": ":3",
+   "opponent_score": 99,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "a7f38714-3867-4a8d-98bd-faf7d170607e",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01big_world",
+   "rounds": 967,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 601,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "cfd7bebd-7263-44e8-8e08-6aff6ef43c31",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01gold_rush",
+   "rounds": 1732,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 539,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "4d03f29a-6019-493d-ae09-c532b505d8d9",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01broken_curve",
+   "rounds": 969,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 836,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "1425337c-c849-4356-8993-fb03256eb4a9",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "00expanse",
+   "rounds": 1082,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1043,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 628,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "fbb5c88e-943d-41ac-9e91-648d17041e1c",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01fracture",
+   "rounds": 1316,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1029,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 470,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "3a3b9fe9-cadc-4c83-931e-11dd87e6befe",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01the_farm",
+   "rounds": 1295,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1017,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 829,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin"
+   ]
+  },
+  {
+   "match_id": "787b7c95-f2d7-4f0d-ac8a-8ae031d173e0",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "00packs",
+   "rounds": 866,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 68,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin"
+   ]
+  },
+  {
+   "match_id": "a0d979b1-3252-4ce4-be6c-daa708d18322",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01starvation",
+   "rounds": 1864,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1072,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 220,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "8f527440-a781-43a4-95ed-9aa9f6be7398",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "00ambush",
+   "rounds": 1324,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 648,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "5b7ac655-4486-4fa9-af7b-b6182ff20e42",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "a",
+   "map": "01broken_curve",
+   "rounds": 1137,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 961,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin"
+   ]
+  },
+  {
+   "match_id": "236e6c5a-d7b8-4677-93aa-0dea8368332b",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "01corridors",
+   "rounds": 1066,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 278,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1058,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "f8cbb071-60bd-4af0-b0fa-811c52f242e2",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "01shortcut",
+   "rounds": 964,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 284,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1022,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "1ba14b01-d03f-4fe6-8d8b-abdefc87bb44",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "01islands",
+   "rounds": 906,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 470,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1028,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "3cefcc74-2e1a-42a0-ab5c-00792c1bf38d",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "00reverse_spiral",
+   "rounds": 1126,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 339,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1005,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "f1d9cdce-7f3b-40bc-8163-b577330453d8",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "00packs",
+   "rounds": 1180,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1006,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": ":3",
+   "opponent_score": 736,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "7a144c23-49f1-44c8-99b2-335f5577065a",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "00eight",
+   "rounds": 1423,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 654,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "cb854c62-ee73-428b-a5d4-db1d661e5bf8",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "00swirl",
+   "rounds": 838,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1019,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 67,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "29c3015f-1ebc-417e-b7ae-29f56b7f51e2",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "00monolith",
+   "rounds": 903,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 391,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "afced34b-2fb5-45bd-ad24-5c1fb88c2913",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "01elk_arena",
+   "rounds": 1152,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 36,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "15bc7187-b5a8-4032-a986-77bc4d363cd7",
+   "rank": 4,
+   "team": "Pantheon",
+   "rating": 2096,
+   "side": "b",
+   "map": "00collision",
+   "rounds": 1465,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 358,
+   "draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 1024,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "c36709fe-76d6-4a0c-a5b9-7d9878027c49",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00swirl",
+   "rounds": 879,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": ":3",
+   "opponent_score": 86,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "ec777c13-47b8-406f-8d00-9dcc778800fd",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01big_world",
+   "rounds": 906,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 538,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1019,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "d5f70653-6f39-4dcf-a2ef-3b1e4b282339",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00elkring",
+   "rounds": 861,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 924,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "prism"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "6e454dd8-aa14-4f8a-a342-cf24d9c99d75",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00corners",
+   "rounds": 782,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1014,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": ":3",
+   "opponent_score": 363,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "c589febe-af98-4572-941f-45cf6d28d103",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01starfish",
+   "rounds": 1290,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1009,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": ":3",
+   "opponent_score": 626,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "73201966-3cb5-406f-aeb5-150ed2147660",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01yellow_brick_road",
+   "rounds": 904,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 654,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "1c3aed0d-d65e-4a89-80c6-41be626be47a",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01starfish",
+   "rounds": 1788,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 746,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 1032,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "6d51f954-2524-4bb5-a27e-f85b2a837f11",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00fragment",
+   "rounds": 1431,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "stellar"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 126,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "8f2e5cdb-790e-4790-936b-54cf4f7213dc",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01big_world",
+   "rounds": 1039,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 725,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "vesper_vale",
+    "cassi_and_issac",
+    "varg",
+    "vendetta",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "54aa2e34-cbfd-48cf-b908-7675bea7a648",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00monolith",
+   "rounds": 1531,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1002,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "ryth",
+    "stellar",
+    "tavi"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 931,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "6b0c266f-aecc-4182-8fd0-e1aeb88dc916",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01islands",
+   "rounds": 987,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 551,
+   "draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "varg",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "c01edf04-ece7-4fc9-b6f2-59c9eaeb2d7a",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01gold_rush",
+   "rounds": 1405,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1079,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "stellar"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 66,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "453b1fb3-5cf9-4eb3-86c2-95e05fa8830c",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00stampede",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 160,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 800,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "b48b1fd3-503e-4c7f-a7e3-0ae6545f8b0b",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01broken_curve",
+   "rounds": 1045,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 652,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "bfd36e0d-9a1c-4beb-aa38-8e5f2123b937",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 1167,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 1202,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "18b77843-47fb-4ea4-a0d9-fbc3e7d481a5",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 1185,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 33,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "9b1ab2ad-eeef-4c0d-897a-c690b5fa43ca",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01starvation",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 716,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 608,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "09861828-e3a2-466d-ba0d-a37d0e077d6c",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01the_farm",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 258,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 392,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "8ca2e0bc-5db8-4ed3-b4aa-e9ad2319b1c5",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 136,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 432,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "3bb41d5e-e79d-4eb7-8203-b1399d43c5a6",
+   "rank": 5,
+   "team": "new team(4)",
+   "rating": 2055,
+   "side": "a",
+   "map": "00quadrants",
+   "rounds": 571,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1026,
+   "draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 902,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "8c2104c5-e7a2-4c60-90b6-7aafea5a8674",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "01starfish",
+   "rounds": 1550,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 348,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1140,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "3ccd1af8-b8f7-48fb-be5a-00b4ae5b27c5",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00eight",
+   "rounds": 1035,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 360,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "bb5439e9-4297-4298-96f5-dd00d7e0ff05",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00corners",
+   "rounds": 814,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 112,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1020,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "2eb85af3-f951-471f-8615-9a786b0bb42e",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00rows",
+   "rounds": 1542,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 950,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1017,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "cf6d74c6-80a6-4791-beed-e68643623785",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "01concentrated_wealth",
+   "rounds": 1368,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 243,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1030,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "65431063-6ac2-464c-96db-6b8d75625064",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00swirl",
+   "rounds": 970,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 121,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "ee4b98cd-0066-470b-a087-284089fbfde6",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00eight",
+   "rounds": 850,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 70,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "db2dc6a9-bb50-4fd3-8dab-f3a73a7acc0c",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00corners",
+   "rounds": 1067,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 575,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 1004,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "43f381cd-2184-4bb6-998f-43b73bafe0f9",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "01islands",
+   "rounds": 1082,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1025,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 683,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "0c6518bc-df32-4bf5-a9d0-52c27f91614b",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 1105,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1071,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 0,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "5297ea6e-1551-488a-b015-36fdeeee481c",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "b",
+   "map": "01corridors",
+   "rounds": 1640,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 972,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 1065,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "1df176cb-2928-4925-aaa3-98aa73b92c97",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 1696,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1370,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 213,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "16811563-a3e3-4206-b99c-e0da85cd7f20",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "b",
+   "map": "00rushbait_v2",
+   "rounds": 1423,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 556,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "tavi",
+    "vendetta",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "b7b0847a-18c2-48ec-a5f9-6bcf66336734",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "b",
+   "map": "00ambush",
+   "rounds": 1339,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1006,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 771,
+   "opponent_draft": [
+    "vesper_vale",
+    "cassi_and_issac",
+    "varg",
+    "vendetta",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "510e6743-38f7-4e36-92d2-f87fd6f08db8",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "b",
+   "map": "01yellow_brick_road",
+   "rounds": 1195,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 471,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "7a144c23-49f1-44c8-99b2-335f5577065a",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00eight",
+   "rounds": 1423,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 654,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "cb854c62-ee73-428b-a5d4-db1d661e5bf8",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00swirl",
+   "rounds": 838,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 67,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1019,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "29c3015f-1ebc-417e-b7ae-29f56b7f51e2",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00monolith",
+   "rounds": 903,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 391,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1008,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "afced34b-2fb5-45bd-ad24-5c1fb88c2913",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "01elk_arena",
+   "rounds": 1152,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 36,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1008,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "15bc7187-b5a8-4032-a986-77bc4d363cd7",
+   "rank": 6,
+   "team": "Sponge(Albert and Bob)",
+   "rating": 2048,
+   "side": "a",
+   "map": "00collision",
+   "rounds": 1465,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1024,
+   "draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 358,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "e42e6db2-bb03-4cce-a8d6-a77bb0ab07c1",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 1020,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 815,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin"
+   ]
+  },
+  {
+   "match_id": "6bc5a327-13b4-446f-a2e3-bd5580e9aafc",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "00elkring",
+   "rounds": 1015,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 528,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "7ddd4496-5184-426f-aae3-e184398a4fb1",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 515,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "67df1f1c-7480-4bda-859a-b0c0555870b3",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "01big_world",
+   "rounds": 1221,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1024,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 678,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "a6b434e6-5aba-491b-afc3-9984a40a13e2",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "00contest",
+   "rounds": 1728,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "17f04960-26bf-40ef-8a0f-ff12d9b503f9",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00contest",
+   "rounds": 1924,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 600,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "e4f029b4-d1df-47b0-a457-54c2f6ec089d",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00interlock",
+   "rounds": 1057,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1015,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth"
+   ],
+   "opponent": ":3",
+   "opponent_score": 200,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "bef5b802-08b0-4897-80ca-a392ffd7a769",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00quadrants",
+   "rounds": 582,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 955,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1027,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ren",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "9c1b7cc3-3d48-4080-a36f-bac058e2ec8e",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00elkring",
+   "rounds": 963,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 891,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "bdce5d30-b186-475c-b855-b8831f29a076",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00pilgrimage",
+   "rounds": 1683,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 906,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": ":3",
+   "opponent_score": 1021,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "vesper_vale",
+    "marcella",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "ef9ea176-e8d3-4837-9b59-93088d47e1c5",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "00swirl",
+   "rounds": 973,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 61,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1047,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "0b5f78ef-a2de-4f28-bd78-636aa95b285b",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "00quadrants",
+   "rounds": 640,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1030,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 947,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "5ad0ec41-d694-411f-9249-fead63a623d9",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "01shortcut",
+   "rounds": 1133,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 290,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1010,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "d129f412-7a6b-4b96-b711-b970c04e5376",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "01starvation",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 600,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 784,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "372d11a4-fd79-4bde-9df7-d023de975f69",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "b",
+   "map": "00pilgrimage",
+   "rounds": 1962,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 979,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Intercontinental Fish",
+   "opponent_score": 1037,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "30f36d78-3f2d-4ef7-81c2-a1f5b9acf967",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "01starfish",
+   "rounds": 1052,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1019,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 132,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "061ee057-0229-4673-9080-c5496a9010e8",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "01corridors",
+   "rounds": 1418,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1011,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 741,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "a841656d-dd16-41d5-891c-ec62348dcbcb",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "01yellow_brick_road",
+   "rounds": 758,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 519,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 1007,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "58b9bd62-171e-48a1-ae35-e3014a05ebc4",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00corners",
+   "rounds": 864,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 450,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "6a333a77-92fd-4512-9a29-6aecf39ab0f2",
+   "rank": 7,
+   "team": "EMPEROR Tung",
+   "rating": 2047,
+   "side": "a",
+   "map": "00split",
+   "rounds": 950,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 591,
+   "draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ],
+   "opponent": "Trzy Kwaterki",
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "0be60e45-92bc-414c-b4bd-576ea8b333f5",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 1087,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 0,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "27149942-bbb7-4c10-b6d7-f2631299d696",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00swirl",
+   "rounds": 993,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1009,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 173,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "45ca63c8-5cd3-4bda-8ca7-46473f87e52c",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01starfish",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 885,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 851,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "63a4a540-0547-45cb-9ab8-3b3cea71a23f",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00collision",
+   "rounds": 1313,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1014,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 366,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "c756d167-b361-479c-b2ff-92841b74edf4",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00pilgrimage",
+   "rounds": 1725,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1033,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "NEETCoders",
+   "opponent_score": 302,
+   "opponent_draft": [
+    "vesper_vale",
+    "cassi_and_issac",
+    "varg",
+    "vendetta",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "b2e2e179-6b86-4a71-a3d6-24b48d128558",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 1732,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 165,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "5407ca49-37cc-407d-a416-862832172a69",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00lanes",
+   "rounds": 1163,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 618,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "9e8c42d5-0d8e-4a41-99e2-f5282af92150",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01elk_arena",
+   "rounds": 1326,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 1008,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "8e0b4492-457c-4539-b0c0-05746d28b5bb",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00quadrants",
+   "rounds": 788,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1002,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 737,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "eeb5a629-eece-4832-9f0b-3c4a7765ac97",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01starvation",
+   "rounds": 1994,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1007,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "F\u00fcrFortnite",
+   "opponent_score": 159,
+   "opponent_draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "c0ac6f84-9ba3-45f4-a37d-a9b07928bb0e",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "b",
+   "map": "00elkring",
+   "rounds": 745,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 286,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "a97693a9-feee-40cf-9c1a-b468f103597a",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "b",
+   "map": "00reverse_spiral",
+   "rounds": 1345,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1039,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 345,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "179d60a4-df8d-40cc-82c2-fe972889a99f",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "b",
+   "map": "00split",
+   "rounds": 1038,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 936,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 1022,
+   "opponent_draft": [
+    "marcella",
+    "ren",
+    "heart_of_ruin",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "75fd4bef-f061-41ef-bc1c-fa64f64376bd",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 1164,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1260,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 732,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin"
+   ]
+  },
+  {
+   "match_id": "23a0c3e9-07da-41d1-a84a-a0784f8fe6e6",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "b",
+   "map": "00collision",
+   "rounds": 1610,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1102,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin"
+   ],
+   "opponent": "Zarzorki",
+   "opponent_score": 660,
+   "opponent_draft": [
+    "stellar",
+    "ren",
+    "heart_of_ruin"
+   ]
+  },
+  {
+   "match_id": "d2b70516-5b22-44a2-8406-0bb0baa2cb06",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00reverse_spiral",
+   "rounds": 1573,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1025,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ],
+   "opponent": "policy wonk",
+   "opponent_score": 757,
+   "opponent_draft": [
+    "marcella",
+    "vesper_vale",
+    "tavi",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "4973a2ea-4b79-4ed6-9013-73fd67e21520",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "00eight",
+   "rounds": 1175,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 82,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "policy wonk",
+   "opponent_score": 1016,
+   "opponent_draft": [
+    "marcella",
+    "vesper_vale",
+    "tavi",
+    "willow",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "e89f4a4a-6544-49f7-aa46-478346b38f8a",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01big_world",
+   "rounds": 1093,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 508,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "policy wonk",
+   "opponent_score": 1046,
+   "opponent_draft": [
+    "marcella",
+    "vesper_vale",
+    "tavi",
+    "willow",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "993820b3-67bc-4f20-b287-b77d7de5f2d8",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 927,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ],
+   "opponent": "policy wonk",
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "marcella",
+    "vesper_vale",
+    "tavi",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "9c12fd0e-c2d4-4c68-a251-cba57e2c392d",
+   "rank": 8,
+   "team": "Nanyang Technological University",
+   "rating": 2040,
+   "side": "a",
+   "map": "01fracture",
+   "rounds": 1471,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1092,
+   "draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ],
+   "opponent": "policy wonk",
+   "opponent_score": 750,
+   "opponent_draft": [
+    "marcella",
+    "vesper_vale",
+    "tavi",
+    "willow",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "a7f38714-3867-4a8d-98bd-faf7d170607e",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01big_world",
+   "rounds": 967,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 601,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1005,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "cfd7bebd-7263-44e8-8e08-6aff6ef43c31",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01gold_rush",
+   "rounds": 1732,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 539,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "4d03f29a-6019-493d-ae09-c532b505d8d9",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 969,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 836,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "1425337c-c849-4356-8993-fb03256eb4a9",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00expanse",
+   "rounds": 1082,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 628,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1043,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "fbb5c88e-943d-41ac-9e91-648d17041e1c",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01fracture",
+   "rounds": 1316,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 470,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Pantheon",
+   "opponent_score": 1029,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "vesper_vale",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "65431063-6ac2-464c-96db-6b8d75625064",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00swirl",
+   "rounds": 970,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 121,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 1008,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "ee4b98cd-0066-470b-a087-284089fbfde6",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00eight",
+   "rounds": 850,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 70,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "db2dc6a9-bb50-4fd3-8dab-f3a73a7acc0c",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00corners",
+   "rounds": 1067,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 575,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "43f381cd-2184-4bb6-998f-43b73bafe0f9",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01islands",
+   "rounds": 1082,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 683,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 1025,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vendetta",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "0c6518bc-df32-4bf5-a9d0-52c27f91614b",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 1105,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Sponge(Albert and Bob)",
+   "opponent_score": 1071,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "3a84a404-e30b-4fb3-ae68-17dff8b87393",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00swirl",
+   "rounds": 1716,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1010,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_score": 964,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "f566db52-901a-486c-9e71-930080afbab8",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 1689,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1698,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 83,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "7ec13bd4-3a7a-4e6e-b153-326f438d376a",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00pilgrimage",
+   "rounds": 1759,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 426,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1005,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "8c1d83f6-d11a-483b-8b13-57d321af040b",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00corners",
+   "rounds": 809,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 307,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1008,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "17476e9d-325d-4c4b-a8b3-b174fde67e8a",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00ambush",
+   "rounds": 1178,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 656,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1007,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "30f36d78-3f2d-4ef7-81c2-a1f5b9acf967",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01starfish",
+   "rounds": 1052,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 132,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 1019,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "061ee057-0229-4673-9080-c5496a9010e8",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01corridors",
+   "rounds": 1418,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 741,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 1011,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "a841656d-dd16-41d5-891c-ec62348dcbcb",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "01yellow_brick_road",
+   "rounds": 758,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1007,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 519,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "58b9bd62-171e-48a1-ae35-e3014a05ebc4",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00corners",
+   "rounds": 864,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 450,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "6a333a77-92fd-4512-9a29-6aecf39ab0f2",
+   "rank": 9,
+   "team": "Trzy Kwaterki",
+   "rating": 2016,
+   "side": "b",
+   "map": "00split",
+   "rounds": 950,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "marcella",
+    "heart_of_ruin",
+    "stellar",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "EMPEROR Tung",
+   "opponent_score": 591,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ren",
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "fa41372a-da29-4cd7-b68d-fb6ea9cdc8ac",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "00monolith",
+   "rounds": 1367,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 555,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1006,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "34c7f15e-51f3-41c1-bef2-4fef004f833f",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 1399,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 662,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1998,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "373ce02b-2d3b-46dd-861b-e8fda67ad51f",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 986,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 734,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1011,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "4de77b26-284d-4737-8f6e-d947892c5d47",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "00split",
+   "rounds": 794,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 576,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1015,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth",
+    "marcella",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "e20c68da-1b3d-4b4b-829d-18ce2f9d7312",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "00fragment",
+   "rounds": 1581,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 10,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "procless",
+   "opponent_score": 1014,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "b2e2e179-6b86-4a71-a3d6-24b48d128558",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01hooks",
+   "rounds": 1732,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 165,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Nanyang Technological University",
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "5407ca49-37cc-407d-a416-862832172a69",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "00lanes",
+   "rounds": 1163,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 618,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Nanyang Technological University",
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "9e8c42d5-0d8e-4a41-99e2-f5282af92150",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01elk_arena",
+   "rounds": 1326,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Nanyang Technological University",
+   "opponent_score": 0,
+   "opponent_draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "8e0b4492-457c-4539-b0c0-05746d28b5bb",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "00quadrants",
+   "rounds": 788,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 737,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Nanyang Technological University",
+   "opponent_score": 1002,
+   "opponent_draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "eeb5a629-eece-4832-9f0b-3c4a7765ac97",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01starvation",
+   "rounds": 1994,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 159,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "Nanyang Technological University",
+   "opponent_score": 1007,
+   "opponent_draft": [
+    "vendetta",
+    "vesper_vale",
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "6b0c266f-aecc-4182-8fd0-e1aeb88dc916",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01islands",
+   "rounds": 987,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1000,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 551,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "vesper_vale",
+    "varg",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "c01edf04-ece7-4fc9-b6f2-59c9eaeb2d7a",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01gold_rush",
+   "rounds": 1405,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 66,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 1079,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "453b1fb3-5cf9-4eb3-86c2-95e05fa8830c",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "00stampede",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 800,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 160,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "b48b1fd3-503e-4c7f-a7e3-0ae6545f8b0b",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 1045,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 652,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 1010,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "bfd36e0d-9a1c-4beb-aa38-8e5f2123b937",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "b",
+   "map": "01boss_battle",
+   "rounds": 1167,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1202,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "new team(4)",
+   "opponent_score": 0,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "varg",
+    "cassi_and_issac",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "e3b18d47-1a38-40e4-a425-78d7811361a0",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "a",
+   "map": "00ambush",
+   "rounds": 1399,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1001,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "hello",
+   "opponent_score": 801,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "marcella",
+    "heart_of_ruin",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "61c73f85-4302-418f-88af-b7df706878db",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "a",
+   "map": "00reverse_spiral",
+   "rounds": 1737,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 416,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "hello",
+   "opponent_score": 1031,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "ryth",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "1eac9ebb-b704-43b9-8233-69ad9bccbaf7",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "a",
+   "map": "00fragment",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 973,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "hello",
+   "opponent_score": 224,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "5240ea41-9823-4c78-a9a1-232e5797aa48",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "a",
+   "map": "01yellow_brick_road",
+   "rounds": 1344,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren",
+    "ryth",
+    "marcella"
+   ],
+   "opponent": "hello",
+   "opponent_score": 236,
+   "opponent_draft": [
+    "marcella",
+    "cassi_and_issac",
+    "heart_of_ruin",
+    "ren",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "e706af40-4b09-49c2-b3d3-b13f060b8542",
+   "rank": 10,
+   "team": "F\u00fcrFortnite",
+   "rating": 2016,
+   "side": "a",
+   "map": "01broken_curve",
+   "rounds": 913,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 563,
+   "draft": [
+    "stellar",
+    "heart_of_ruin",
+    "ren"
+   ],
+   "opponent": "hello",
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "heart_of_ruin",
+    "marcella",
+    "ren"
+   ]
+  }
+ ]
+}
