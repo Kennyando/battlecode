@@ -5,3 +5,5 @@ matches/
 replays/
 bots/*/build/
 bots/*/target/
+bots/tune-*/
+meta/tuning/
