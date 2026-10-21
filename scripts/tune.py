@@ -1,15 +1,15 @@
-"""Tune v13's numbers (bots/v13/src/params.h) by playing local games.
+"""Tune the bot's numbers (bots/v17/src/params.h) by playing local games.
 
 Each generation the optimiser (separable CMA-ES, no dependencies) proposes a
 batch of candidate settings. Every candidate, plus the unchanged defaults as
 a baseline, plays the same set of games: a few maps from the pool against
-the idle bot, v12 and v13. Candidates resign at --resign-round, because the
+the idle bot, v15 and v16. Candidates resign at --resign-round, because the
 opening decides games (HANDOVER.md) and a short game is ~4x faster.
 
 A candidate's score is its farming relative to the baseline on the same
-games: gold by rounds 150 and 300, gems collected by 300, gems banked by the
-end, minus a penalty for deaths. 0 means "as good as v13", +0.3 means about
-10% better across the board.
+games: gold by rounds 100, 150 and 300, gems collected by 300, gems banked by
+the end, minus a penalty for deaths. 0 means "as good as the defaults", +0.3
+means about 10% better across the board.
 
 Run it from your own terminal; it saves after every generation, so rerunning
 the same command resumes where it stopped:
@@ -41,7 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOTS = ROOT / "bots"
-TEMPLATE = BOTS / "v13"
+TEMPLATE = BOTS / "v17"
 PARAMS_FILE = Path("src") / "params.h"
 
 # name: (kind, low, high). Defaults come from the template's params.h.
@@ -64,13 +64,23 @@ SPACE = {
     "threat_radius":     ("int",   2,    6),
     "hunt_radius":       ("int",   0,    12),
     "shop_gold":         ("int",   90,   450),
+    "gold_weight":       ("float", 0.0,  0.5),
+    "effort_weight":     ("float", 0.0,  30),
+    "capture_stay":      ("int",   1,    5),
+    "ward_mode":         ("int",   0,    2),
+    "ward_interval":     ("int",   4,    40),
+    "danger_radius":     ("int",   2,    12),
+    "danger_memory":     ("int",   0,    60),
+    "danger_penalty":    ("int",   0,    300),
 }
 NAMES = list(SPACE)
 
 # Score weights: metric -> weight. Each metric is divided by the baseline's.
-WEIGHTS = {"gold150": 0.5, "gold300": 1.0, "gems300": 1.0, "banked": 1.0}
+# gold100 added after v14: tuning raised local gold by round 150 but ladder
+# gold by round 100 fell from 270 to 220.
+WEIGHTS = {"gold100": 0.5, "gold150": 0.5, "gold300": 1.0, "gems300": 1.0, "banked": 1.0}
 DEATH_PENALTY = 0.5
-OPPONENTS = ["zz-idle", "v12", "v13"]
+OPPONENTS = ["zz-idle", "v15", "v16"]
 
 PARAM_LINE = re.compile(r"(inline constexpr [\w:]+ (\w+) = )([-\d.]+)(f?)(;)")
 
@@ -86,11 +96,13 @@ def read_defaults():
     return text, {n: found[n] for n in NAMES}
 
 
-def render(template_text, values, resign_round):
+def render(template_text, values, resign_round, game_seed=0):
     def sub(m):
         name = m.group(2)
         if name == "resign_round":
             return f"{m.group(1)}{resign_round}{m.group(5)}"
+        if name == "game_seed":
+            return f"{m.group(1)}{game_seed}{m.group(5)}"
         if name not in values:
             return m.group(0)
         kind = SPACE[name][0]
@@ -195,7 +207,7 @@ def metrics(stats_path, team):
             tl.setdefault(t["metric"], []).append(t["runs"])
     total = lambda metric, r: sum(at(runs, r) for runs in tl.get(metric, []))
     end = s["match"]["roundsCompleted"]
-    return {"gold150": total("earnedGold", 150), "gold300": total("earnedGold", 300),
+    return {"gold100": total("earnedGold", 100), "gold150": total("earnedGold", 150), "gold300": total("earnedGold", 300),
             "gems300": total("collectedGems", 300), "banked": total("submittedGems", end),
             "deaths": total("deaths", end), "won": s["match"]["outcome"] == team}
 
@@ -206,11 +218,11 @@ def build(bot_dir):
     return result.returncode == 0, (result.stderr or result.stdout)[-2000:]
 
 
-def prepare_bot(name, template_text, values, resign_round):
+def prepare_bot(name, template_text, values, resign_round, game_seed=0):
     path = BOTS / name
     if not path.exists():
         shutil.copytree(TEMPLATE, path, ignore=shutil.ignore_patterns(".cambc"))
-    (path / PARAMS_FILE).write_text(render(template_text, values, resign_round))
+    (path / PARAMS_FILE).write_text(render(template_text, values, resign_round, game_seed))
     return path
 
 
@@ -245,7 +257,7 @@ def play(bot_names, maps, games_dir, jobs, timeout):
 
 
 def score(games, baseline):
-    """Relative to the baseline on the games both finished; 0 = as good as v13."""
+    """Relative to the baseline on the games both finished; 0 = as good as the defaults."""
     pairs = [(g, b) for g, b in zip(games, baseline) if g and b]
     if not pairs:
         return float("-inf"), {}
@@ -278,7 +290,7 @@ def tune(args):
     log_path = run_dir / "log.csv"
     if not log_path.exists():
         with log_path.open("w", newline="") as f:
-            csv.writer(f).writerow(["gen", "candidate", "score", "gold150", "gold300", "gems300",
+            csv.writer(f).writerow(["gen", "candidate", "score", "gold100", "gold150", "gold300", "gems300",
                                     "banked", "deaths", "games"] + NAMES)
 
     deadline = time.time() + args.hours * 3600
@@ -291,8 +303,11 @@ def tune(args):
         xs = cma.ask(rng)
         candidates = {f"tune-c{i:02d}": from_unit(x) for i, x in enumerate(xs)}
         bots = {"tune-base": defaults, **candidates}
+        # Games are deterministic: the same bots on a map replay the same game.
+        # A new seed each generation (shared by the baseline and every
+        # candidate) gives different games, so the search can't overfit one set.
         for name, values in bots.items():
-            prepare_bot(name, template_text, values, args.resign_round)
+            prepare_bot(name, template_text, values, args.resign_round, game_seed=cma.gen + 1)
         with ThreadPoolExecutor(args.jobs) as pool_exec:
             built = dict(zip(bots, pool_exec.map(lambda n: build(BOTS / n), bots)))
         if not built["tune-base"][0]:
@@ -310,7 +325,7 @@ def tune(args):
                     s, m = float("-inf"), {}
                 scores.append(s if math.isfinite(s) else -10.0)
                 writer.writerow([cma.gen, name, round(s, 4)] + [m.get(k, "") for k in
-                                ["gold150", "gold300", "gems300", "banked", "deaths"]]
+                                ["gold100", "gold150", "gold300", "gems300", "banked", "deaths"]]
                                 + [sum(1 for g in results.get(name, []) if g)]
                                 + [candidates[name][n] for n in NAMES])
                 if math.isfinite(s) and s > best["score"]:
@@ -329,7 +344,7 @@ def tune(args):
 
 
 def validate(args):
-    """Full-length games on every map: a params file against the v13 defaults."""
+    """Full-length games on every map: a params file against the template's defaults."""
     template_text, defaults = read_defaults()
     text = Path(args.validate).read_text()
     values = {m.group(2): float(m.group(3)) for m in PARAM_LINE.finditer(text) if m.group(2) in SPACE}
