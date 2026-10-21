@@ -27,7 +27,7 @@ BASE = "https://2026a.battlecode.co.uk/api/v1"
 
 # Order of cambc::champion_draft (BotAPICpp.md); the API reports picks as these indices.
 CHAMPIONS = ["ryth", "vesper_vale", "vendetta", "cassi_and_issac", "stellar", "prism",
-             "marcella", "willow", "ren", "varg", "tavi"]
+             "marcella", "willow", "ren", "varg", "tavi", "heart_of_ruin"]
 
 
 def get(path, delay):
@@ -97,8 +97,12 @@ def download_summaries(games, out_dir):
         if path.exists():
             skipped += 1
             continue
-        result = subprocess.run(["cambc", "matches", "summary", match_id, "--json", "-o", str(path)],
-                                capture_output=True, text=True)
+        for attempt in range(5):
+            result = subprocess.run(["cambc", "matches", "summary", match_id, "--json", "-o", str(path)],
+                                    capture_output=True, text=True)
+            if result.returncode == 0 or "HTTP 429" not in (result.stderr + result.stdout):
+                break
+            time.sleep(2 * (attempt + 1))
         if result.returncode != 0:
             failed += 1
             message = (result.stderr or result.stdout).strip().splitlines()

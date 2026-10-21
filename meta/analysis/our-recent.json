@@ -1,0 +1,2072 @@
+{
+ "games": [
+  {
+   "match_id": "76bac49c-40bd-4af7-80d9-05f1181d9df9",
+   "created": "2026-10-21T08:20:10.691Z",
+   "side": "a",
+   "map": "00contest",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gold",
+   "result": "win",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "vendetta",
+    "cassi_and_issac",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "2f264446-1aef-497c-bcc4-a0665899821f",
+   "created": "2026-10-21T08:20:10.691Z",
+   "side": "a",
+   "map": "01elk_arena",
+   "rounds": 1676,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1008,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "vendetta",
+    "cassi_and_issac",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "8d58d5f8-1d59-46bf-aec4-8d61b2f41270",
+   "created": "2026-10-21T08:20:10.691Z",
+   "side": "a",
+   "map": "00rushbait_v2",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 927,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 873,
+   "opponent_draft": [
+    "ren",
+    "varg",
+    "vendetta",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "012f7b1e-0f30-4e4b-8fa4-b0f99eee3d5a",
+   "created": "2026-10-21T08:20:10.691Z",
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 484,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 429,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "7cd31021-052b-4c1b-9b77-c648e2bb662a",
+   "created": "2026-10-21T08:20:10.691Z",
+   "side": "a",
+   "map": "00elkring",
+   "rounds": 999,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 424,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 1015,
+   "opponent_draft": [
+    "tavi",
+    "ryth",
+    "cassi_and_issac",
+    "marcella",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "11cf6255-2c75-4bfa-9d87-5206dba1d99c",
+   "created": "2026-10-21T08:10:08.713Z",
+   "side": "a",
+   "map": "00rushbait_v2",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 627,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "LiteralyAFK",
+   "opponent_rating": null,
+   "opponent_score": 566,
+   "opponent_draft": [
+    "stellar",
+    "ryth",
+    "varg",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "f9d94f71-d290-43e3-a20d-258f2ae7ef22",
+   "created": "2026-10-21T08:10:08.713Z",
+   "side": "a",
+   "map": "00corners",
+   "rounds": 1334,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 727,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "LiteralyAFK",
+   "opponent_rating": null,
+   "opponent_score": 1037,
+   "opponent_draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "6430d27b-8112-41c8-82be-1ed08eca5129",
+   "created": "2026-10-21T08:10:08.713Z",
+   "side": "a",
+   "map": "00reverse_spiral",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 541,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "LiteralyAFK",
+   "opponent_rating": null,
+   "opponent_score": 194,
+   "opponent_draft": [
+    "stellar",
+    "ryth",
+    "varg",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "a528c671-2aa1-4673-921f-af2b57f9fe75",
+   "created": "2026-10-21T08:10:08.713Z",
+   "side": "a",
+   "map": "00collision",
+   "rounds": 1579,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 465,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "LiteralyAFK",
+   "opponent_rating": null,
+   "opponent_score": 1001,
+   "opponent_draft": [
+    "ryth",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "9b2d68b8-7ae1-4eab-8054-c589e5460396",
+   "created": "2026-10-21T08:10:08.713Z",
+   "side": "a",
+   "map": "00fragment",
+   "rounds": 1756,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 28,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "LiteralyAFK",
+   "opponent_rating": null,
+   "opponent_score": 1016,
+   "opponent_draft": [
+    "stellar",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "534330fe-bf04-4f90-8221-497b3bfe53ef",
+   "created": "2026-10-21T08:00:11.019Z",
+   "side": "a",
+   "map": "00corners",
+   "rounds": 1637,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1006,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Saurabh Chavan",
+   "opponent_rating": null,
+   "opponent_score": 740,
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "tavi",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "29aa1d53-1a33-407d-82c9-17c01e5e7af7",
+   "created": "2026-10-21T08:00:11.019Z",
+   "side": "a",
+   "map": "01gold_rush",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 374,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Saurabh Chavan",
+   "opponent_rating": null,
+   "opponent_score": 813,
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "e01b4422-f8f3-4cbc-9a65-95fc3244fcb5",
+   "created": "2026-10-21T08:00:11.019Z",
+   "side": "a",
+   "map": "00lanes",
+   "rounds": 1415,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1014,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Saurabh Chavan",
+   "opponent_rating": null,
+   "opponent_score": 728,
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "tavi",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "e3c2f4ce-27e5-4f95-a10c-595e9bc14060",
+   "created": "2026-10-21T08:00:11.019Z",
+   "side": "a",
+   "map": "00collision",
+   "rounds": 1351,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1022,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Saurabh Chavan",
+   "opponent_rating": null,
+   "opponent_score": 63,
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "b9894547-6e63-4933-ad58-123dd330680c",
+   "created": "2026-10-21T08:00:11.019Z",
+   "side": "a",
+   "map": "00rows",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 714,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "Saurabh Chavan",
+   "opponent_rating": null,
+   "opponent_score": 363,
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "tavi",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "5762e8af-26b6-4a6d-942a-fd1c4fcc5ee1",
+   "created": "2026-10-21T07:50:05.641Z",
+   "side": "a",
+   "map": "00contest",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gold",
+   "result": "win",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Quantum Wolves",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "ren",
+    "prism",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "0af96968-cebc-48f6-ab8d-05fa14b97cdf",
+   "created": "2026-10-21T07:50:05.641Z",
+   "side": "a",
+   "map": "01yellow_brick_road",
+   "rounds": 1125,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1032,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Quantum Wolves",
+   "opponent_rating": null,
+   "opponent_score": 627,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "ren",
+    "prism",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "25519ea5-5d4c-4862-9305-c9f208840bfe",
+   "created": "2026-10-21T07:50:05.641Z",
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gold",
+   "result": "win",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Quantum Wolves",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "ren",
+    "prism",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "1c38df74-0e60-48b8-9395-ab90ce890c23",
+   "created": "2026-10-21T07:50:05.641Z",
+   "side": "a",
+   "map": "00elkring",
+   "rounds": 1048,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 121,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Quantum Wolves",
+   "opponent_rating": null,
+   "opponent_score": 1016,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "ren",
+    "prism",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "4b0e4c00-f1d1-4978-bcce-33d6247a3e2a",
+   "created": "2026-10-21T07:50:05.641Z",
+   "side": "a",
+   "map": "00lanes",
+   "rounds": 1799,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1002,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Quantum Wolves",
+   "opponent_rating": null,
+   "opponent_score": 827,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "ren",
+    "prism",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "80aab328-dea2-4288-a653-757a9c92a822",
+   "created": "2026-10-21T07:40:04.393Z",
+   "side": "a",
+   "map": "01concentrated_wealth",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 448,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Crimson Recallers",
+   "opponent_rating": null,
+   "opponent_score": 379,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "vendetta",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "e6428cf9-74ce-47ef-93bc-2d450439fac1",
+   "created": "2026-10-21T07:40:04.393Z",
+   "side": "a",
+   "map": "00packs",
+   "rounds": 1366,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1048,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Crimson Recallers",
+   "opponent_rating": null,
+   "opponent_score": 336,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "44974aee-d744-45a4-98a3-76ee02c439a1",
+   "created": "2026-10-21T07:40:04.393Z",
+   "side": "a",
+   "map": "00ambush",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 807,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Crimson Recallers",
+   "opponent_rating": null,
+   "opponent_score": 764,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "vendetta",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "f58d8769-d93a-403a-a501-09493aa3c8ac",
+   "created": "2026-10-21T07:40:04.393Z",
+   "side": "a",
+   "map": "00collision",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 406,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Crimson Recallers",
+   "opponent_rating": null,
+   "opponent_score": 310,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "ffca6c21-3a4a-4ebc-9460-2ddb766196e4",
+   "created": "2026-10-21T07:40:04.393Z",
+   "side": "a",
+   "map": "00pilgrimage",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 224,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Crimson Recallers",
+   "opponent_rating": null,
+   "opponent_score": 420,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "vendetta",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "c32bbfd6-2c63-47e1-96e5-d487b9c9dcb4",
+   "created": "2026-10-21T07:30:06.142Z",
+   "side": "b",
+   "map": "01hooks",
+   "rounds": 1590,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 55,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Motu Patlu",
+   "opponent_rating": null,
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "vendetta",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "05c83d43-c5ba-4a7c-91a5-e3ca6f3bbf49",
+   "created": "2026-10-21T07:30:06.142Z",
+   "side": "b",
+   "map": "00rushbait_v2",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 997,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "Motu Patlu",
+   "opponent_rating": null,
+   "opponent_score": 849,
+   "opponent_draft": [
+    "vendetta",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "0338d82e-4aba-475a-ab57-b5313ec15817",
+   "created": "2026-10-21T07:30:06.142Z",
+   "side": "b",
+   "map": "00split",
+   "rounds": 1558,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1031,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Motu Patlu",
+   "opponent_rating": null,
+   "opponent_score": 258,
+   "opponent_draft": [
+    "vendetta",
+    "cassi_and_issac",
+    "ryth",
+    "varg",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "2d7aecfc-11f6-4a97-8df1-84d5d49b8c60",
+   "created": "2026-10-21T07:30:06.142Z",
+   "side": "b",
+   "map": "00fragment",
+   "rounds": 1816,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 4,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Motu Patlu",
+   "opponent_rating": null,
+   "opponent_score": 1004,
+   "opponent_draft": [
+    "vendetta",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "20def0a0-a692-4ed5-9fb7-9227e9801f04",
+   "created": "2026-10-21T07:30:06.142Z",
+   "side": "b",
+   "map": "00ambush",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 181,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Motu Patlu",
+   "opponent_rating": null,
+   "opponent_score": 595,
+   "opponent_draft": [
+    "vendetta",
+    "cassi_and_issac",
+    "ryth",
+    "varg",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "ffdceb50-27e9-45f0-8b03-d99ccb380627",
+   "created": "2026-10-21T07:20:06.330Z",
+   "side": "a",
+   "map": "00eight",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 981,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "P(DOOM)",
+   "opponent_rating": null,
+   "opponent_score": 518,
+   "opponent_draft": [
+    "vendetta",
+    "varg",
+    "cassi_and_issac",
+    "stellar",
+    "prism"
+   ]
+  },
+  {
+   "match_id": "d437291d-ba1f-4ea8-b9be-1b85f5945877",
+   "created": "2026-10-21T07:20:06.330Z",
+   "side": "a",
+   "map": "00corners",
+   "rounds": 1342,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 767,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "P(DOOM)",
+   "opponent_rating": null,
+   "opponent_score": 1011,
+   "opponent_draft": [
+    "varg",
+    "marcella",
+    "ryth",
+    "cassi_and_issac",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "16042231-2909-4801-81fa-a54d7dd66a55",
+   "created": "2026-10-21T07:20:06.330Z",
+   "side": "a",
+   "map": "01elk_arena",
+   "rounds": 1237,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "P(DOOM)",
+   "opponent_rating": null,
+   "opponent_score": 1008,
+   "opponent_draft": [
+    "stellar",
+    "prism",
+    "tavi",
+    "vesper_vale",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "52c00cff-04c1-49fc-a0e5-3e7baed6245d",
+   "created": "2026-10-21T07:20:06.330Z",
+   "side": "a",
+   "map": "00collision",
+   "rounds": 1181,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1020,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "P(DOOM)",
+   "opponent_rating": null,
+   "opponent_score": 89,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "fb9e905f-b7dd-47e3-8180-f947c091845c",
+   "created": "2026-10-21T07:20:06.330Z",
+   "side": "a",
+   "map": "01corridors",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "P(DOOM)",
+   "opponent_rating": null,
+   "opponent_score": 758,
+   "opponent_draft": [
+    "stellar",
+    "prism",
+    "ryth",
+    "vesper_vale",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "f3196524-b0ea-4ca2-bcba-bdd2c140aa7e",
+   "created": "2026-10-21T07:10:07.823Z",
+   "side": "a",
+   "map": "00lanes",
+   "rounds": 1253,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 925,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "ggez",
+   "opponent_rating": null,
+   "opponent_score": 1006,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "3bdb7fb8-e881-42ef-a032-62415893031c",
+   "created": "2026-10-21T07:10:07.823Z",
+   "side": "a",
+   "map": "00ambush",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 791,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "ggez",
+   "opponent_rating": null,
+   "opponent_score": 545,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "c885f5b8-774f-4d96-9c81-dfa0508a6fb0",
+   "created": "2026-10-21T07:10:07.823Z",
+   "side": "a",
+   "map": "00rows",
+   "rounds": 1896,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 920,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "ggez",
+   "opponent_rating": null,
+   "opponent_score": 1017,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "4870170f-b425-4220-9fe3-78052fda7e03",
+   "created": "2026-10-21T07:10:07.823Z",
+   "side": "a",
+   "map": "00rushbait_v2",
+   "rounds": 1855,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1072,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "ggez",
+   "opponent_rating": null,
+   "opponent_score": 632,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "b6731f8c-af66-471f-872c-010712d90c10",
+   "created": "2026-10-21T07:10:07.823Z",
+   "side": "a",
+   "map": "01corridors",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 38,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "ggez",
+   "opponent_rating": null,
+   "opponent_score": 891,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac",
+    "ryth",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "bb3cb526-155d-41f5-91db-3548279a85a3",
+   "created": "2026-10-21T07:00:09.644Z",
+   "side": "b",
+   "map": "00reverse_spiral",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 362,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 463,
+   "opponent_draft": [
+    "tavi",
+    "ryth",
+    "cassi_and_issac",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "90887cb2-9510-48e4-836c-999f927c48b4",
+   "created": "2026-10-21T07:00:09.644Z",
+   "side": "b",
+   "map": "01the_farm",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 28,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "7bf79951-7245-4a59-aabb-ebf7c4348a4a",
+   "created": "2026-10-21T07:00:09.644Z",
+   "side": "b",
+   "map": "00monolith",
+   "rounds": 1732,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 999,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 1063,
+   "opponent_draft": [
+    "varg",
+    "vendetta",
+    "cassi_and_issac",
+    "ryth",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "2eb77551-c55a-42f1-a953-7f2d9fbc26ca",
+   "created": "2026-10-21T07:00:09.644Z",
+   "side": "b",
+   "map": "01broken_curve",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 936,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 582,
+   "opponent_draft": [
+    "ren",
+    "stellar",
+    "cassi_and_issac"
+   ]
+  },
+  {
+   "match_id": "9838d64e-6fc8-4461-be4b-72ba8ddb670d",
+   "created": "2026-10-21T07:00:09.644Z",
+   "side": "b",
+   "map": "01elk_arena",
+   "rounds": 1553,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1056,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "denk",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "vendetta",
+    "cassi_and_issac",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "72b73aa2-bf60-4199-ba8e-47a0f37369a8",
+   "created": "2026-10-21T06:50:09.362Z",
+   "side": "b",
+   "map": "00lanes",
+   "rounds": 1322,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1029,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Big Data Energy",
+   "opponent_rating": null,
+   "opponent_score": 515,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "c194e654-76e3-4dba-9202-5aaa05e24a10",
+   "created": "2026-10-21T06:50:09.362Z",
+   "side": "b",
+   "map": "00contest",
+   "rounds": 1723,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 200,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Big Data Energy",
+   "opponent_rating": null,
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "3ecde6b7-8fdd-47c0-af9b-8e9b322033d3",
+   "created": "2026-10-21T06:50:09.362Z",
+   "side": "b",
+   "map": "01islands",
+   "rounds": 1358,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1017,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Big Data Energy",
+   "opponent_rating": null,
+   "opponent_score": 367,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "5b78aa0c-37b5-4ea5-a500-e66caeda58b2",
+   "created": "2026-10-21T06:50:09.362Z",
+   "side": "b",
+   "map": "00collision",
+   "rounds": 1664,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 232,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Big Data Energy",
+   "opponent_rating": null,
+   "opponent_score": 1036,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "f05059a8-b371-4a90-9aba-a18a91c021aa",
+   "created": "2026-10-21T06:50:09.362Z",
+   "side": "b",
+   "map": "01starvation",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 178,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Big Data Energy",
+   "opponent_rating": null,
+   "opponent_score": 354,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "stellar",
+    "ren",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "8c9351e2-1619-4eb1-a8e5-66d5e1104d56",
+   "created": "2026-10-21T06:40:06.836Z",
+   "side": "b",
+   "map": "00monolith",
+   "rounds": 1453,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1005,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "CHERI Blossom",
+   "opponent_rating": null,
+   "opponent_score": 674,
+   "opponent_draft": [
+    "stellar",
+    "marcella",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "6810bdf8-648a-4c33-8bfb-d7ba148d2e0f",
+   "created": "2026-10-21T06:40:06.836Z",
+   "side": "b",
+   "map": "01fracture",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 473,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "CHERI Blossom",
+   "opponent_rating": null,
+   "opponent_score": 801,
+   "opponent_draft": [
+    "stellar",
+    "marcella",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "21b4d064-db37-43d7-9f3c-d0d1bbd55319",
+   "created": "2026-10-21T06:40:06.836Z",
+   "side": "b",
+   "map": "01islands",
+   "rounds": 1631,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 955,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "CHERI Blossom",
+   "opponent_rating": null,
+   "opponent_score": 1029,
+   "opponent_draft": [
+    "stellar",
+    "marcella",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "51e2527a-6b2c-4dbd-9dfb-db51fcb3e5e3",
+   "created": "2026-10-21T06:40:06.836Z",
+   "side": "b",
+   "map": "00quadrants",
+   "rounds": 1024,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 833,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "CHERI Blossom",
+   "opponent_rating": null,
+   "opponent_score": 1013,
+   "opponent_draft": [
+    "stellar",
+    "marcella",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "0e3d1d12-15c3-49b8-81c8-0f6de9d3efa3",
+   "created": "2026-10-21T06:40:06.836Z",
+   "side": "b",
+   "map": "00pilgrimage",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 321,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "CHERI Blossom",
+   "opponent_rating": null,
+   "opponent_score": 338,
+   "opponent_draft": [
+    "stellar",
+    "marcella",
+    "ren",
+    "varg",
+    "ryth"
+   ]
+  },
+  {
+   "match_id": "15e5fc6a-0996-4113-91ab-9c3a2b14eb1c",
+   "created": "2026-10-21T06:30:08.855Z",
+   "side": "b",
+   "map": "01islands",
+   "rounds": 1988,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1033,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "vc?",
+   "opponent_rating": null,
+   "opponent_score": 884,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "vendetta",
+    "tavi",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "7f50a2cd-5e06-47e1-90df-1cc93dd0cde2",
+   "created": "2026-10-21T06:30:08.855Z",
+   "side": "b",
+   "map": "01elk_arena",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 708,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "vc?",
+   "opponent_rating": null,
+   "opponent_score": 516,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "vendetta",
+    "tavi",
+    "stellar",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "f2999eb6-6cbf-4d92-bedb-8e39ed89d98a",
+   "created": "2026-10-21T06:30:08.855Z",
+   "side": "b",
+   "map": "00interlock",
+   "rounds": 1891,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 495,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "vc?",
+   "opponent_rating": null,
+   "opponent_score": 1067,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "vendetta",
+    "tavi",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "0b5f8140-628f-492a-b499-287e7fa5f36a",
+   "created": "2026-10-21T06:30:08.855Z",
+   "side": "b",
+   "map": "01shortcut",
+   "rounds": 1709,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "tavi"
+   ],
+   "opponent": "vc?",
+   "opponent_rating": null,
+   "opponent_score": 1024,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "vendetta",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "9a3b706d-77cb-421f-873b-e297af9e7855",
+   "created": "2026-10-21T06:30:08.855Z",
+   "side": "b",
+   "map": "00rushbait_v2",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 190,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ryth"
+   ],
+   "opponent": "vc?",
+   "opponent_rating": null,
+   "opponent_score": 270,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "vendetta",
+    "tavi",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "ff477c9c-713d-49e2-bedb-fbe91a7220c0",
+   "created": "2026-10-21T06:20:07.484Z",
+   "side": "a",
+   "map": "01concentrated_wealth",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 154,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "4 Monkeys At Typewriters",
+   "opponent_rating": null,
+   "opponent_score": 651,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "stellar",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "29ad3bd2-c084-4209-9a24-52945145745c",
+   "created": "2026-10-21T06:20:07.484Z",
+   "side": "a",
+   "map": "00collision",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 498,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "4 Monkeys At Typewriters",
+   "opponent_rating": null,
+   "opponent_score": 871,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "c7152777-a14f-42f6-b00a-e237f6180279",
+   "created": "2026-10-21T06:20:07.484Z",
+   "side": "a",
+   "map": "01corridors",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 52,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "4 Monkeys At Typewriters",
+   "opponent_rating": null,
+   "opponent_score": 770,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "stellar",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "c7f9c175-5013-4257-8160-d7cda6f1e8b4",
+   "created": "2026-10-21T06:20:07.484Z",
+   "side": "a",
+   "map": "00lanes",
+   "rounds": 1202,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1007,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "4 Monkeys At Typewriters",
+   "opponent_rating": null,
+   "opponent_score": 452,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "stellar",
+    "marcella",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "e8126103-3550-4eea-91f0-52fac6ea8f86",
+   "created": "2026-10-21T06:20:07.484Z",
+   "side": "a",
+   "map": "01hooks",
+   "rounds": 1599,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1012,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "4 Monkeys At Typewriters",
+   "opponent_rating": null,
+   "opponent_score": 22,
+   "opponent_draft": [
+    "varg",
+    "ryth",
+    "stellar",
+    "marcella"
+   ]
+  },
+  {
+   "match_id": "af35c45c-217a-4665-a17a-f48b36dc7671",
+   "created": "2026-10-21T06:10:05.636Z",
+   "side": "b",
+   "map": "00fragment",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 34,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "Mein Kraft",
+   "opponent_rating": null,
+   "opponent_score": 316,
+   "opponent_draft": [
+    "varg",
+    "willow",
+    "tavi"
+   ]
+  },
+  {
+   "match_id": "3ee3dd26-9ad7-4154-ba62-d02109855e20",
+   "created": "2026-10-21T06:10:05.636Z",
+   "side": "b",
+   "map": "00split",
+   "rounds": 1405,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 538,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Mein Kraft",
+   "opponent_rating": null,
+   "opponent_score": 1000,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "tavi",
+    "stellar",
+    "vesper_vale",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "5f30d739-e6e6-4126-ab8c-855f91a85fee",
+   "created": "2026-10-21T06:10:05.636Z",
+   "side": "b",
+   "map": "00lanes",
+   "rounds": 1458,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1023,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Mein Kraft",
+   "opponent_rating": null,
+   "opponent_score": 572,
+   "opponent_draft": [
+    "tavi",
+    "varg",
+    "vesper_vale",
+    "willow",
+    "stellar"
+   ]
+  },
+  {
+   "match_id": "aa22fdc5-0122-470c-8b06-b9a12b5ae2d8",
+   "created": "2026-10-21T06:10:05.636Z",
+   "side": "b",
+   "map": "00ambush",
+   "rounds": 1834,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 485,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "Mein Kraft",
+   "opponent_rating": null,
+   "opponent_score": 1003,
+   "opponent_draft": [
+    "tavi",
+    "cassi_and_issac",
+    "vesper_vale",
+    "varg",
+    "willow"
+   ]
+  },
+  {
+   "match_id": "ff763d24-5c01-47cb-8889-f7206d35ebe3",
+   "created": "2026-10-21T06:10:05.636Z",
+   "side": "b",
+   "map": "01yellow_brick_road",
+   "rounds": 1148,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1029,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "Mein Kraft",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "willow",
+    "varg",
+    "tavi",
+    "stellar",
+    "vesper_vale"
+   ]
+  },
+  {
+   "match_id": "1bf5380b-62f2-458b-b3e7-23d7f092e5b2",
+   "created": "2026-10-21T06:00:04.082Z",
+   "side": "a",
+   "map": "00stampede",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gold",
+   "result": "win",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "test_2580",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "stellar",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "a2351361-7f4c-4452-96fe-ed0c8a23ff99",
+   "created": "2026-10-21T06:00:04.082Z",
+   "side": "a",
+   "map": "00fragment",
+   "rounds": 1819,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1004,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "test_2580",
+   "opponent_rating": null,
+   "opponent_score": 46,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "b047ff14-0e30-4876-a1ef-ecb32a63c886",
+   "created": "2026-10-21T06:00:04.082Z",
+   "side": "a",
+   "map": "01fracture",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 508,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "test_2580",
+   "opponent_rating": null,
+   "opponent_score": 469,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "stellar",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "e5950264-8b7f-44cd-a76f-7c92975233f3",
+   "created": "2026-10-21T06:00:04.082Z",
+   "side": "a",
+   "map": "01boss_battle",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gold",
+   "result": "loss",
+   "score": 0,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "test_2580",
+   "opponent_rating": null,
+   "opponent_score": 0,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "stellar",
+    "vendetta"
+   ]
+  },
+  {
+   "match_id": "1808cb13-a1ec-4fbd-b85b-52069e6dac20",
+   "created": "2026-10-21T06:00:04.082Z",
+   "side": "a",
+   "map": "00packs",
+   "rounds": 1957,
+   "end_reason": "gems",
+   "result": "win",
+   "score": 1029,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "test_2580",
+   "opponent_rating": null,
+   "opponent_score": 967,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "varg",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "72011ced-c77a-4735-ae94-6630c2624267",
+   "created": "2026-10-21T05:50:07.623Z",
+   "side": "a",
+   "map": "01the_farm",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 740,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "ren"
+   ],
+   "opponent": "NameTBD",
+   "opponent_rating": null,
+   "opponent_score": 555,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren"
+   ]
+  },
+  {
+   "match_id": "26bb226e-b172-4b90-a985-68095d8b15c9",
+   "created": "2026-10-21T05:50:07.623Z",
+   "side": "a",
+   "map": "01fracture",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "loss",
+   "score": 359,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "NameTBD",
+   "opponent_rating": null,
+   "opponent_score": 415,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "tavi",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "84d304eb-7af9-4503-84a5-45024c83cded",
+   "created": "2026-10-21T05:50:07.623Z",
+   "side": "a",
+   "map": "00quadrants",
+   "rounds": 1804,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 803,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "NameTBD",
+   "opponent_rating": null,
+   "opponent_score": 1014,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "tavi",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "b6e0e825-8912-4d95-b6a9-425b45126f02",
+   "created": "2026-10-21T05:50:07.623Z",
+   "side": "a",
+   "map": "00pilgrimage",
+   "rounds": 2000,
+   "end_reason": "tiebreak_gems",
+   "result": "win",
+   "score": 223,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "tavi"
+   ],
+   "opponent": "NameTBD",
+   "opponent_rating": null,
+   "opponent_score": 90,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "tavi",
+    "varg"
+   ]
+  },
+  {
+   "match_id": "dbb43b2f-6a7e-48bc-bb16-d84b302ac41f",
+   "created": "2026-10-21T05:50:07.623Z",
+   "side": "a",
+   "map": "00elkring",
+   "rounds": 1553,
+   "end_reason": "gems",
+   "result": "loss",
+   "score": 154,
+   "draft": [
+    "stellar",
+    "cassi_and_issac",
+    "varg",
+    "ren",
+    "ryth"
+   ],
+   "opponent": "NameTBD",
+   "opponent_rating": null,
+   "opponent_score": 1012,
+   "opponent_draft": [
+    "cassi_and_issac",
+    "stellar",
+    "ren",
+    "tavi",
+    "varg"
+   ]
+  }
+ ]
+}
