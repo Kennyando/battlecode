@@ -1,0 +1,1102 @@
+// Champion decisions. main.cpp dispatches here after the draft.
+#include <cambc.h>
+#include "bot.h"
+#include "params.h"
+#include <algorithm>
+#include <cmath>
+#include <array>
+#include <cstdint>
+#include <exception>
+#include <iostream>
+#include <optional>
+#include <span>
+#include <utility>
+#include <variant>
+#include <vector>
+
+using cambc::vec2;
+using cambc::team;
+
+namespace {
+
+// ---------------------------------------------------------------- per turn
+
+// Reset at the start of every turn. The engine rejects a walking-exclusive
+// spell after a normal move (error 126) and a move after such a spell, so we
+// track both ourselves instead of finding out via an exception.
+bool moved_this_turn = false;
+bool cast_exclusive_this_turn = false;
+
+// Snapshot of what we can see, filled by refresh_vision() (defined with the
+// camp code below) at the start of each turn and after every move.
+struct seen_camp {
+    const cambc::camp* camp;
+    vec2 position;
+    float health, strength;
+    bool awake;
+    int group; // index into camp_targets(), or -1
+};
+
+struct seen_ally {
+    vec2 position;
+    float strength, focus, health;
+};
+
+struct turn_state {
+    cambc::bitboard visible;
+    std::vector<cambc::camp> camps;
+    std::vector<seen_camp> live_camps;
+    std::vector<cambc::champion> allies; // includes self
+    std::vector<seen_ally> live_allies;
+    int self_index = -1; // our entry in live_allies
+    std::vector<signed char> takeable;   // per group, -1 = not computed yet
+} turn;
+void refresh_vision(bool allies_too = true);
+
+// Run one engine action; a rejected action is logged and skipped instead of
+// throwing out of play_turn and forfeiting the rest of the turn.
+template <class F>
+bool attempt(F&& action) {
+    try {
+        return action();
+    } catch (const std::exception& error) {
+        std::cout << "action failed: " << error.what() << '\n';
+        return false;
+    }
+}
+
+int distance(vec2 a, vec2 b) {
+    return static_cast<int>(a.chebyshev_distance(b));
+}
+
+cambc::bitboard tiles_around(vec2 position, int radius) {
+    cambc::bitboard tiles;
+    tiles.clear();
+    tiles.draw_chebyshev(position, radius);
+    return tiles;
+}
+
+// Combine terrain and visible occupants using native bitboard operations.
+// Terrain never changes, so build it once rather than on every move.
+const cambc::bitboard& static_blocked() {
+    static const auto terrain = cambc::map::walls() | cambc::map::holes() | cambc::map::altars()
+        | cambc::map::spawn_region(team::enemy);
+    return terrain;
+}
+
+cambc::bitboard blocked_tiles(const cambc::bitboard& camps = cambc::vision::camp_tiles()) {
+    auto blocked = static_blocked() | cambc::vision::champion_tiles() | camps | cambc::vision::teleport_tiles();
+    blocked.set(cambc::self().position(), false);
+    return blocked;
+}
+
+bool move_towards_closest(cambc::bitboard goals) {
+    auto& me = cambc::self();
+    if (cast_exclusive_this_turn || !me.can_move() || goals.is_set(me.position()))
+        return false;
+
+    // Only free goals or occupied camp tiles can seed the field.
+    const auto camps = cambc::vision::camp_tiles();
+    const auto blocked = blocked_tiles(camps);
+    goals &= ~blocked | camps;
+    if (goals.is_empty())
+        return false;
+
+    bool moved = false;
+    if (goals.count() == 1 && !blocked.is_set(goals.positions()[0])) {
+        moved = attempt([&] { return me.move_towards(goals.positions()[0]); });
+    } else {
+        // Expand from the goals until our current tile is reached.
+        const auto path_walls = blocked & ~goals;
+        cambc::distance_field field;
+        cambc::bitboard visited;
+        field.compute_to(path_walls, goals, tiles_around(me.position(), 0), visited);
+
+        // Choose a reachable step with a smaller distance to the goal.
+        auto step = me.position();
+        for (auto tile : blocked.reachable_tiles(step, me.base_stats().base_move_speed).positions())
+            if (field.get(tile) < field.get(step)) step = tile;
+
+        moved = step != me.position() && attempt([&] { return me.move_absolute(step); });
+    }
+    if (moved) {
+        moved_this_turn = true;
+        refresh_vision(false); // new position, new vision; allies haven't moved
+    }
+    return moved;
+}
+
+// ---------------------------------------------------------------- roles
+
+enum class stat { strength, focus, health };
+
+stat primary_stat(cambc::champion_type type) {
+    using t = cambc::champion_type;
+    switch (type) {
+        // Top-10 teams: Ren buys Focus (his stun and dash-ins scale with it)
+        // and Ryth buys Strength; v6 had them the other way round.
+        case t::marcella: return stat::health;
+        case t::cassi:
+        case t::stellar:
+        case t::prism:
+        case t::tavi:
+        case t::ren:
+        case t::willow:
+        case t::heart_of_ruin: return stat::focus; // 8 of the top 10 teams
+        default:          return stat::strength;
+    }
+}
+
+// Within the team: frontline engages first, damage follows.
+std::int32_t priority_for(cambc::champion_type type) {
+    using t = cambc::champion_type;
+    switch (type) {
+        case t::ryth:     return 100;
+        case t::varg:     return 90;
+        case t::heart_of_ruin: return 85; // melee, hits harder the more it's hurt
+        case t::issac:    return 80;
+        case t::vendetta: return 70;
+        case t::cassi:    return 60;
+        default:          return 50;
+    }
+}
+
+// ---------------------------------------------------------------- shopping
+
+struct shard_path {
+    cambc::item_type monster_shard, monster_emblem, jungle_shard, jungle_emblem, power_shard, power_emblem;
+};
+
+shard_path path_for(stat s) {
+    using i = cambc::item_type;
+    switch (s) {
+        case stat::focus:
+            return { i::monster_shard_of_focus, i::monster_emblem_of_focus, i::jungle_shard_of_focus,
+                     i::jungle_emblem_of_focus, i::power_shard_of_focus, i::power_emblem_of_focus };
+        case stat::health:
+            return { i::monster_shard_of_health, i::monster_emblem_of_health, i::jungle_shard_of_health,
+                     i::jungle_emblem_of_health, i::power_shard_of_health, i::power_emblem_of_health };
+        default:
+            return { i::monster_shard_of_strength, i::monster_emblem_of_strength, i::jungle_shard_of_strength,
+                     i::jungle_emblem_of_strength, i::power_shard_of_strength, i::power_emblem_of_strength };
+    }
+}
+
+int power_shards(stat s, const cambc::enum_map<cambc::item_type>& owned) {
+    const auto path = path_for(s);
+    return static_cast<int>(owned[path.power_shard] + 5 * owned[path.power_emblem]);
+}
+
+// Power shards of our main stat straight away (an emblem's worth counts as
+// 6), one Durability emblem of health (-10% damage taken) after the first
+// ten, then Power forever. Top-10 teams buy almost exactly this (Stellar:
+// 16 Power Focus a game, ~2 Durability); v6 spent its first 300 gold on
+// Monster and Durability emblems and dealt ~25% less damage to camps.
+cambc::item_type next_purchase(cambc::champion_type type, stat s, const cambc::enum_map<cambc::item_type>& owned) {
+    const auto path = path_for(s);
+    // Heart of Ruin opens with one emblem each of Treasure (+20% gold, first
+    // for 7 of the top 10 teams), Jungle (-30% damage from camps) and
+    // Durability, then Power Focus like everyone else.
+    if (type == cambc::champion_type::heart_of_ruin) {
+        using i = cambc::item_type;
+        const std::pair<i, i> opening[] = {
+            { i::treasure_emblem_of_focus, i::treasure_shard_of_focus },
+            { i::jungle_emblem_of_focus, i::jungle_shard_of_focus },
+            { i::durability_emblem_of_health, i::durability_shard_of_health },
+        };
+        for (const auto& [emblem, shard] : opening)
+            if (owned[emblem] == 0) return shard;
+        return path.power_shard;
+    }
+    if (power_shards(s, owned) >= 10 && owned[cambc::item_type::durability_emblem_of_health] == 0)
+        return cambc::item_type::durability_shard_of_health;
+    return path.power_shard;
+}
+
+void buy_items() {
+    auto& me = cambc::self();
+    const auto s = primary_stat(me.champion_name());
+
+    // Carry one altar lock (10 gold) once the first emblem's worth of shards
+    // is in, to cancel enemy tributes. Consumables can only be bought on spawn
+    // or while dead.
+    attempt([&] {
+        const auto& owned = me.item_count();
+        bool has_emblem = power_shards(s, owned) >= 5;
+        for (auto item : { cambc::item_type::treasure_emblem_of_focus, cambc::item_type::jungle_emblem_of_focus,
+                           cambc::item_type::durability_emblem_of_health })
+            has_emblem |= owned[item] > 0;
+        if (!has_emblem) return false;
+        if (me.consumables()[cambc::consumable_type::altar_lock].count() > 0) return false;
+        if (!me.can_buy(cambc::consumable_type::altar_lock)) return false;
+        me.buy(cambc::consumable_type::altar_lock);
+        return true;
+    });
+
+    for (int i = 0; i < 40; ++i) {
+        const auto item = next_purchase(me.champion_name(), s, me.item_count());
+        if (me.gold_count() < item.cost() || !me.can_buy(item)) return;
+        if (!attempt([&] { me.buy(item); return true; })) return;
+    }
+}
+
+// ---------------------------------------------------------------- abilities
+
+bool excludes_walking(const cambc::ability& ability) {
+    const auto& info = ability.info();
+    return info && std::visit([](const auto& p) { return p.exclusive_with_movement; }, *info);
+}
+
+bool castable(const cambc::ability& ability) {
+    return cambc::self().can_cast() && ability.is_ready() && !(moved_this_turn && excludes_walking(ability));
+}
+
+template <class Cast>
+bool cast(const cambc::ability& ability, Cast&& action) {
+    if (!attempt(action)) return false;
+    cast_exclusive_this_turn |= excludes_walking(ability);
+    return true;
+}
+
+// Damage/CC/AOE on `target` if a slot is ready, in range, and allowed to hit
+// this target type. Returns whether our one cast this turn was spent.
+template <class Target>
+bool try_damage_ability_on(const Target& target) {
+    auto& me = cambc::self();
+    if (!target.is_visible()) return false;
+
+    constexpr bool is_champion = std::is_same_v<Target, cambc::champion>;
+    for (auto& ability : me.abilities()) {
+        if (!castable(ability)) continue;
+        if (!ability.is_damage() && !ability.is_aoe_damage() && !ability.is_cc()) continue;
+        if (is_champion ? !ability.can_target_enemies() : !ability.can_target_camps()) continue;
+        if (!ability.valid_tiles().is_set(target.position())) continue;
+
+        if (ability.can_target_ground()) {
+            if (cast(ability, [&] { return ability.use(target.position()); })) return true;
+        } else if (cast(ability, [&] { return ability.use(target); })) {
+            return true;
+        }
+    }
+    return false;
+}
+
+// Heal the most hurt *other* visible ally in range (allies exclude self:
+// targeting ourselves is engine error 30).
+bool try_heal_support() {
+    auto& me = cambc::self();
+    const auto& allies = turn.allies;
+
+    for (auto& ability : me.abilities()) {
+        if (!ability.is_heal() || !ability.can_target_allies() || !castable(ability)) continue;
+        const auto tiles = ability.valid_tiles();
+
+        const cambc::champion* best = nullptr;
+        float worst_fraction = 0.8f;
+        for (auto& ally : allies) {
+            if (ally == me || !ally.is_visible() || !ally.is_alive() || !tiles.is_set(ally.position())) continue;
+            const float fraction = ally.health() / ally.max_health();
+            if (fraction < worst_fraction) { worst_fraction = fraction; best = &ally; }
+        }
+        if (best) return cast(ability, [&] { return ability.use(*best); });
+    }
+    return false;
+}
+
+// Self shield when trading or tanking camps.
+void try_self_shield() {
+    auto& me = cambc::self();
+    for (auto& ability : me.abilities())
+        if (ability.is_shield() && ability.can_target_self() && castable(ability)) {
+            cast(ability, [&] { return ability.use(); });
+            return;
+        }
+}
+
+bool try_dash_toward(const cambc::champion& target) {
+    auto& me = cambc::self();
+    for (auto& ability : me.abilities()) {
+        if (!ability.is_dash() || !castable(ability)) continue;
+        const auto landing = ability.valid_tiles() & tiles_around(target.position(), me.attack_range()) & ~blocked_tiles();
+        if (landing.is_empty()) continue;
+
+        auto best = landing.positions()[0];
+        for (auto tile : landing.positions())
+            if (distance(me.position(), tile) < distance(me.position(), best)) best = tile;
+        if (cast(ability, [&] { return ability.use(best); })) return true;
+    }
+    return false;
+}
+
+// Dead camps still appear in the vision list with their tile visible, and
+// reading their health throws (engine error 98); champions can drop out of
+// vision mid-turn (error 97). Treat any failure as "not a valid target".
+bool alive_and_visible(const cambc::unit& unit) {
+    try {
+        return unit.is_visible() && unit.health() > 0;
+    } catch (const std::exception&) {
+        return false;
+    }
+}
+
+// Camp state reads have their own visibility rules and can fail even when
+// health() succeeds; an unreadable camp counts as not awake.
+bool awake(const cambc::camp& camp) {
+    try {
+        return camp.is_awake();
+    } catch (const std::exception&) {
+        return false;
+    }
+}
+
+// Ability, basic attack, then attack-reset for a second hit if our one cast
+// wasn't spent on the ability. Every health read re-checks vision first: the
+// target can die or slip out of sight mid-turn (engine error 97).
+template <class Target>
+bool hit_unguarded(const Target& target) {
+    auto& me = cambc::self();
+    const bool cast_used = try_damage_ability_on(target);
+    bool attacked = false;
+
+    if (alive_and_visible(target) && me.can_attack() && me.attack_tiles().is_set(target.position())) {
+        attacked = attempt([&] { me.attack(target); return true; });
+
+        if (attacked && !cast_used && alive_and_visible(target)) {
+            for (auto& ability : me.abilities()) {
+                if (!ability.is_attack_reset() || !castable(ability)) continue;
+                if (cast(ability, [&] { return ability.use(); }) && me.can_attack()
+                    && alive_and_visible(target) && me.attack_tiles().is_set(target.position()))
+                    attempt([&] { me.attack(target); return true; });
+                break;
+            }
+        }
+    }
+    if (cast_used || attacked) try_self_shield();
+    return cast_used || attacked;
+}
+
+// Unit reads can fail mid-turn (a camp dies, a champion leaves vision); lose
+// this one action rather than the rest of the turn.
+template <class Target>
+bool hit(const Target& target) {
+    return attempt([&] { return hit_unguarded(target); });
+}
+
+template <class Units>
+const typename Units::value_type* weakest_within(const Units& units, int radius) {
+    const auto here = cambc::self().position();
+    const typename Units::value_type* best = nullptr;
+    for (auto& unit : units)
+        if (alive_and_visible(unit) && distance(here, unit.position()) <= radius
+            && (!best || unit.health() < best->health()))
+            best = &unit;
+    return best;
+}
+
+// Enemies standing on their own spawn heal to full every turn and their tiles
+// can't be entered, so trading hits with them achieves nothing. On rushbait_v2
+// the two spawns touch and v5 spent all 2000 rounds doing exactly that,
+// scoring 0 gems. Only enemies off their spawn count as threats or targets.
+std::vector<cambc::champion> exposed(const std::vector<cambc::champion>& enemies) {
+    const auto& safe = cambc::map::spawn_region(team::enemy);
+    std::vector<cambc::champion> result;
+    for (const auto& enemy : enemies)
+        if (attempt([&] { return enemy.is_visible() && !safe.is_set(enemy.position()); }))
+            result.push_back(enemy);
+    return result;
+}
+
+// ---------------------------------------------------------------- camps
+
+struct monster_stats { float health, strength; };
+
+struct camp_target {
+    cambc::map::camp_group group;
+    cambc::bitboard spawns;
+    std::uint32_t gems;
+    bool monolith;
+    bool walkable; // reachable on foot from our spawn
+    float health, strength; // summed over the group's camps, design values
+    std::vector<monster_stats> members; // design stats per camp
+    int champions_needed;
+    std::vector<vec2> spawn_list; // spawns.positions(), computed once
+    cambc::bitboard near; // tiles within a short walk of a spawn tile
+    vec2 anchor;          // first spawn tile
+    int extent;           // furthest spawn tile from the anchor
+};
+
+// Fight model: we kill the group's monsters one at a time, and every monster
+// still alive hits us each turn, so the damage we take is the sum over
+// monsters of (strength still alive) x (turns to kill the next one), killing
+// in order of health/strength (clusters last). Count a fraction of pooled
+// health as the buffer, since damage lands on whoever is nearest.
+// v10 multiplied the group's total health by its total strength, as if
+// nothing died until everything did, then clamped the headcount to 4. That
+// overstated two elk (4 needed; opponents take them with 2-3) and hid that
+// four elk are too many for four (corridors: 44 deaths a game to that pack).
+// safety = 0.75 gives 3 for two elk, 4 for three elk, 5 for four elk.
+using params::assumed_dps;
+using params::assumed_tank;
+using params::safety;
+
+// Monster stats from the SDK (engine 1.0.0). camp.base_stats() needs the camp
+// in vision (engine error 98), so it can't be used to precompute the whole map.
+// Engine 1.0.0 added golems; v10 fell through to the cluster default and
+// counted them as harmless, so it fought them with anyone nearby and died to
+// them all game (corridors: 4 camps cleared, 44 deaths to camps, 0 wins).
+monster_stats stats_of(cambc::camp_type type) {
+    switch (type) {
+        case cambc::camp_type::wolf:         return { 1350, 20 };
+        case cambc::camp_type::elk:          return { 2400, 60 };
+        case cambc::camp_type::golem:        return { 5000, 120 };
+        case cambc::camp_type::monolith:     return { 20000, 200 };
+        case cambc::camp_type::gem_cluster:
+        case cambc::camp_type::gold_cluster: return { 120, 0 };
+        default:                             return { 5000, 120 }; // unknown: assume dangerous
+    }
+}
+
+// Damage taken killing `camps` (health may be live) at `dps` per turn.
+float fight_damage(std::vector<monster_stats> camps, float dps) {
+    if (dps <= 0) return 1e9f;
+    // health/strength ascending, without dividing by zero strength
+    std::sort(camps.begin(), camps.end(), [](const monster_stats& a, const monster_stats& b) {
+        return a.health * b.strength < b.health * a.strength;
+    });
+    float alive_strength = 0;
+    for (const auto& camp : camps) alive_strength += camp.strength;
+    float damage = 0;
+    for (const auto& camp : camps) {
+        if (alive_strength <= 0) break;
+        damage += alive_strength * camp.health / dps;
+        alive_strength -= camp.strength;
+    }
+    return damage;
+}
+
+int estimate_needed(const std::vector<monster_stats>& camps, float dps = assumed_dps, float tank = assumed_tank) {
+    for (int n = 1; n <= 8; ++n)
+        if (fight_damage(camps, n * dps) < safety * n * tank) return n;
+    return 9;
+}
+
+// Claims per group are capped at this many champions. A group needing more
+// (corridors' four-elk pack needs ~7 by the model) is never taken on
+// headcount alone, only when live stats say we win; v10 clamped the estimate
+// to 4 and sent four fresh champions into that pack all game.
+using params::max_claimants;
+using params::near_walk;
+
+const std::vector<camp_target>& camp_targets() {
+    static const auto targets = [] {
+        std::vector<camp_target> result;
+        // Terrain-only flood from our spawn, done once. On 01islands 38 of 46
+        // groups sit on islands ringed by holes, which only dashes and teleport
+        // crystals cross; v10 claimed them by straight-line distance, found no
+        // path, and stood at spawn all game (0 gems against Lone Oski).
+        const auto terrain = cambc::map::walls() | cambc::map::holes() | cambc::map::altars()
+            | cambc::map::spawn_region(team::enemy);
+        const auto walkable = terrain.reachable_tiles(
+            cambc::map::spawn_region(team::ally).positions()[0],
+            static_cast<std::uint16_t>(cambc::map::width() * cambc::map::height()));
+        for (const auto& group : cambc::map::camp_groups()) {
+            bool monolith = false;
+            float health = 0, strength = 0;
+            std::vector<monster_stats> members;
+            for (const auto& camp : group.camps()) {
+                monolith |= camp.is_monolith();
+                const auto stats = stats_of(camp.kind());
+                health += stats.health;
+                strength += stats.strength;
+                members.push_back(stats);
+            }
+            const auto spawns = group.spawn_tiles();
+            // "Nearby" by walking, not straight line: on corridors the next
+            // lane's camps are 4 tiles across a wall but ~34 steps away, so
+            // v12 counted allies there as help and waited for them.
+            cambc::bitboard near;
+            near.clear();
+            for (auto tile : spawns.positions()) near |= terrain.reachable_tiles(tile, near_walk);
+            auto spawn_list = spawns.positions();
+            const vec2 anchor = spawn_list.empty() ? vec2{ 0, 0 } : spawn_list[0];
+            int extent = 0;
+            for (auto tile : spawn_list) extent = std::max(extent, static_cast<int>(anchor.chebyshev_distance(tile)));
+            result.push_back({ group, spawns, group.gem_value(), monolith,
+                               !(spawns & walkable).is_empty(), health, strength, members, estimate_needed(members),
+                               std::move(spawn_list), near, anchor, extent });
+        }
+        return result;
+    }();
+    return targets;
+}
+
+// ---------------------------------------------------------------- per-turn snapshot
+
+// Every SDK query costs fuel. v2 re-fetched vision, camps and allies inside
+// nested loops and ran out of its 100k per-turn budget hundreds of times a
+// game (each time the champion is suspended and effectively skips turns).
+// Read everything once per turn, and again only after we move.
+
+// Camp spawn tile -> group index, built once.
+int group_at(vec2 tile) {
+    static const auto lookup = [] {
+        std::vector<int> table(static_cast<std::size_t>(cambc::map::width() * cambc::map::height()), -1);
+        const auto& targets = camp_targets();
+        for (std::size_t i = 0; i < targets.size(); ++i)
+            for (auto spawn : targets[i].spawn_list)
+                table[static_cast<std::size_t>(spawn.y * cambc::map::width() + spawn.x)] = static_cast<int>(i);
+        return table;
+    }();
+    if (!cambc::map::is_in_bounds(tile)) return -1;
+    return lookup[static_cast<std::size_t>(tile.y * cambc::map::width() + tile.x)];
+}
+
+// After our own move, allies haven't moved (it's our turn), so only our own
+// entry needs updating; re-reading every ally cost ~3k fuel per move.
+void refresh_vision(bool allies_too) {
+    turn.visible = cambc::vision::visible_tiles();
+    turn.camps = cambc::vision::camps();
+    turn.live_camps.clear();
+    for (const auto& camp : turn.camps)
+        attempt([&] {
+            float health = 0; // read once: each read is a host call
+            try {
+                if (camp.is_visible()) health = camp.health();
+            } catch (const std::exception&) {
+            }
+            if (health <= 0) return false;
+            turn.live_camps.push_back({ &camp, camp.position(), health, stats_of(camp.kind()).strength,
+                                        awake(camp), group_at(camp.spawn_position()) });
+            return true;
+        });
+
+    if (!allies_too) {
+        if (turn.self_index >= 0)
+            turn.live_allies[static_cast<std::size_t>(turn.self_index)].position = cambc::self().position();
+        turn.takeable.assign(camp_targets().size(), -1);
+        return;
+    }
+    turn.allies = cambc::vision::champions(team::ally);
+    turn.live_allies.clear();
+    turn.self_index = -1;
+    for (const auto& ally : turn.allies)
+        attempt([&] {
+            if (!ally.is_visible() || !ally.is_alive()) return false;
+            if (ally == cambc::self()) turn.self_index = static_cast<int>(turn.live_allies.size());
+            turn.live_allies.push_back({ ally.position(), ally.strength(), ally.focus(), ally.health() });
+            return true;
+        });
+
+    turn.takeable.assign(camp_targets().size(), -1);
+}
+
+int distance_to_group(vec2 from, const camp_target& target) {
+    int nearest = 1 << 20;
+    for (auto tile : target.spawn_list) nearest = std::min(nearest, distance(from, tile));
+    return nearest;
+}
+
+// Can the allies near this group (including us) kill it before the pooled
+// health runs out? Uses live stats, so it gets braver as champions buy items.
+// Computed at most once per group per snapshot.
+bool can_take(std::size_t index) {
+    auto& memo = turn.takeable[index];
+    if (memo >= 0) return memo;
+
+    const auto& target = camp_targets()[index];
+    bool result = [&] {
+        if (target.strength <= 0) return true;
+
+        std::vector<monster_stats> camps; // live health where visible
+        for (const auto& camp : turn.live_camps) {
+            if (camp.group != static_cast<int>(index)) continue;
+            if (camp.awake) return true; // fight already started: finish it
+            camps.push_back({ camp.health, camp.strength });
+        }
+        if (camps.empty()) camps = target.members;
+
+        // Allies within 6 tiles: close enough to join within a couple of turns.
+        float dps = 0, pooled_health = 0;
+        int present = 0;
+        for (const auto& ally : turn.live_allies) {
+            if (!target.near.is_set(ally.position)) continue;
+            dps += ally.strength + ally.focus * params::focus_weight;
+            pooled_health += ally.health;
+            ++present;
+        }
+        // Trust the claim plan once the planned headcount has arrived.
+        if (target.champions_needed <= max_claimants && present >= target.champions_needed) return true;
+        return fight_damage(camps, dps) < safety * pooled_health;
+    }();
+    memo = result ? 1 : 0;
+    return result;
+}
+
+// Round each group is next expected to be farmable, learned whenever we see
+// it respawning. Group state is only readable while a spawn tile is in view.
+std::vector<std::uint32_t>& ready_round() {
+    static std::vector<std::uint32_t> rounds(camp_targets().size(), 0);
+    return rounds;
+}
+
+// Champions see 8 tiles (we place no wards), so a group further than that
+// can't be in view. Checking that first, then only the group's own spawn
+// tiles, avoids a full-map bitboard AND per group: `spawns & visible` for
+// every group was ~60% of a turn's fuel on lanes.
+constexpr int vision_radius = 8;
+
+std::optional<cambc::map::camp_group_state> visible_state(const camp_target& target, vec2 here) {
+    // Cheap bound first: one distance to the anchor, not one per spawn tile.
+    if (distance(here, target.anchor) > vision_radius + target.extent) return std::nullopt;
+    bool seen = false;
+    for (auto tile : target.spawn_list)
+        if (turn.visible.is_set(tile)) { seen = true; break; }
+    if (!seen) return std::nullopt;
+    try {
+        return target.group.state();
+    } catch (const std::exception&) {
+        return std::nullopt;
+    }
+}
+
+constexpr std::uint32_t respawn_check_interval = 4;
+
+void remember_respawns() {
+    const auto& targets = camp_targets();
+    const auto now = cambc::round_number();
+    const auto here = cambc::self().position();
+    // Each group at most every few rounds: respawn timers run 40-60 rounds,
+    // and a state query costs more than the rest of this loop together.
+    static std::vector<std::uint32_t> last_checked(targets.size(), 0);
+    for (std::size_t i = 0; i < targets.size(); ++i) {
+        if (last_checked[i] && now < last_checked[i] + respawn_check_interval) continue;
+        auto state = visible_state(targets[i], here);
+        if (!state) continue;
+        last_checked[i] = now;
+        if (const auto* respawn = std::get_if<cambc::map::camp_group_respawning>(&*state))
+            ready_round()[i] = now + static_cast<std::uint32_t>(std::max(respawn->timer, 1));
+    }
+}
+
+// Standing on a defeated group's spawn tile is a capture in progress; leaving
+// or chasing resets the five-round timer.
+bool capturing() {
+    const auto here = cambc::self().position();
+    const int index = group_at(here);
+    if (index < 0) return false;
+    const auto state = visible_state(camp_targets()[static_cast<std::size_t>(index)], here);
+    return state && std::holds_alternative<cambc::map::camp_group_reward_available>(*state);
+}
+
+// ---------------------------------------------------------------- team claims
+
+// Shared memory byte i holds (claimed camp group + 1) for ally slot i, so
+// champions spread across camps instead of splitting one reward five ways.
+constexpr std::uint8_t no_claim = 0;
+constexpr int claim_slots = 8;
+
+int my_slot() {
+    static const int slot = [] {
+        const auto allies = cambc::champions(team::ally);
+        for (std::size_t i = 0; i < allies.size(); ++i)
+            if (allies[i] == cambc::self()) return static_cast<int>(i);
+        return 0;
+    }();
+    return slot;
+}
+
+std::array<std::uint8_t, 8> read_claims() {
+    std::array<std::uint8_t, 8> claims{};
+    attempt([&] { cambc::shared_memory.read(0, std::span{claims}); return true; });
+    return claims;
+}
+
+void write_claim(std::uint8_t value) {
+    const int slot = my_slot();
+    if (slot >= claim_slots) return;
+    attempt([&] { cambc::shared_memory.write(slot, std::span{&value, 1}); return true; });
+}
+
+// Nearest farmable group, favouring gems and groups teammates are already
+// heading to (so we group up for packs). A group takes claims up to the
+// number of champions it needs; clusters get one, elk packs several. Sticks
+// with our current claim while it stays valid to avoid oscillating.
+std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
+    const auto& targets = camp_targets();
+    const auto claims = read_claims();
+    const auto now = cambc::round_number();
+    const auto here = cambc::self().position();
+    const int slot = my_slot();
+
+    auto others_claiming = [&](std::size_t i) {
+        int count = 0;
+        for (int s = 0; s < claim_slots; ++s)
+            if (s != slot && claims[s] == i + 1) ++count;
+        return count;
+    };
+    // Allies with no claim (us included). Dead and banking allies hold no
+    // claim either, so this overcounts a little.
+    const int free_champions = [&] {
+        int busy = 0;
+        for (int s = 0; s < claim_slots; ++s)
+            if (s != slot && claims[s] != no_claim) ++busy;
+        return static_cast<int>(cambc::champions(team::ally).size()) - busy;
+    }();
+    // Champions like us it would take, by our live stats: shrinks as we buy
+    // items, so a pack skipped early comes back into play later.
+    const float my_dps = cambc::self().strength() + cambc::self().focus() * params::focus_weight;
+    const float my_tank = cambc::self().max_health();
+    // Our stats only change when we buy, so keep the estimates until they do:
+    // recomputing them every call was ~10k fuel a turn on corridors.
+    static std::vector<int> needed_cache;
+    static float cached_dps = -1, cached_tank = -1;
+    if (my_dps != cached_dps || my_tank != cached_tank) {
+        needed_cache.assign(targets.size(), -1);
+        cached_dps = my_dps;
+        cached_tank = my_tank;
+    }
+    auto needed = [&](std::size_t i) {
+        auto& n = needed_cache[i];
+        if (n < 0) n = std::min(targets[i].champions_needed, estimate_needed(targets[i].members, my_dps, my_tank));
+        return n;
+    };
+    std::vector<int> distance_cache(targets.size(), -1);
+    auto distance_of = [&](std::size_t i) {
+        auto& d = distance_cache[i];
+        if (d < 0) d = distance_to_group(here, targets[i]);
+        return d;
+    };
+    // A respawning group counts as available if it will be back by the time
+    // we walk there (one tile per turn): on big maps champions spent 40-50% of
+    // their turns walking, so leaving only once the timer expires wastes trips.
+    auto available = [&](std::size_t i, bool allow_overfill) {
+        if (targets[i].monolith || !targets[i].walkable) return false;
+        // More than a full claim can cover: no headcount ever arrives, so
+        // claiming it only means walking there and waiting. On corridors the
+        // four-elk pack is the richest group, so all five champions kept
+        // claiming it, waited 25 turns, left and came back (0 gems a game).
+        if (needed(i) > max_claimants) return false;
+        // Don't start a group the free champions can't fill: v12 sent the two
+        // left over after a three-champion claim to a four-champion group,
+        // where they waited 25 turns, gave up and walked to the next lane.
+        if (!allow_overfill && others_claiming(i) + free_champions < needed(i)) return false;
+        if (ready_round()[i] > now + static_cast<std::uint32_t>(distance_of(i))) return false;
+        return allow_overfill || others_claiming(i) < std::min(targets[i].champions_needed, max_claimants);
+    };
+
+    if (current && available(*current, false)) return current;
+
+    // Gems win the game; gold-only clusters just buy items. With gems worth
+    // only their face value in the score, a gold cluster next door beat a gem
+    // group 10 tiles further: on pilgrimage (18 of 23 groups gold-only) the
+    // ladder bot cleared 74 gold-only groups a game and 6.5 with gems, against
+    // the opponent's 25 and 14, and went 1-21. So gem groups come first; a
+    // gold-only group is taken on the way (within 6 tiles) or once every gem
+    // group is full or respawning.
+    auto gold_only = [&](std::size_t i) { return targets[i].gems == 0; };
+    auto pick = [&](bool allow_overfill, bool gems_first) {
+        std::optional<std::size_t> best;
+        int best_score = 0;
+        for (std::size_t i = 0; i < targets.size(); ++i) {
+            if (!available(i, allow_overfill)) continue;
+            const int nearest = distance_of(i);
+            if (gems_first && gold_only(i) && nearest > params::gold_detour) continue;
+            const int score = nearest * params::distance_weight - static_cast<int>(targets[i].gems)
+                - params::claim_bonus * std::min(others_claiming(i), 1);
+            if (!best || score < best_score) { best = i; best_score = score; }
+        }
+        return best;
+    };
+    for (bool allow_overfill : { false, true })
+        for (bool gems_first : { true, false })
+            if (const auto best = pick(allow_overfill, gems_first)) return best;
+    return std::nullopt;
+}
+
+// Hit the weakest camp in reach, but never wake a group we can't finish.
+bool engage_camp_in_range_unguarded() {
+    const auto here = cambc::self().position();
+    const auto attack_tiles = cambc::self().attack_tiles();
+    auto winnable = [](const seen_camp& camp) {
+        if (camp.group < 0) return true;
+        const auto index = static_cast<std::size_t>(camp.group);
+        return !camp_targets()[index].monolith && can_take(index);
+    };
+
+    const seen_camp* target = nullptr;
+    for (const auto& camp : turn.live_camps)
+        if (attack_tiles.is_set(camp.position) && (!target || camp.health < target->health) && winnable(camp))
+            target = &camp;
+    // Abilities reach 4 tiles, further than most basic attacks.
+    if (!target)
+        for (const auto& camp : turn.live_camps)
+            if (distance(here, camp.position) <= 4 && (!target || camp.health < target->health) && winnable(camp))
+                target = &camp;
+    return target && hit(*target->camp);
+}
+
+bool engage_camp_in_range() {
+    return attempt([] { return engage_camp_in_range_unguarded(); });
+}
+
+// Awake monsters within reach of us (attack range 3, plus a step): they're hitting us.
+bool under_camp_attack() {
+    const auto here = cambc::self().position();
+    for (const auto& camp : turn.live_camps)
+        if (camp.awake && distance(here, camp.position) <= 4) return true;
+    return false;
+}
+
+// ---------------------------------------------------------------- gems
+
+using params::bank_threshold;
+
+// Enemy altar locks block our tributes (ours don't). v2 skipped any locked
+// altar and wandered with a full bag; the ladder team placed 7-11 locks a game.
+std::vector<vec2> enemy_lock_positions() {
+    std::vector<vec2> result;
+    attempt([&] {
+        for (const auto& lock : cambc::vision::altar_locks(team::enemy)) result.push_back(lock.position());
+        return true;
+    });
+    return result;
+}
+
+// Tribute at an adjacent altar, breaking an enemy lock on it with basic
+// attacks (three hits) if needed; otherwise walk to the nearest altar,
+// preferring ones we haven't seen locked.
+void bank_gems() {
+    auto& me = cambc::self();
+    const auto locks = enemy_lock_positions();
+    auto locked = [&](vec2 altar) { return std::find(locks.begin(), locks.end(), altar) != locks.end(); };
+
+    // Altars and the tiles we can tribute from never change: build them once.
+    // Rebuilding the rings each turn made a walk to the altar cost ~35k fuel a turn.
+    static const auto altars = cambc::map::altars().positions();
+    static const auto all_goals = [] {
+        cambc::bitboard goals;
+        goals.clear();
+        for (auto altar : altars) goals |= tiles_around(altar, cambc::constants::submit_gems_range);
+        return goals;
+    }();
+
+    const auto here = me.position();
+    bool any_locked = false;
+    for (auto altar : altars) {
+        const bool is_locked = locked(altar);
+        any_locked |= is_locked;
+        if (distance(here, altar) > cambc::constants::submit_gems_range) continue;
+        if (!is_locked) {
+            if (attempt([&] { me.submit_gems(altar); return true; })) return;
+        } else if (me.can_attack()
+                   && attempt([&] { me.attack(cambc::vision::altar_lock_at(altar)); return true; })) {
+            return;
+        }
+    }
+    if (!any_locked) {
+        move_towards_closest(all_goals);
+        return;
+    }
+    cambc::bitboard open_goals;
+    open_goals.clear();
+    for (auto altar : altars)
+        if (!locked(altar)) open_goals |= tiles_around(altar, cambc::constants::submit_gems_range);
+    move_towards_closest(open_goals.is_empty() ? all_goals : open_goals);
+}
+
+// Drop our altar lock on an altar where a visible enemy is channelling a
+// tribute: placing a lock cancels their channel. Placement range is 2 tiles.
+bool try_lock_enemy_tribute(const std::vector<cambc::champion>& enemies) {
+    auto& me = cambc::self();
+    const auto& lock = me.consumables()[cambc::consumable_type::altar_lock];
+    if (attempt([&] { return lock.count() == 0; })) return false;
+
+    const auto locks = enemy_lock_positions();
+    for (const auto& enemy : enemies) {
+        const bool tributing = attempt([&] { return enemy.is_visible() && enemy.is_submitting_gems(); });
+        if (!tributing) continue;
+        for (auto altar : cambc::map::altars().positions()) {
+            if (distance(enemy.position(), altar) > cambc::constants::submit_gems_range) continue;
+            if (distance(me.position(), altar) > 2) continue;
+            if (attempt([&] { return cambc::vision::has_altar_lock(altar); })) continue;
+            if (attempt([&] { return lock.use(altar); })) return true;
+        }
+    }
+    return false;
+}
+
+} // namespace
+
+void Bot::play_turn() {
+    // Tuning games only measure the opening, so end them early (statistics
+    // are only written for finished games).
+    if (params::resign_round && cambc::round_number() >= params::resign_round) cambc::resign();
+    moved_this_turn = false;
+    cast_exclusive_this_turn = false;
+    auto& me = cambc::self();
+
+    // Dead champions still get a turn: spend it shopping.
+    if (!me.is_alive()) {
+        write_claim(no_claim);
+        claimed_camp.reset();
+        buy_items();
+        return;
+    }
+
+    if (!initialized) {
+        attempt([&] { me.set_priority(priority_for(me.champion_name())); return true; });
+        initialized = true;
+    }
+
+    refresh_vision();
+    remember_respawns();
+
+    // Leave channels running and skip turns where we cannot act at all.
+    if (me.is_recalling() || me.is_submitting_gems() || me.is_teleporting()
+        || (!me.can_move() && !me.can_attack() && !me.can_cast()))
+        return;
+
+    const auto enemies = exposed(cambc::vision::champions(team::enemy));
+    const bool at_spawn = cambc::map::spawn_region(team::ally).is_set(me.position());
+    const auto* threat = weakest_within(enemies, params::threat_radius);
+
+    // Tavi's passive lets him buy shards anywhere on the map.
+    if (!at_spawn && me.passive() == cambc::passive_type::remote_shop) buy_items();
+
+    if (at_spawn) {
+        buy_items();
+        // Spawn heals us; leave topped up instead of walking out half dead.
+        if (!threat && me.health() < me.max_health() * params::spawn_heal_health) return;
+    }
+
+    const float health_fraction = me.health() / me.max_health();
+
+    // Damage doesn't interrupt a tribute (only stuns, death or a new lock do),
+    // so with gems in hand next to an altar, start the channel before anything
+    // else: retreating from a contested altar loses the trip and often the bag.
+    if (me.gem_count() > 0 && me.can_attack()) {
+        const auto locks = enemy_lock_positions();
+        for (auto altar : cambc::map::altars().positions())
+            if (distance(me.position(), altar) <= cambc::constants::submit_gems_range
+                && std::find(locks.begin(), locks.end(), altar) == locks.end()
+                && attempt([&] { me.submit_gems(altar); return true; })) {
+                write_claim(no_claim);
+                return;
+            }
+    }
+
+    // Retreat only when badly hurt. v4 also backed off whenever it looked
+    // outmatched; the teams beating it on the ladder just keep fighting, and a
+    // local bot playing their way beat v4 24 of 34 games.
+    if (!at_spawn && health_fraction < params::retreat_health) {
+        write_claim(no_claim);
+        claimed_camp.reset();
+        // Damage cancels recall, so first walk out of reach: monsters don't
+        // chase, and enemies further than 4 tiles need a turn to re-engage.
+        if (threat || under_camp_attack()) {
+            if (move_towards_closest(cambc::map::spawn_region(team::ally))) return;
+            if (threat) hit(*threat);
+            return;
+        }
+        if (health_fraction < 0.7f) attempt([&] { me.recall(); return true; });
+        else move_towards_closest(cambc::map::spawn_region(team::ally));
+        return;
+    }
+
+    try_heal_support();
+    try_lock_enemy_tribute(enemies);
+
+    // Fight back against anyone already in reach.
+    if (threat && hit(*threat)) return;
+
+    // Hold an in-progress capture: leaving resets the timer.
+    if (capturing()) {
+        engage_camp_in_range();
+        return;
+    }
+
+    // Bank before carrying enough to be worth killing us for. Once we decide
+    // to bank we stay committed until the bag is empty: in v3, a champion that
+    // stepped toward an altar was pulled back to its camp claim next turn, and
+    // shuffled between the two all game with gems in hand.
+    // Hurt with a small bag, bank only if someone could take it from us.
+    // v8 banked on any gems once below 60% health: in the first 80 rounds
+    // (no enemies around yet) that started 34 altar trips across 12 maps with
+    // a median bag of 22 gems, 9% of all opening turns plus the walks back.
+    // Low health on its own is handled by the retreat at 35%.
+    const bool hurt = me.health() < me.max_health() * params::hurt_health;
+    const bool small_bag = me.gem_count() < bank_threshold; // one wolf group pays 22
+    if (me.gem_count() == 0) banking = false;
+    if (me.gem_count() >= bank_threshold || (me.gem_count() > 0 && hurt && (!small_bag || !enemies.empty())))
+        banking = true;
+    if (banking) {
+        write_claim(no_claim);
+        claimed_camp.reset();
+        waiting_turns = 0;
+        bank_gems();
+        return;
+    }
+
+    // Hunt: go after the weakest enemy within 8 tiles. (v4 only chased with a
+    // clear power edge; guarding against bad odds tested no better than this.)
+    if (const auto* target = weakest_within(enemies, params::hunt_radius); target) {
+        if (try_dash_toward(*target)) { hit(*target); return; }
+        if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { hit(*target); return; }
+    }
+
+    // Go shopping once a full emblem's worth of gold is waiting.
+    if (!at_spawn && me.gold_count() >= params::shop_gold && me.gem_count() == 0 && enemies.empty()) {
+        write_claim(no_claim);
+        claimed_camp.reset();
+        attempt([&] { me.recall(); return true; });
+        return;
+    }
+
+    if (engage_camp_in_range()) { waiting_turns = 0; return; }
+
+
+    const auto previous = claimed_camp;
+    claimed_camp = choose_camp(claimed_camp);
+    if (claimed_camp != previous) waiting_turns = 0;
+    if (!claimed_camp) {
+        write_claim(no_claim);
+        if (me.gem_count() > 0) { banking = true; bank_gems(); }
+        return;
+    }
+    write_claim(static_cast<std::uint8_t>(*claimed_camp + 1));
+
+    const auto& target = camp_targets()[*claimed_camp];
+    if (move_towards_closest(target.spawns)) {
+        engage_camp_in_range();
+        return;
+    }
+
+    // Arrived but the group is too strong for who's here. Don't idle: bank
+    // what we carry, or go heal and shop, while the rest of the claimants walk
+    // over. Give the group up for a while if they still don't show.
+    // The give-up check comes first: in v3 it sat after the bank branch's
+    // return and never ran, so champions waited at one camp for 200+ turns.
+    if (++waiting_turns > params::give_up_turns) {
+        ready_round()[*claimed_camp] = cambc::round_number() + params::give_up_cooldown;
+        claimed_camp.reset();
+        waiting_turns = 0;
+        write_claim(no_claim);
+        return;
+    }
+    if (waiting_turns > 5 && me.gem_count() >= bank_threshold) {
+        banking = true;
+        write_claim(no_claim);
+        claimed_camp.reset();
+        waiting_turns = 0;
+        bank_gems();
+        return;
+    }
+    if (waiting_turns > 5 && enemies.empty()
+        && (me.health() < me.max_health() * 0.8f || me.gold_count() >= params::shop_gold)) {
+        write_claim(no_claim);
+        claimed_camp.reset();
+        waiting_turns = 0;
+        attempt([&] { me.recall(); return true; });
+        return;
+    }
+}
