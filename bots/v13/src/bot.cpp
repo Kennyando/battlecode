@@ -47,9 +47,10 @@ struct turn_state {
     std::vector<seen_camp> live_camps;
     std::vector<cambc::champion> allies; // includes self
     std::vector<seen_ally> live_allies;
+    int self_index = -1; // our entry in live_allies
     std::vector<signed char> takeable;   // per group, -1 = not computed yet
 } turn;
-void refresh_vision();
+void refresh_vision(bool allies_too = true);
 
 // Run one engine action; a rejected action is logged and skipped instead of
 // throwing out of play_turn and forfeiting the rest of the turn.
@@ -75,10 +76,15 @@ cambc::bitboard tiles_around(vec2 position, int radius) {
 }
 
 // Combine terrain and visible occupants using native bitboard operations.
-cambc::bitboard blocked_tiles() {
-    auto blocked = cambc::map::walls() | cambc::map::holes() | cambc::map::altars()
-        | cambc::map::spawn_region(team::enemy) | cambc::vision::champion_tiles()
-        | cambc::vision::camp_tiles() | cambc::vision::teleport_tiles();
+// Terrain never changes, so build it once rather than on every move.
+const cambc::bitboard& static_blocked() {
+    static const auto terrain = cambc::map::walls() | cambc::map::holes() | cambc::map::altars()
+        | cambc::map::spawn_region(team::enemy);
+    return terrain;
+}
+
+cambc::bitboard blocked_tiles(const cambc::bitboard& camps = cambc::vision::camp_tiles()) {
+    auto blocked = static_blocked() | cambc::vision::champion_tiles() | camps | cambc::vision::teleport_tiles();
     blocked.set(cambc::self().position(), false);
     return blocked;
 }
@@ -89,8 +95,9 @@ bool move_towards_closest(cambc::bitboard goals) {
         return false;
 
     // Only free goals or occupied camp tiles can seed the field.
-    const auto blocked = blocked_tiles();
-    goals &= ~blocked | cambc::vision::camp_tiles();
+    const auto camps = cambc::vision::camp_tiles();
+    const auto blocked = blocked_tiles(camps);
+    goals &= ~blocked | camps;
     if (goals.is_empty())
         return false;
 
@@ -113,7 +120,7 @@ bool move_towards_closest(cambc::bitboard goals) {
     }
     if (moved) {
         moved_this_turn = true;
-        refresh_vision(); // new position, new vision
+        refresh_vision(false); // new position, new vision; allies haven't moved
     }
     return moved;
 }
@@ -413,6 +420,8 @@ struct camp_target {
     int champions_needed;
     std::vector<vec2> spawn_list; // spawns.positions(), computed once
     cambc::bitboard near; // tiles within a short walk of a spawn tile
+    vec2 anchor;          // first spawn tile
+    int extent;           // furthest spawn tile from the anchor
 };
 
 // Fight model: we kill the group's monsters one at a time, and every monster
@@ -507,9 +516,13 @@ const std::vector<camp_target>& camp_targets() {
             cambc::bitboard near;
             near.clear();
             for (auto tile : spawns.positions()) near |= terrain.reachable_tiles(tile, near_walk);
+            auto spawn_list = spawns.positions();
+            const vec2 anchor = spawn_list.empty() ? vec2{ 0, 0 } : spawn_list[0];
+            int extent = 0;
+            for (auto tile : spawn_list) extent = std::max(extent, static_cast<int>(anchor.chebyshev_distance(tile)));
             result.push_back({ group, spawns, group.gem_value(), monolith,
                                !(spawns & walkable).is_empty(), health, strength, members, estimate_needed(members),
-                               spawns.positions(), near });
+                               std::move(spawn_list), near, anchor, extent });
         }
         return result;
     }();
@@ -537,23 +550,38 @@ int group_at(vec2 tile) {
     return lookup[static_cast<std::size_t>(tile.y * cambc::map::width() + tile.x)];
 }
 
-void refresh_vision() {
+// After our own move, allies haven't moved (it's our turn), so only our own
+// entry needs updating; re-reading every ally cost ~3k fuel per move.
+void refresh_vision(bool allies_too) {
     turn.visible = cambc::vision::visible_tiles();
     turn.camps = cambc::vision::camps();
     turn.live_camps.clear();
     for (const auto& camp : turn.camps)
         attempt([&] {
-            if (!alive_and_visible(camp)) return false;
-            turn.live_camps.push_back({ &camp, camp.position(), camp.health(), stats_of(camp.kind()).strength,
+            float health = 0; // read once: each read is a host call
+            try {
+                if (camp.is_visible()) health = camp.health();
+            } catch (const std::exception&) {
+            }
+            if (health <= 0) return false;
+            turn.live_camps.push_back({ &camp, camp.position(), health, stats_of(camp.kind()).strength,
                                         awake(camp), group_at(camp.spawn_position()) });
             return true;
         });
 
+    if (!allies_too) {
+        if (turn.self_index >= 0)
+            turn.live_allies[static_cast<std::size_t>(turn.self_index)].position = cambc::self().position();
+        turn.takeable.assign(camp_targets().size(), -1);
+        return;
+    }
     turn.allies = cambc::vision::champions(team::ally);
     turn.live_allies.clear();
+    turn.self_index = -1;
     for (const auto& ally : turn.allies)
         attempt([&] {
             if (!ally.is_visible() || !ally.is_alive()) return false;
+            if (ally == cambc::self()) turn.self_index = static_cast<int>(turn.live_allies.size());
             turn.live_allies.push_back({ ally.position(), ally.strength(), ally.focus(), ally.health() });
             return true;
         });
@@ -610,8 +638,19 @@ std::vector<std::uint32_t>& ready_round() {
     return rounds;
 }
 
-std::optional<cambc::map::camp_group_state> visible_state(const camp_target& target) {
-    if ((target.spawns & turn.visible).is_empty()) return std::nullopt;
+// Champions see 8 tiles (we place no wards), so a group further than that
+// can't be in view. Checking that first, then only the group's own spawn
+// tiles, avoids a full-map bitboard AND per group: `spawns & visible` for
+// every group was ~60% of a turn's fuel on lanes.
+constexpr int vision_radius = 8;
+
+std::optional<cambc::map::camp_group_state> visible_state(const camp_target& target, vec2 here) {
+    // Cheap bound first: one distance to the anchor, not one per spawn tile.
+    if (distance(here, target.anchor) > vision_radius + target.extent) return std::nullopt;
+    bool seen = false;
+    for (auto tile : target.spawn_list)
+        if (turn.visible.is_set(tile)) { seen = true; break; }
+    if (!seen) return std::nullopt;
     try {
         return target.group.state();
     } catch (const std::exception&) {
@@ -619,21 +658,32 @@ std::optional<cambc::map::camp_group_state> visible_state(const camp_target& tar
     }
 }
 
+constexpr std::uint32_t respawn_check_interval = 4;
+
 void remember_respawns() {
     const auto& targets = camp_targets();
     const auto now = cambc::round_number();
-    for (std::size_t i = 0; i < targets.size(); ++i)
-        if (auto state = visible_state(targets[i]))
-            if (const auto* respawn = std::get_if<cambc::map::camp_group_respawning>(&*state))
-                ready_round()[i] = now + static_cast<std::uint32_t>(std::max(respawn->timer, 1));
+    const auto here = cambc::self().position();
+    // Each group at most every few rounds: respawn timers run 40-60 rounds,
+    // and a state query costs more than the rest of this loop together.
+    static std::vector<std::uint32_t> last_checked(targets.size(), 0);
+    for (std::size_t i = 0; i < targets.size(); ++i) {
+        if (last_checked[i] && now < last_checked[i] + respawn_check_interval) continue;
+        auto state = visible_state(targets[i], here);
+        if (!state) continue;
+        last_checked[i] = now;
+        if (const auto* respawn = std::get_if<cambc::map::camp_group_respawning>(&*state))
+            ready_round()[i] = now + static_cast<std::uint32_t>(std::max(respawn->timer, 1));
+    }
 }
 
 // Standing on a defeated group's spawn tile is a capture in progress; leaving
 // or chasing resets the five-round timer.
 bool capturing() {
-    const int index = group_at(cambc::self().position());
+    const auto here = cambc::self().position();
+    const int index = group_at(here);
     if (index < 0) return false;
-    const auto state = visible_state(camp_targets()[static_cast<std::size_t>(index)]);
+    const auto state = visible_state(camp_targets()[static_cast<std::size_t>(index)], here);
     return state && std::holds_alternative<cambc::map::camp_group_reward_available>(*state);
 }
 
@@ -695,8 +745,25 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
     // items, so a pack skipped early comes back into play later.
     const float my_dps = cambc::self().strength() + cambc::self().focus() / 4;
     const float my_tank = cambc::self().max_health();
+    // Our stats only change when we buy, so keep the estimates until they do:
+    // recomputing them every call was ~10k fuel a turn on corridors.
+    static std::vector<int> needed_cache;
+    static float cached_dps = -1, cached_tank = -1;
+    if (my_dps != cached_dps || my_tank != cached_tank) {
+        needed_cache.assign(targets.size(), -1);
+        cached_dps = my_dps;
+        cached_tank = my_tank;
+    }
     auto needed = [&](std::size_t i) {
-        return std::min(targets[i].champions_needed, estimate_needed(targets[i].members, my_dps, my_tank));
+        auto& n = needed_cache[i];
+        if (n < 0) n = std::min(targets[i].champions_needed, estimate_needed(targets[i].members, my_dps, my_tank));
+        return n;
+    };
+    std::vector<int> distance_cache(targets.size(), -1);
+    auto distance_of = [&](std::size_t i) {
+        auto& d = distance_cache[i];
+        if (d < 0) d = distance_to_group(here, targets[i]);
+        return d;
     };
     // A respawning group counts as available if it will be back by the time
     // we walk there (one tile per turn): on big maps champions spent 40-50% of
@@ -712,7 +779,7 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
         // left over after a three-champion claim to a four-champion group,
         // where they waited 25 turns, gave up and walked to the next lane.
         if (!allow_overfill && others_claiming(i) + free_champions < needed(i)) return false;
-        if (ready_round()[i] > now + static_cast<std::uint32_t>(distance_to_group(here, targets[i]))) return false;
+        if (ready_round()[i] > now + static_cast<std::uint32_t>(distance_of(i))) return false;
         return allow_overfill || others_claiming(i) < std::min(targets[i].champions_needed, max_claimants);
     };
 
@@ -731,7 +798,7 @@ std::optional<std::size_t> choose_camp(std::optional<std::size_t> current) {
         int best_score = 0;
         for (std::size_t i = 0; i < targets.size(); ++i) {
             if (!available(i, allow_overfill)) continue;
-            const int nearest = distance_to_group(here, targets[i]);
+            const int nearest = distance_of(i);
             if (gems_first && gold_only(i) && nearest > 6) continue;
             const int score = nearest * 8 - static_cast<int>(targets[i].gems) - 30 * std::min(others_claiming(i), 1);
             if (!best || score < best_score) { best = i; best_score = score; }
@@ -801,22 +868,37 @@ void bank_gems() {
     const auto locks = enemy_lock_positions();
     auto locked = [&](vec2 altar) { return std::find(locks.begin(), locks.end(), altar) != locks.end(); };
 
-    cambc::bitboard open_goals, all_goals;
-    open_goals.clear();
-    all_goals.clear();
-    for (auto altar : cambc::map::altars().positions()) {
-        if (distance(me.position(), altar) <= cambc::constants::submit_gems_range) {
-            if (!locked(altar)) {
-                if (attempt([&] { me.submit_gems(altar); return true; })) return;
-            } else if (me.can_attack()
-                       && attempt([&] { me.attack(cambc::vision::altar_lock_at(altar)); return true; })) {
-                return;
-            }
+    // Altars and the tiles we can tribute from never change: build them once.
+    // Rebuilding the rings each turn made a walk to the altar cost ~35k fuel a turn.
+    static const auto altars = cambc::map::altars().positions();
+    static const auto all_goals = [] {
+        cambc::bitboard goals;
+        goals.clear();
+        for (auto altar : altars) goals |= tiles_around(altar, cambc::constants::submit_gems_range);
+        return goals;
+    }();
+
+    const auto here = me.position();
+    bool any_locked = false;
+    for (auto altar : altars) {
+        const bool is_locked = locked(altar);
+        any_locked |= is_locked;
+        if (distance(here, altar) > cambc::constants::submit_gems_range) continue;
+        if (!is_locked) {
+            if (attempt([&] { me.submit_gems(altar); return true; })) return;
+        } else if (me.can_attack()
+                   && attempt([&] { me.attack(cambc::vision::altar_lock_at(altar)); return true; })) {
+            return;
         }
-        const auto ring = tiles_around(altar, cambc::constants::submit_gems_range);
-        all_goals |= ring;
-        if (!locked(altar)) open_goals |= ring;
     }
+    if (!any_locked) {
+        move_towards_closest(all_goals);
+        return;
+    }
+    cambc::bitboard open_goals;
+    open_goals.clear();
+    for (auto altar : altars)
+        if (!locked(altar)) open_goals |= tiles_around(altar, cambc::constants::submit_gems_range);
     move_towards_closest(open_goals.is_empty() ? all_goals : open_goals);
 }
 
