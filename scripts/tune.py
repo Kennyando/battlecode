@@ -1,14 +1,14 @@
-"""Tune the bot's numbers (bots/v20/src/params.h) by playing local games.
+"""Tune the bot's numbers (bots/v21/src/params.h) by playing local games.
 
 Each generation the optimiser (separable CMA-ES, no dependencies) proposes a
 batch of candidate settings. Every candidate, plus the unchanged defaults as
 a baseline, plays the same set of games: a few maps from the pool against
-the idle bot, v18 and v19. Candidates resign at --resign-round, because the
+the idle bot, v19 and v20. Candidates resign at --resign-round, because the
 opening decides games (HANDOVER.md) and a short game is ~4x faster.
 
 A candidate's score is its farming relative to the baseline on the same
-games: gems collected by rounds 200 and 300 and gems banked by the end, a
-little gold by rounds 100 and 300, minus a penalty for deaths. 0 means "as good as the defaults", +0.3
+games: gems collected by rounds 100, 200 and 300 and gems banked by the end,
+gold by rounds 100 and 300, minus a penalty for deaths. 0 means "as good as the defaults", +0.3
 means about 10% better across the board.
 
 Run it from your own terminal; it saves after every generation, so rerunning
@@ -41,7 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOTS = ROOT / "bots"
-TEMPLATE = BOTS / "v20"
+TEMPLATE = BOTS / "v21"
 PARAMS_FILE = Path("src") / "params.h"
 
 # name: (kind, low, high). Defaults come from the template's params.h.
@@ -64,9 +64,12 @@ SPACE = {
     "threat_radius":     ("int",   2,    6),
     "hunt_radius":       ("int",   0,    12),
     "shop_gold":         ("int",   90,   450),
-    "rate_scale":        ("float", 300,  3000),
-    "gold_value_early":  ("float", 0.0,  0.5),
-    "gold_value_late":   ("float", 0.0,  0.2),
+    "gold_weight":       ("float", 0.0,  0.5),
+    "effort_weight":     ("float", 0.0,  30),
+    "gem_weight":        ("float", 1.0,  10),
+    "first_shop_min":    ("int",   30,   150),
+    "cautious_rounds":   ("int",   0,    400),
+    "contest_radius":    ("int",   0,    10),
     "capture_stay":      ("int",   1,    5),
     "ward_mode":         ("int",   0,    2),
     "ward_interval":     ("int",   4,    40),
@@ -79,10 +82,12 @@ NAMES = list(SPACE)
 # Score weights: metric -> weight. Each metric is divided by the baseline's.
 # Gem-first since v20: gold weighed 2.0 against gems' 2.0, and run2 learned to
 # farm gold; in v19's unranked games half our clears were gold-only and a 20%+
-# gold lead often came with no gem lead.
-WEIGHTS = {"gold100": 0.25, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
+# gold lead often came with no gem lead. gems100 and a heavier gold100 since
+# v21: v20 got bigger gem captures but started slowly (gold by round 100 120
+# against v19's 240 on the server), which these weights would have missed.
+WEIGHTS = {"gold100": 0.5, "gems100": 1.0, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
 DEATH_PENALTY = 0.5
-OPPONENTS = ["zz-idle", "v18", "v19"]
+OPPONENTS = ["zz-idle", "v19", "v20"]
 
 PARAM_LINE = re.compile(r"(inline constexpr [\w:]+ (\w+) = )([-\d.]+)(f?)(;)")
 
@@ -210,7 +215,8 @@ def metrics(stats_path, team):
     total = lambda metric, r: sum(at(runs, r) for runs in tl.get(metric, []))
     end = s["match"]["roundsCompleted"]
     return {"gold100": total("earnedGold", 100), "gold150": total("earnedGold", 150),
-            "gems200": total("collectedGems", 200), "gold300": total("earnedGold", 300),
+            "gems100": total("collectedGems", 100), "gems200": total("collectedGems", 200),
+            "gold300": total("earnedGold", 300),
             "gems300": total("collectedGems", 300), "banked": total("submittedGems", end),
             "deaths": total("deaths", end), "won": s["match"]["outcome"] == team}
 
@@ -290,7 +296,8 @@ def tune(args):
     state_path = run_dir / "state.json"
     template_text, defaults = read_defaults()
     saved = json.loads(state_path.read_text()) if state_path.exists() else {}
-    if saved.get("seed", 0) != args.seed:
+    # A new run takes any seed; only a resumed run must keep its own.
+    if saved and saved.get("seed", 0) != args.seed:
         sys.exit(f"{run_dir} was started with --seed {saved.get('seed', 0)}; resume it with that seed")
     cma = SepCMA(to_unit(defaults), args.sigma, saved.get("cma"))
     best = saved.get("best", {"score": 0.0, "values": defaults, "gen": -1})
@@ -298,7 +305,7 @@ def tune(args):
     log_path = run_dir / "log.csv"
     if not log_path.exists():
         with log_path.open("w", newline="") as f:
-            csv.writer(f).writerow(["gen", "candidate", "score", "gold100", "gold150", "gems200", "gold300", "gems300",
+            csv.writer(f).writerow(["gen", "candidate", "score", "gold100", "gold150", "gems100", "gems200", "gold300", "gems300",
                                     "banked", "deaths", "games"] + NAMES)
 
     deadline = time.time() + args.hours * 3600
@@ -338,7 +345,7 @@ def tune(args):
                     s, m = float("-inf"), {}
                 scores.append(s if math.isfinite(s) else -10.0)
                 writer.writerow([cma.gen, name, round(s, 4)] + [m.get(k, "") for k in
-                                ["gold100", "gold150", "gems200", "gold300", "gems300", "banked", "deaths"]]
+                                ["gold100", "gold150", "gems100", "gems200", "gold300", "gems300", "banked", "deaths"]]
                                 + [sum(1 for g in results.get(name, []) if g)]
                                 + [candidates[name][n] for n in NAMES])
                 if math.isfinite(s) and s > best["score"]:
