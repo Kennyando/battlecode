@@ -223,8 +223,11 @@ def build(bot_dir):
 
 def prepare_bot(name, template_text, values, resign_round, game_seed=0):
     path = BOTS / name
-    if not path.exists():
-        shutil.copytree(TEMPLATE, path, ignore=shutil.ignore_patterns(".cambc"))
+    # Copy the template's source every time. Copying only when the folder was
+    # missing kept v13's code in bots/tune-* through run2-run4, with only
+    # params.h rewritten, so those runs tuned v13 rather than v17 or v20.
+    shutil.rmtree(path / "src", ignore_errors=True)
+    shutil.copytree(TEMPLATE, path, ignore=shutil.ignore_patterns(".cambc"), dirs_exist_ok=True)
     (path / PARAMS_FILE).write_text(render(template_text, values, resign_round, game_seed))
     return path
 
