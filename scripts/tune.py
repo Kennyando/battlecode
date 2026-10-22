@@ -1,14 +1,14 @@
-"""Tune the bot's numbers (bots/v20/src/params.h) by playing local games.
+"""Tune the bot's numbers (bots/v21/src/params.h) by playing local games.
 
 Each generation the optimiser (separable CMA-ES, no dependencies) proposes a
 batch of candidate settings. Every candidate, plus the unchanged defaults as
 a baseline, plays the same set of games: a few maps from the pool against
-the idle bot, v18 and v19. Candidates resign at --resign-round, because the
+the idle bot, v19 and v20. Candidates resign at --resign-round, because the
 opening decides games (HANDOVER.md) and a short game is ~4x faster.
 
 A candidate's score is its farming relative to the baseline on the same
-games: gems collected by rounds 200 and 300 and gems banked by the end, a
-little gold by rounds 100 and 300, minus a penalty for deaths. 0 means "as good as the defaults", +0.3
+games: gems collected by rounds 100, 200 and 300 and gems banked by the end,
+gold by rounds 100 and 300, minus a penalty for deaths. 0 means "as good as the defaults", +0.3
 means about 10% better across the board.
 
 Run it from your own terminal; it saves after every generation, so rerunning
@@ -41,7 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOTS = ROOT / "bots"
-TEMPLATE = BOTS / "v20"
+TEMPLATE = BOTS / "v21"
 PARAMS_FILE = Path("src") / "params.h"
 
 # name: (kind, low, high). Defaults come from the template's params.h.
@@ -64,9 +64,12 @@ SPACE = {
     "threat_radius":     ("int",   2,    6),
     "hunt_radius":       ("int",   0,    12),
     "shop_gold":         ("int",   90,   450),
-    "rate_scale":        ("float", 300,  3000),
-    "gold_value_early":  ("float", 0.0,  0.5),
-    "gold_value_late":   ("float", 0.0,  0.2),
+    "gold_weight":       ("float", 0.0,  0.5),
+    "effort_weight":     ("float", 0.0,  30),
+    "gem_weight":        ("float", 1.0,  10),
+    "first_shop_min":    ("int",   30,   150),
+    "cautious_rounds":   ("int",   0,    400),
+    "contest_radius":    ("int",   0,    10),
     "capture_stay":      ("int",   1,    5),
     "ward_mode":         ("int",   0,    2),
     "ward_interval":     ("int",   4,    40),
@@ -79,10 +82,12 @@ NAMES = list(SPACE)
 # Score weights: metric -> weight. Each metric is divided by the baseline's.
 # Gem-first since v20: gold weighed 2.0 against gems' 2.0, and run2 learned to
 # farm gold; in v19's unranked games half our clears were gold-only and a 20%+
-# gold lead often came with no gem lead.
-WEIGHTS = {"gold100": 0.25, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
+# gold lead often came with no gem lead. gems100 and a heavier gold100 since
+# v21: v20 got bigger gem captures but started slowly (gold by round 100 120
+# against v19's 240 on the server), which these weights would have missed.
+WEIGHTS = {"gold100": 0.5, "gems100": 1.0, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
 DEATH_PENALTY = 0.5
-OPPONENTS = ["zz-idle", "v18", "v19"]
+OPPONENTS = ["zz-idle", "v19", "v20"]
 
 PARAM_LINE = re.compile(r"(inline constexpr [\w:]+ (\w+) = )([-\d.]+)(f?)(;)")
 
@@ -210,7 +215,8 @@ def metrics(stats_path, team):
     total = lambda metric, r: sum(at(runs, r) for runs in tl.get(metric, []))
     end = s["match"]["roundsCompleted"]
     return {"gold100": total("earnedGold", 100), "gold150": total("earnedGold", 150),
-            "gems200": total("collectedGems", 200), "gold300": total("earnedGold", 300),
+            "gems100": total("collectedGems", 100), "gems200": total("collectedGems", 200),
+            "gold300": total("earnedGold", 300),
             "gems300": total("collectedGems", 300), "banked": total("submittedGems", end),
             "deaths": total("deaths", end), "won": s["match"]["outcome"] == team}
 
@@ -290,13 +296,16 @@ def tune(args):
     state_path = run_dir / "state.json"
     template_text, defaults = read_defaults()
     saved = json.loads(state_path.read_text()) if state_path.exists() else {}
+    # A new run takes any seed; only a resumed run must keep its own.
+    if saved and saved.get("seed", 0) != args.seed:
+        sys.exit(f"{run_dir} was started with --seed {saved.get('seed', 0)}; resume it with that seed")
     cma = SepCMA(to_unit(defaults), args.sigma, saved.get("cma"))
     best = saved.get("best", {"score": 0.0, "values": defaults, "gen": -1})
     pool = map_pool()
     log_path = run_dir / "log.csv"
     if not log_path.exists():
         with log_path.open("w", newline="") as f:
-            csv.writer(f).writerow(["gen", "candidate", "score", "gold100", "gold150", "gems200", "gold300", "gems300",
+            csv.writer(f).writerow(["gen", "candidate", "score", "gold100", "gold150", "gems100", "gems200", "gold300", "gems300",
                                     "banked", "deaths", "games"] + NAMES)
 
     deadline = time.time() + args.hours * 3600
@@ -304,8 +313,13 @@ def tune(args):
           f"{args.maps} maps x {len(OPPONENTS)} opponents, {args.jobs} games at once -> {run_dir}")
     while time.time() < deadline and (not args.generations or cma.gen < args.generations):
         started = time.time()
-        rng = random.Random(1000 + cma.gen)
-        maps = [pool[(cma.gen * args.maps + i) % len(pool)] for i in range(args.maps)]  # rotate through the pool
+        # Everything random comes from --seed, so two people tuning the same
+        # bot with different seeds try different candidates on different games.
+        # Seed 0 is what runs used before the option existed.
+        rng = random.Random(1000 + cma.gen if args.seed == 0 else f"{args.seed}-{cma.gen}")
+        offset = args.seed * 7  # 7 and the 40-map pool share no factor, so each seed starts elsewhere
+        maps = [pool[(cma.gen * args.maps + i + offset) % len(pool)] for i in range(args.maps)]  # rotate through the pool
+        game_seed = cma.gen + 1 + args.seed * 100_000
         xs = cma.ask(rng)
         candidates = {f"tune-c{i:02d}": from_unit(x) for i, x in enumerate(xs)}
         bots = {"tune-base": defaults, **candidates}
@@ -313,7 +327,7 @@ def tune(args):
         # A new seed each generation (shared by the baseline and every
         # candidate) gives different games, so the search can't overfit one set.
         for name, values in bots.items():
-            prepare_bot(name, template_text, values, args.resign_round, game_seed=cma.gen + 1)
+            prepare_bot(name, template_text, values, args.resign_round, game_seed=game_seed)
         with ThreadPoolExecutor(args.jobs) as pool_exec:
             built = dict(zip(bots, pool_exec.map(lambda n: build(BOTS / n), bots)))
         if not built["tune-base"][0]:
@@ -331,7 +345,7 @@ def tune(args):
                     s, m = float("-inf"), {}
                 scores.append(s if math.isfinite(s) else -10.0)
                 writer.writerow([cma.gen, name, round(s, 4)] + [m.get(k, "") for k in
-                                ["gold100", "gold150", "gems200", "gold300", "gems300", "banked", "deaths"]]
+                                ["gold100", "gold150", "gems100", "gems200", "gold300", "gems300", "banked", "deaths"]]
                                 + [sum(1 for g in results.get(name, []) if g)]
                                 + [candidates[name][n] for n in NAMES])
                 if math.isfinite(s) and s > best["score"]:
@@ -340,7 +354,7 @@ def tune(args):
 
         (run_dir / "best_params.h").write_text(render(template_text, best["values"], 0))
         (run_dir / "mean_params.h").write_text(render(template_text, from_unit(cma.mean), 0))
-        state_path.write_text(json.dumps({"cma": cma.state(), "best": best}, indent=1))
+        state_path.write_text(json.dumps({"cma": cma.state(), "best": best, "seed": args.seed}, indent=1))
         base_games = sum(1 for g in results["tune-base"] if g)
         print(f"gen {cma.gen:>3}  {time.time() - started:5.0f}s  maps {', '.join(m.stem for m in maps)}  "
               f"top {max(scores):+.3f}  median {sorted(scores)[len(scores) // 2]:+.3f}  "
@@ -379,6 +393,8 @@ def main():
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 4) - 2), help="games at once")
     parser.add_argument("--resign-round", type=int, default=400, help="candidates resign here to keep games short")
     parser.add_argument("--sigma", type=float, default=0.2, help="initial step size, as a fraction of each range")
+    parser.add_argument("--seed", type=int, default=0,
+                        help="picks the candidates, maps and games; use a different one per person (0 = the original run)")
     parser.add_argument("--timeout", type=int, default=300, help="seconds per game before it counts as failed")
     parser.add_argument("--validate", help="play full games on every map with this params.h against the defaults")
     args = parser.parse_args()
