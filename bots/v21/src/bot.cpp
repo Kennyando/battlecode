@@ -1171,6 +1171,39 @@ void Bot::scout_ward() {
     }
 }
 
+// ---------------------------------------------------------------- activity log
+
+// What a turn was spent on (params::activity_log). Each branch of play_turn
+// sets `activity` before it returns; the recorder counts it at turn end.
+enum class activity {
+    dead, recalling, tributing, channel, healing, tribute_start, retreat, fight, capture,
+    to_altar, chase, shop_recall, hit_camp, to_camp, waiting, wait_recall, no_camp, count
+};
+constexpr const char* activity_names[] = {
+    "dead", "recalling", "tributing", "channel", "healing", "tribute_start", "retreat", "fight", "capture",
+    "to_altar", "chase", "shop_recall", "hit_camp", "to_camp", "waiting", "wait_recall", "no_camp",
+};
+static_assert(std::size(activity_names) == static_cast<std::size_t>(activity::count));
+
+activity current_activity = activity::waiting;
+
+// Counts this turn's activity on destruction; every 100 rounds prints one
+// line of running totals: "ACT <round> <champion> <name>=<turns> ...".
+struct activity_recorder {
+    ~activity_recorder() {
+        if (!params::activity_log) return;
+        static std::array<std::uint32_t, static_cast<std::size_t>(activity::count)> turns{};
+        static std::uint32_t next_print = 100;
+        ++turns[static_cast<std::size_t>(current_activity)];
+        const auto now = cambc::round_number();
+        if (now < next_print) return;
+        next_print = (now / 100 + 1) * 100;
+        std::cout << "ACT " << now << ' ' << cambc::to_string(cambc::self().champion_name());
+        for (std::size_t i = 0; i < turns.size(); ++i) std::cout << ' ' << activity_names[i] << '=' << turns[i];
+        std::cout << std::endl;
+    }
+};
+
 void Bot::play_turn() {
     // Tuning games only measure the opening, so end them early (statistics
     // are only written for finished games).
@@ -1178,9 +1211,12 @@ void Bot::play_turn() {
     moved_this_turn = false;
     cast_exclusive_this_turn = false;
     auto& me = cambc::self();
+    current_activity = activity::waiting;
+    activity_recorder record_activity;
 
     // Dead champions still get a turn: spend it shopping.
     if (!me.is_alive()) {
+        current_activity = activity::dead;
         write_claim(no_claim);
         claimed_camp.reset();
         buy_items();
@@ -1197,8 +1233,11 @@ void Bot::play_turn() {
 
     // Leave channels running and skip turns where we cannot act at all.
     if (me.is_recalling() || me.is_submitting_gems() || me.is_teleporting()
-        || (!me.can_move() && !me.can_attack() && !me.can_cast()))
+        || (!me.can_move() && !me.can_attack() && !me.can_cast())) {
+        current_activity = me.is_recalling() ? activity::recalling
+                         : me.is_submitting_gems() ? activity::tributing : activity::channel;
         return;
+    }
 
     // Move our ward ahead once this turn's decisions are made, whichever
     // branch below returns.
@@ -1238,7 +1277,7 @@ void Bot::play_turn() {
     if (at_spawn) {
         buy_items();
         // Spawn heals us; leave topped up instead of walking out half dead.
-        if (!threat && me.health() < me.max_health() * params::spawn_heal_health) return;
+        if (!threat && me.health() < me.max_health() * params::spawn_heal_health) { current_activity = activity::healing; return; }
     }
 
     const float health_fraction = me.health() / me.max_health();
@@ -1252,6 +1291,7 @@ void Bot::play_turn() {
             if (distance(me.position(), altar) <= cambc::constants::submit_gems_range
                 && std::find(locks.begin(), locks.end(), altar) == locks.end()
                 && attempt([&] { me.submit_gems(altar); return true; })) {
+                current_activity = activity::tribute_start;
                 write_claim(no_claim);
                 return;
             }
@@ -1261,6 +1301,7 @@ void Bot::play_turn() {
     // outmatched; the teams beating it on the ladder just keep fighting, and a
     // local bot playing their way beat v4 24 of 34 games.
     if (!at_spawn && health_fraction < params::retreat_health) {
+        current_activity = activity::retreat;
         write_claim(no_claim);
         claimed_camp.reset();
         // Damage cancels recall, so first walk out of reach: monsters don't
@@ -1279,7 +1320,7 @@ void Bot::play_turn() {
     try_lock_enemy_tribute(enemies);
 
     // Fight back against anyone already in reach.
-    if (threat && hit(*threat)) return;
+    if (threat && hit(*threat)) { current_activity = activity::fight; return; }
 
     // Hold an in-progress capture: leaving resets the timer. Once our capture
     // ends (reward claimed), ward the group to watch its respawn.
@@ -1289,6 +1330,7 @@ void Bot::play_turn() {
     if (pending_ward && ward_group(*pending_ward)) pending_ward.reset();
     if (capture) {
         if (!enemies.empty() || should_hold_capture(*capture)) {
+            current_activity = activity::capture;
             engage_camp_in_range();
             return;
         }
@@ -1316,6 +1358,7 @@ void Bot::play_turn() {
     if (me.gem_count() >= bank_threshold || (me.gem_count() > 0 && hurt && (!small_bag || !enemies.empty())))
         banking = true;
     if (banking) {
+        current_activity = activity::to_altar;
         write_claim(no_claim);
         claimed_camp.reset();
         waiting_turns = 0;
@@ -1340,35 +1383,38 @@ void Bot::play_turn() {
         });
     };
     if (const auto* target = weakest_within(enemies, params::hunt_radius); target && worth_chasing(*target)) {
-        if (try_dash_toward(*target)) { hit(*target); return; }
-        if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { hit(*target); return; }
+        if (try_dash_toward(*target)) { current_activity = activity::chase; hit(*target); return; }
+        if (move_towards_closest(tiles_around(target->position(), me.attack_range()))) { current_activity = activity::chase; hit(*target); return; }
     }
 
     // Go shopping once a full emblem's worth of gold is waiting. Recall keeps
     // carried gems, so a small bag doesn't wait (v19 recalled only with none;
     // a full bag is banked above first).
     if (!at_spawn && me.gold_count() >= shop_threshold() && enemies.empty()) {
+        current_activity = activity::shop_recall;
         write_claim(no_claim);
         claimed_camp.reset();
         attempt([&] { me.recall(); return true; });
         return;
     }
 
-    if (engage_camp_in_range()) { waiting_turns = 0; return; }
+    if (engage_camp_in_range()) { current_activity = activity::hit_camp; waiting_turns = 0; return; }
 
 
     const auto previous = claimed_camp;
     claimed_camp = choose_camp(claimed_camp);
     if (claimed_camp != previous) waiting_turns = 0;
     if (!claimed_camp) {
+        current_activity = activity::no_camp;
         write_claim(no_claim);
-        if (me.gem_count() > 0) { banking = true; bank_gems(); }
+        if (me.gem_count() > 0) { current_activity = activity::to_altar; banking = true; bank_gems(); }
         return;
     }
     write_claim(static_cast<std::uint8_t>(*claimed_camp + 1));
 
     const auto& target = camp_targets()[*claimed_camp];
     if (move_towards_closest(target.spawns)) {
+        current_activity = activity::to_camp;
         engage_camp_in_range();
         return;
     }
@@ -1386,6 +1432,7 @@ void Bot::play_turn() {
         return;
     }
     if (waiting_turns > 5 && me.gem_count() >= bank_threshold) {
+        current_activity = activity::to_altar;
         banking = true;
         write_claim(no_claim);
         claimed_camp.reset();
@@ -1395,6 +1442,7 @@ void Bot::play_turn() {
     }
     if (waiting_turns > 5 && enemies.empty()
         && (me.health() < me.max_health() * 0.8f || me.gold_count() >= shop_threshold())) {
+        current_activity = activity::wait_recall;
         write_claim(no_claim);
         claimed_camp.reset();
         waiting_turns = 0;

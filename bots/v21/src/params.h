@@ -95,4 +95,9 @@ inline constexpr std::uint32_t game_seed = 0;
 // Tuning only: resign at this round so a test game ends early (0 = never).
 inline constexpr std::uint32_t resign_round = 0;
 
+// Measurement only: 1 counts what each champion does every turn and prints
+// the running totals every 100 rounds (scripts/activity.py). 0 = off; it
+// changes nothing else the bot does.
+inline constexpr int activity_log = 0;
+
 } // namespace params
