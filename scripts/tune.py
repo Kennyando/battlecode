@@ -290,6 +290,8 @@ def tune(args):
     state_path = run_dir / "state.json"
     template_text, defaults = read_defaults()
     saved = json.loads(state_path.read_text()) if state_path.exists() else {}
+    if saved.get("seed", 0) != args.seed:
+        sys.exit(f"{run_dir} was started with --seed {saved.get('seed', 0)}; resume it with that seed")
     cma = SepCMA(to_unit(defaults), args.sigma, saved.get("cma"))
     best = saved.get("best", {"score": 0.0, "values": defaults, "gen": -1})
     pool = map_pool()
@@ -304,8 +306,13 @@ def tune(args):
           f"{args.maps} maps x {len(OPPONENTS)} opponents, {args.jobs} games at once -> {run_dir}")
     while time.time() < deadline and (not args.generations or cma.gen < args.generations):
         started = time.time()
-        rng = random.Random(1000 + cma.gen)
-        maps = [pool[(cma.gen * args.maps + i) % len(pool)] for i in range(args.maps)]  # rotate through the pool
+        # Everything random comes from --seed, so two people tuning the same
+        # bot with different seeds try different candidates on different games.
+        # Seed 0 is what runs used before the option existed.
+        rng = random.Random(1000 + cma.gen if args.seed == 0 else f"{args.seed}-{cma.gen}")
+        offset = args.seed * 7  # 7 and the 40-map pool share no factor, so each seed starts elsewhere
+        maps = [pool[(cma.gen * args.maps + i + offset) % len(pool)] for i in range(args.maps)]  # rotate through the pool
+        game_seed = cma.gen + 1 + args.seed * 100_000
         xs = cma.ask(rng)
         candidates = {f"tune-c{i:02d}": from_unit(x) for i, x in enumerate(xs)}
         bots = {"tune-base": defaults, **candidates}
@@ -313,7 +320,7 @@ def tune(args):
         # A new seed each generation (shared by the baseline and every
         # candidate) gives different games, so the search can't overfit one set.
         for name, values in bots.items():
-            prepare_bot(name, template_text, values, args.resign_round, game_seed=cma.gen + 1)
+            prepare_bot(name, template_text, values, args.resign_round, game_seed=game_seed)
         with ThreadPoolExecutor(args.jobs) as pool_exec:
             built = dict(zip(bots, pool_exec.map(lambda n: build(BOTS / n), bots)))
         if not built["tune-base"][0]:
@@ -340,7 +347,7 @@ def tune(args):
 
         (run_dir / "best_params.h").write_text(render(template_text, best["values"], 0))
         (run_dir / "mean_params.h").write_text(render(template_text, from_unit(cma.mean), 0))
-        state_path.write_text(json.dumps({"cma": cma.state(), "best": best}, indent=1))
+        state_path.write_text(json.dumps({"cma": cma.state(), "best": best, "seed": args.seed}, indent=1))
         base_games = sum(1 for g in results["tune-base"] if g)
         print(f"gen {cma.gen:>3}  {time.time() - started:5.0f}s  maps {', '.join(m.stem for m in maps)}  "
               f"top {max(scores):+.3f}  median {sorted(scores)[len(scores) // 2]:+.3f}  "
@@ -379,6 +386,8 @@ def main():
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 4) - 2), help="games at once")
     parser.add_argument("--resign-round", type=int, default=400, help="candidates resign here to keep games short")
     parser.add_argument("--sigma", type=float, default=0.2, help="initial step size, as a fraction of each range")
+    parser.add_argument("--seed", type=int, default=0,
+                        help="picks the candidates, maps and games; use a different one per person (0 = the original run)")
     parser.add_argument("--timeout", type=int, default=300, help="seconds per game before it counts as failed")
     parser.add_argument("--validate", help="play full games on every map with this params.h against the defaults")
     args = parser.parse_args()
