@@ -1,10 +1,17 @@
-"""Tune the bot's numbers (bots/v21/src/params.h) by playing local games.
+"""Tune a bot's numbers (bots/<--bot>/src/params.h, default v28) by playing local games.
 
 Each generation the optimiser (separable CMA-ES, no dependencies) proposes a
 batch of candidate settings. Every candidate, plus the unchanged defaults as
 a baseline, plays the same set of games: a few maps from the pool against
-the idle bot, v19 and v20. Candidates resign at --resign-round, because the
-opening decides games (HANDOVER.md) and a short game is ~4x faster.
+--opponents (default the idle bot, v22 and v27). Candidates resign at
+--resign-round, because the opening decides games (HANDOVER.md) and a short
+game is ~4x faster.
+
+--params picks which numbers move (the rest keep the bot's values):
+    farming   camp choice, banking, wards and the enemy-avoidance numbers
+              that steer camp and altar choice (16; the default)
+    all       every number in SPACE (30; v22 was tuned this way on v21)
+Fewer numbers means fewer candidates a generation, so more games each.
 
 A candidate's score is its farming relative to the baseline on the same
 games: gems collected by rounds 100, 200 and 300 and gems banked by the end,
@@ -16,7 +23,17 @@ the same command resumes where it stopped:
 
     python scripts/tune.py                      # 8 hours, run name "run1"
     python scripts/tune.py --hours 2 --name quick
-    python scripts/tune.py --validate meta/tuning/run1/mean_params.h
+    python scripts/tune.py --bot v28 --params all --opponents zz-idle v22 v27
+
+Then make a bot of the result and check it against the bot it came from
+over many seeded games (a generation's score is too noisy to trust alone):
+
+    python scripts/tune.py --export v30 --name run1            # bots/v30 = v28 + mean_params.h
+    python scripts/tune.py --export v30 --name run1 --pick best
+    python scripts/ab.py --bots v28 v30 --seeds 6
+
+(--validate meta/tuning/run1/mean_params.h still plays one seed of full
+games on every map against the defaults.)
 
 Output, in meta/tuning/<name>/:
     log.csv            every candidate: generation, score, metrics, settings
@@ -41,7 +58,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOTS = ROOT / "bots"
-TEMPLATE = BOTS / "v21"
+# Set from --bot, --params and --opponents in main().
+TEMPLATE = BOTS / "v28"
 PARAMS_FILE = Path("src") / "params.h"
 
 # name: (kind, low, high). Defaults come from the template's params.h.
@@ -58,7 +76,7 @@ SPACE = {
     "near_walk":         ("int",   3,    10),
     "gold_detour":       ("int",   0,    15),
     "distance_weight":   ("int",   2,    20),
-    "claim_bonus":       ("int",   0,    100),
+    "claim_bonus":       ("int",   0,    200),  # v28 has 88: 100 left it little room up
     "give_up_turns":     ("int",   8,    60),
     "give_up_cooldown":  ("int",   10,   100),
     "threat_radius":     ("int",   2,    6),
@@ -77,7 +95,15 @@ SPACE = {
     "danger_memory":     ("int",   0,    60),
     "danger_penalty":    ("int",   0,    300),
 }
-NAMES = list(SPACE)
+# Camp choice, banking, wards, and the enemy-avoidance numbers that steer camp
+# and altar choice (there are no path-cost numbers). Fight, retreat, health,
+# fight-model and shopping numbers keep the bot's values: local games against
+# our own bots can't judge fights (1600-findings.md, "Why our champions die").
+FARMING = ["max_claimants", "near_walk", "gold_detour", "distance_weight", "claim_bonus", "give_up_turns",
+           "give_up_cooldown", "gold_weight", "effort_weight", "gem_weight", "capture_stay",
+           "bank_threshold", "ward_interval", "danger_radius", "danger_memory", "danger_penalty"]
+PRESETS = {"farming": FARMING, "all": list(SPACE)}
+NAMES = FARMING
 
 # Score weights: metric -> weight. Each metric is divided by the baseline's.
 # Gem-first since v20: gold weighed 2.0 against gems' 2.0, and run2 learned to
@@ -87,7 +113,7 @@ NAMES = list(SPACE)
 # against v19's 240 on the server), which these weights would have missed.
 WEIGHTS = {"gold100": 0.5, "gems100": 1.0, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
 DEATH_PENALTY = 0.5
-OPPONENTS = ["zz-idle", "v19", "v20"]
+OPPONENTS = ["zz-idle", "v22", "v27"]
 
 PARAM_LINE = re.compile(r"(inline constexpr [\w:]+ (\w+) = )([-\d.]+)(f?)(;)")
 
@@ -299,6 +325,11 @@ def tune(args):
     # A new run takes any seed; only a resumed run must keep its own.
     if saved and saved.get("seed", 0) != args.seed:
         sys.exit(f"{run_dir} was started with --seed {saved.get('seed', 0)}; resume it with that seed")
+    # ... and its own bot, numbers and opponents (runs before these options
+    # existed tuned all numbers of v21 against zz-idle, v19 and v20).
+    setup = {"bot": args.bot, "params": args.params, "opponents": OPPONENTS}
+    if saved and saved.get("setup", setup) != setup:
+        sys.exit(f"{run_dir} was started with {saved['setup']}; resume it with those options")
     cma = SepCMA(to_unit(defaults), args.sigma, saved.get("cma"))
     best = saved.get("best", {"score": 0.0, "values": defaults, "gen": -1})
     pool = map_pool()
@@ -354,7 +385,8 @@ def tune(args):
 
         (run_dir / "best_params.h").write_text(render(template_text, best["values"], 0))
         (run_dir / "mean_params.h").write_text(render(template_text, from_unit(cma.mean), 0))
-        state_path.write_text(json.dumps({"cma": cma.state(), "best": best, "seed": args.seed}, indent=1))
+        state_path.write_text(json.dumps({"cma": cma.state(), "best": best, "seed": args.seed, "setup": setup},
+                                         indent=1))
         base_games = sum(1 for g in results["tune-base"] if g)
         print(f"gen {cma.gen:>3}  {time.time() - started:5.0f}s  maps {', '.join(m.stem for m in maps)}  "
               f"top {max(scores):+.3f}  median {sorted(scores)[len(scores) // 2]:+.3f}  "
@@ -384,7 +416,28 @@ def validate(args):
         print(f"{name}  won {wins}/{len(games)}  per game {per_game}")
 
 
+def export(args):
+    """Make bots/<export> from a run: its template bot with the run's settings."""
+    run_dir = ROOT / "meta" / "tuning" / args.name
+    params = run_dir / f"{args.pick}_params.h"
+    if not params.exists():
+        sys.exit(f"no {params}; run the tuner with --name {args.name} first")
+    state = json.loads((run_dir / "state.json").read_text())
+    bot = state.get("setup", {}).get("bot", "v21")
+    dst = BOTS / args.export
+    if dst.exists():
+        sys.exit(f"{dst} already exists")
+    shutil.copytree(BOTS / bot, dst, ignore=shutil.ignore_patterns(".cambc", "build"))
+    text = params.read_text()
+    note = (f"// {args.export} is {bot} with the {args.pick} settings of tuning run {args.name}\n"
+            f"// (meta/tuning/{args.name}/{params.name}, generation {state['cma']['gen']}).\n")
+    text = text.replace("#pragma once\n", "#pragma once\n" + note, 1)
+    (dst / PARAMS_FILE).write_text(text)
+    print(f"{dst}: {bot} + {params}. Check it: python scripts/ab.py --bots {bot} {args.export} --seeds 6")
+
+
 def main():
+    global TEMPLATE, NAMES, OPPONENTS
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--name", default="run1", help="run directory under meta/tuning/ (resumes if it exists)")
     parser.add_argument("--hours", type=float, default=8.0, help="stop after this long")
@@ -397,8 +450,20 @@ def main():
                         help="picks the candidates, maps and games; use a different one per person (0 = the original run)")
     parser.add_argument("--timeout", type=int, default=300, help="seconds per game before it counts as failed")
     parser.add_argument("--validate", help="play full games on every map with this params.h against the defaults")
+    parser.add_argument("--bot", default="v28", help="bot whose params.h is tuned (bots/<bot>)")
+    parser.add_argument("--params", choices=list(PRESETS), default="farming", help="which numbers move")
+    parser.add_argument("--opponents", nargs="+", default=OPPONENTS, help="bots each candidate plays")
+    parser.add_argument("--export", metavar="BOT", help="make bots/BOT from run --name's settings and stop")
+    parser.add_argument("--pick", choices=["mean", "best"], default="mean",
+                        help="with --export: the optimiser's centre (safer) or the best-scoring candidate")
     args = parser.parse_args()
-    if args.validate:
+    TEMPLATE, NAMES, OPPONENTS = BOTS / args.bot, PRESETS[args.params], args.opponents
+    for bot in [args.bot] + OPPONENTS:
+        if not (BOTS / bot).is_dir():
+            sys.exit(f"no bots/{bot}")
+    if args.export:
+        export(args)
+    elif args.validate:
         validate(args)
     else:
         tune(args)
