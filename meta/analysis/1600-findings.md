@@ -308,3 +308,88 @@ per 100 rounds (v26's batch: 336/417/478, v22's: 357/458/512), collected
 game (7.5). v26's batch looks like the outlier, with weaker opponent
 farming; v27's opponents look like v22's. A batch of 250 games has about
 +-3 points of noise, and opponents may update their bots between batches.
+
+# v28 (v27 with the startup fuel cuts) (2026-10-23)
+
+v28 went 67-183 (27%), no errored games, the same as v27 (68-182). Data:
+`v28-1600-groups.tsv`, `v28-1600-unranked.json`, `v28-1600-report.txt`.
+The fuel cuts didn't change how we farm.
+
+Per champion, per 100 rounds to round 500 (server, v27 -> v28, us / them):
+
+| champion | gold | gems | deaths | opponent's gold |
+|---|---|---|---|---|
+| Heart of Ruin | 79 -> 67 | 10 -> 10 | 0.39 -> 0.39 | 110 -> 98 |
+| Marcella | 98 -> 88 | 10 -> 9 | 0.29 -> 0.28 | 116 -> 115 |
+| Ryth | 56 -> 60 | 8 -> 8 | 0.34 -> 0.32 | 98 -> 87 |
+| Vesper Vale | 73 -> 69 | 7 -> 7 | 0.35 -> 0.30 | 136 -> 125 |
+| Vendetta | 54 -> 62 | 7 -> 9 | 0.34 -> 0.29 | 112 -> 110 |
+
+This batch's opponents farmed less than v27's, close to v26's (opponent
+gold per champion v26: Ryth 87, Vesper Vale 123, Heart of Ruin 91, Marcella
+105, Vendetta 101), and we still won only 27%. So v26's 35% is not just
+weaker opponents. The 8-point gap is still bigger than a batch's noise
+(+-3 points), and our farming in v26, v27 and v28 is nearly the same, so it
+may come from what the opponents' bots did that batch, not how they farmed.
+
+Where the games are lost is unchanged:
+- Gold is even at round 100 (median 270/270), then falls behind: 369/468 at
+  round 150, 507/630 at 200 (losses: 333/486, 463/679).
+- Our champions die about twice as often (0.28-0.39 against 0.14-0.19 per
+  100 rounds) and get a third of their kills (0.09-0.16 against 0.25-0.31).
+- Own half (halves.py): a respawned group waits a median 71 rounds for its
+  next clear in rounds 0-200 (them 48); after round 200 we use 15% of the
+  respawn maximum (them 19%) and clear 3.3 groups per 100 rounds (them 4.1).
+- Banking: 4.7 tributes a game, bag 28, first tribute round 406 (them 8.3,
+  19, round 348).
+- Side B 30-94 (24%), side A 37-88 (30%).
+
+Worst maps: 01islands 0-8, 00swirl 0-7, 00corners 0-6, 01starvation 0-6,
+00ambush 0-5, 01boss_battle 1-9. 00contest, 01starvation and 00ambush are
+in this batch but not v27's, and we won none of their 14 games.
+
+# Why our champions die twice as often (v28, 2026-10-23)
+
+`scripts/deaths.py` on v28's batch, deaths to enemy champions by round 500
+(attackers: the killer plus champions credited with an assist on the same
+victim in the same round):
+
+| | us | them |
+|---|---|---|
+| deaths per game | 5.74 | 3.01 |
+| killed by 3-4 champions | 57% | 44% |
+| killed 1 on 1 | 12% | 28% |
+| died on the enemy's half | 37% | 20% |
+| traded a kill back within 3 rounds | 5% | 10% |
+| gems lost per death | 4.9 | 4.3 |
+
+Deaths are spread evenly over rounds 0-500 (14-23% per 100 rounds). We get
+caught by groups and rarely take anyone with us.
+
+A death log on our last live turn (v28 copy, 32 local games vs v22 and v27,
+250 deaths): 78% happened while retreating, 10% in a channel, 6% fighting;
+91% were below 30% health on that turn. Retreat starts at 24% health
+(retreat_health) and walks to spawn while the enemy keeps hitting.
+
+Locally v28 dies less than v22 and v27 (6.8 against 9.1 a game), and the
+attacker counts look like the server's (57% by 3-4 champions), but our own
+older bots don't gang up as the 1600-1650 teams do, so local games test
+how a change plays, not the server's 2-to-1 gap.
+
+Fixes tried, `scripts/ab.py` (128 games each, 4 seeds x 8 maps x v22/v27 x
+both sides, to round 500; mean difference per game against v28 +- standard
+error), none kept:
+
+| variant | gems | gold | deaths to champions | kills |
+|---|---|---|---|---|
+| melee champions hit back while retreating, then walk | -19 +- 11 | -149 +- 86 | 6.8 -> 7.2 | -0.7 +- 0.4 |
+| retreat at 40% health with an enemy within threat_radius | -23 +- 11 | -73 +- 87 | 6.8 -> 6.1 | -0.5 +- 0.4 |
+| the same, and no chasing below 50% health | -54 +- 11 | -452 +- 97 | 6.8 -> 7.8 | -2.4 +- 0.4 |
+
+- Hitting back while retreating gets more champions killed.
+- Retreating earlier is the only one that cut deaths (-10%, and more of
+  them on our own half: 53% against 38%), but cost ~7% of gems. Against
+  opponents who gang up more it could still come out ahead; only a server
+  batch can tell.
+- Not chasing when hurt lost a quarter of our kills: many kills are hurt
+  champions finishing weakened enemies.
