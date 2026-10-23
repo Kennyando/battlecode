@@ -81,7 +81,9 @@ def play(opponents, maps, out_dir, jobs, reuse=False):
             for side in ("a", "b"):
                 a, b = (COPY, opp) if side == "a" else (opp, COPY)
                 bundle = out_dir / f"{m}-{opp}-{side}.repl26a"
-                rows.append(f"{(BOTS / a).as_posix()} {(BOTS / b).as_posix()} {map_path.as_posix()} {bundle.as_posix()}")
+                stats = bundle.with_suffix(".json")
+                rows.append(f"{(BOTS / a).as_posix()} {(BOTS / b).as_posix()} {map_path.as_posix()} {bundle.as_posix()}"
+                            f" --statistics {stats.as_posix()} --json")
                 games.append((m, opp, side, bundle))
     if reuse:
         return games
@@ -106,6 +108,44 @@ def read_counts(bundle, side):
     return out
 
 
+def at(runs, round_):
+    """Value of a run-length timeline at the end of a round (as in tune.py)."""
+    r, v = 0, 0.0
+    for run in runs:
+        if r > round_:
+            break
+        v = float(run["value"])
+        r += run["duration"]
+    return v
+
+
+def farming(stats_path, side, windows):
+    """Our team's gold, gems, monster damage, deaths to champions and kills per window."""
+    if not stats_path.exists():
+        return None
+    s = json.loads(stats_path.read_text(encoding="utf-8"))
+    team = "team" + side.upper()
+    tl = defaultdict(list)
+    for t in s["championTimelines"]:
+        if t["owner"].get("team") == team:
+            tl[t["metric"]].append(t["runs"])
+    out = {}
+    for w in windows:
+        a = w - 100
+        row = {k: sum(at(r, w) - at(r, a) for r in tl[m]) for k, m in
+               (("gold", "earnedGold"), ("gems", "collectedGems"), ("monster_dmg", "monsterDamageDone"))}
+        row["champion_deaths"] = row["kills"] = 0
+        for e in s["events"]:
+            for x in e["entries"] if e["kind"] in ("death", "kill") else []:
+                if a < x["timestamp"]["round"] <= w and e["owner"].get("team") == team:
+                    if e["kind"] == "kill":
+                        row["kills"] += 1
+                    elif x["context"] == "champion":
+                        row["champion_deaths"] += 1
+        out[w] = row
+    return out
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--bot", default="v21")
@@ -125,11 +165,15 @@ def main():
     total = defaultdict(lambda: defaultdict(int))   # window -> activity -> turns
     per_map = defaultdict(lambda: defaultdict(int))  # map -> activity -> turns
     names, played = None, 0
+    farm = defaultdict(lambda: defaultdict(float))  # window -> metric -> total
     for m, opp, side, bundle in games:
         if not bundle.exists():
             print(f"missing {bundle.name} (game failed)")
             continue
         played += 1
+        for w, row in (farming(bundle.with_suffix(".json"), side, windows) or {}).items():
+            for k, v in row.items():
+                farm[w][k] += v
         for champion, snaps in read_counts(bundle, side).items():
             prev = {}
             for w in windows:
@@ -156,6 +200,11 @@ def main():
         cells = "".join(f"{100 * total[w][k] / max(sum(total[w].values()), 1):>9.1f}%" for w in windows)
         print(f"{k:<15}{cells}{100 * all_turns[k] / max(grand, 1):>9.1f}%")
 
+    if farm:
+        print(f"\nper game, our team{'':<4}" + "".join(f"{f'{w - 100}-{w}':>10}" for w in windows))
+        for k in ("gold", "gems", "monster_dmg", "champion_deaths", "kills"):
+            print(f"{k:<22}" + "".join(f"{farm[w][k] / max(played, 1):>10.1f}" for w in windows))
+
     print(f"\n{'map':<16}" + "".join(f"{g:>12}" for g in GROUPS))
     for m in args.maps:
         turns = sum(per_map[m].values())
@@ -164,7 +213,8 @@ def main():
 
     result = {"bot": args.bot, "opponents": args.opponents, "maps": args.maps, "rounds": args.rounds, "games": played,
               "by_window": {f"{w - 100}-{w}": dict(total[w]) for w in windows},
-              "by_map": {m: dict(per_map[m]) for m in args.maps}}
+              "by_map": {m: dict(per_map[m]) for m in args.maps},
+              "farming_per_game": {f"{w - 100}-{w}": {k: v / max(played, 1) for k, v in farm[w].items()} for w in windows}}
     (out_dir / "activity.json").write_text(json.dumps(result, indent=1))
     print(f"\n-> {out_dir / 'activity.json'}")
 
