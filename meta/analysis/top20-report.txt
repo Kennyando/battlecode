@@ -1,0 +1,72 @@
+779 games, rounds 0-500 unless stated; us / them
+
+== Champion picks (share of games each side has it)
+  Vesper Vale      94% /   91%   opponent wins with it  49%
+  Marcella         88% /   87%   opponent wins with it  48%
+  Heart of Ruin    77% /   80%   opponent wins with it  47%
+  Ryth             72% /   71%   opponent wins with it  49%
+  Vendetta         55% /   56%   opponent wins with it  49%
+  Tavi             15% /   15%   opponent wins with it  52%
+  Prism            15% /   15%   opponent wins with it  50%
+  Willow           14% /   14%   opponent wins with it  53%
+  Varg              8% /    7%   opponent wins with it  41%
+  Cassi             6% /    7%   opponent wins with it  57%
+  Issac             6% /    7%   opponent wins with it  57%
+  Stellar           4% /    2%   opponent wins with it  67%
+  Ren               1% /    2%   opponent wins with it  53%
+
+== Per champion, per 100 rounds (0-500): us / them
+  champion            games         gold       gems    monster dmg    champ dmg     deaths      kills
+  Vesper Vale     729/712      153/154       15/15      2193/2191     424/407    0.10/0.11  0.12/0.12
+  Marcella        687/675      138/135       16/15      1639/1631     473/453    0.11/0.11  0.14/0.13
+  Heart of Ruin   603/624       92/91        12/12      1545/1505     362/365    0.14/0.14  0.13/0.12
+  Ryth            558/554       71/70        10/10      1590/1591     391/373    0.15/0.16  0.08/0.08
+  Vendetta        427/439      107/105       15/15      2019/2039     295/290    0.13/0.14  0.11/0.10
+  Tavi            115/116       78/78         9/9       1816/1799     457/461    0.17/0.18  0.11/0.12
+  Prism           114/115      110/109       21/21      2952/2954     432/428    0.10/0.11  0.14/0.13
+  Willow          110/110       22/19         4/3       1001/999      162/171    0.17/0.17  0.02/0.03
+  Varg             62/54        82/85        12/12      1809/1903     157/193    0.09/0.12  0.05/0.06
+  Cassi            50/56        34/33         4/4       1088/1058     154/171    0.23/0.24  0.06/0.06
+  Issac            50/56        43/40         5/6        937/912       86/89     0.23/0.24  0.04/0.04
+  Stellar          28/18        74/86         6/6       1181/1114     554/547    0.12/0.13  0.14/0.12
+  Ren               9/19        26/27        13/3        893/1034     295/260    0.27/0.23  0.07/0.07
+
+== Gem captures by how many champions shared them
+  us   1 champions  95% (median 7 gems)  2 champions   4% (median 22 gems)  3+ champions   1% (median 30 gems)
+  them 1 champions  95% (median 7 gems)  2 champions   4% (median 22 gems)  3+ champions   1% (median 37 gems)
+
+== Banking
+  us    tributes per game   7.6, median bag 22 gems, first tribute per champion median round 333
+  them  tributes per game   7.6, median bag 22 gems, first tribute per champion median round 334
+
+== Items and wards
+  us    first emblem per champion median round 262; wards placed per game 68
+  them  first emblem per champion median round 266; wards placed per game 63
+
+== First three emblems, most common order per champion
+  Vesper Vale   us: Treasure > Bruiser > Durability (11%)
+                them: Treasure > Bruiser > Durability (10%)
+  Marcella      us: Treasure > Jungle > Bruiser (13%)
+                them: Treasure > Jungle > Bruiser (13%)
+  Heart of Ruin us: Treasure > Jungle > Bruiser (18%)
+                them: Treasure > Jungle > Bruiser (15%)
+  Ryth          us: Treasure > Jungle > Bruiser (20%)
+                them: Treasure > Jungle > Bruiser (21%)
+  Vendetta      us: Treasure > Jungle > Bruiser (18%)
+                them: Treasure > Jungle > Bruiser (19%)
+  Tavi          us: Treasure > Jungle > Monster (29%)
+                them: Treasure > Jungle > Monster (28%)
+  Prism         us: Durability > Monster > Jungle (16%)
+                them: Durability > Monster > Jungle (16%)
+  Willow        us: (none) (51%)
+                them: (none) (57%)
+  Varg          us: Jungle > Treasure > Bruiser (19%)
+                them: Jungle > Treasure > Bruiser (17%)
+  Cassi         us: (none) (22%)
+                them: (none) (29%)
+  Issac         us: (none) (28%)
+                them: (none) (27%)
+  Stellar       us: Treasure > Power > Power (25%)
+                them: Treasure > Power > Power (28%)
+  Ren           us: Treasure (33%)
+                them: Durability > Jungle > Treasure (37%)

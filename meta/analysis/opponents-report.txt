@@ -1,0 +1,48 @@
+1496 games, rounds 0-500 unless stated; us / them
+
+== Champion picks (share of games each side has it)
+  Ryth            100% /   65%   opponent wins with it  73%
+  Vesper Vale     100% /   42%   opponent wins with it  79%
+  Heart of Ruin   100% /   40%   opponent wins with it  73%
+  Marcella         85% /   43%   opponent wins with it  75%
+  Vendetta         66% /   29%   opponent wins with it  78%
+  Varg              0% /   55%   opponent wins with it  68%
+  Stellar           0% /   50%   opponent wins with it  66%
+  Ren               0% /   44%   opponent wins with it  71%
+  Issac             0% /   39%   opponent wins with it  65%
+  Cassi             0% /   39%   opponent wins with it  65%
+  Tavi              0% /   26%   opponent wins with it  73%
+  Prism             0% /    9%   opponent wins with it  73%
+  Willow            0% /    8%   opponent wins with it  65%
+
+== Per champion, per 100 rounds (0-500): us / them
+  champion            games         gold       gems    monster dmg    champ dmg     deaths      kills
+  Ryth           1496/971       57/87         7/11      1265/1461     248/404    0.33/0.18  0.10/0.25
+  Vesper Vale    1496/634       83/135        8/12      1522/1644     366/543    0.31/0.16  0.15/0.33
+  Heart of Ruin  1496/601       54/97         7/12       594/1296     240/342    0.33/0.18  0.13/0.23
+  Marcella       1273/636       78/106        8/11      1108/1355     284/454    0.27/0.17  0.13/0.29
+  Vendetta        989/437       56/102        7/13      1110/1681     191/396    0.29/0.18  0.10/0.27
+
+== Gem captures by how many champions shared them
+  us   1 champions  87% (median 4 gems)  2 champions  10% (median 15 gems)  3+ champions   3% (median 22 gems)
+  them 1 champions  90% (median 7 gems)  2 champions   8% (median 15 gems)  3+ champions   2% (median 22 gems)
+
+== Banking
+  us    tributes per game   5.2, median bag 21 gems, first tribute per champion median round 351
+  them  tributes per game   7.9, median bag 18 gems, first tribute per champion median round 352
+
+== Items and wards
+  us    first emblem per champion median round 346; wards placed per game 117
+  them  first emblem per champion median round 312; wards placed per game 69
+
+== First three emblems, most common order per champion
+  Ryth          us: Treasure > Jungle > Bruiser (54%)
+                them: Jungle > Durability > Power (7%)
+  Vesper Vale   us: Treasure > Jungle > Bruiser (47%)
+                them: Power > Durability > Power (5%)
+  Heart of Ruin us: Treasure > Jungle > Bruiser (50%)
+                them: Jungle > Treasure > Bruiser (7%)
+  Marcella      us: Treasure > Jungle > Bruiser (49%)
+                them: Jungle > Monster > Power (6%)
+  Vendetta      us: Treasure > Jungle > Bruiser (52%)
+                them: Jungle > Treasure > Bruiser (14%)

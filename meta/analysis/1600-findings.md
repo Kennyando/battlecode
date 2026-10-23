@@ -58,3 +58,253 @@ It walks to big, far groups (and waits for the helpers they need) instead of
 taking the nearby ones first, so its first items come late and the snowball
 goes the wrong way. Data: `v20-1600-groups.tsv`, `v20-1600-unranked.json`,
 `v20-1600-report.txt`. 4 summaries failed to download.
+
+# v21 against the same 50 opponents (250 games, sides alternated, 2026-10-23)
+
+v21 went 65-185 (26%), against v19's 30% and v20's 28%. Per 100 rounds, our
+share of the opponent's rate:
+
+| | v19 gold | v19 gems | v21 gold | v21 gems |
+|---|---|---|---|---|
+| rounds 0-100 | 85% | 75% | 79% | **90%** |
+| 100-200 | 81% | 67% | 69% | 62% |
+| 200-300 | 89% | 77% | 66% | 60% |
+| 300-500 | 84% | 62% | 64% | 58% |
+
+What each change did:
+- **gem_weight:** gems by round 100 went up (median 28 against v19's 21,
+  ahead of the opponent's 24), but captures stayed small (8 gems each, as
+  v19), and after round 100 the gem rate fell back to ~60%.
+- **Shopping:** gold spent by round 100 fell to 45 (v19 60, opponent 130):
+  waiting to finish Treasure in one trip (150 gold) delays the first trip.
+- **cautious_rounds:** our deaths to champions by round 200 didn't fall
+  (1.87 against v19's 1.79), but we killed fewer of them (0.94 against
+  1.35): fewer kills and kill gold, same deaths.
+- Gold falls from 85% to 64-69% of the opponent's after round 100.
+
+Data: `v21-1600-groups.tsv`, `v21-1600-unranked.json`, `v21-1600-report.txt`.
+The opponents' bots may have changed since v19's batch a day earlier.
+
+# v22 (v21 + tuned settings) against the same 50 opponents (2026-10-23)
+
+v22 went 76-174 (30%), level with v19 (30%), ahead of v21 (26%) and v20
+(28%). Our share of the opponent's rate per 100 rounds:
+
+| | v19 gold | v19 gems | v22 gold | v22 gems |
+|---|---|---|---|---|
+| rounds 0-100 | 85% | 75% | 86% | **106%** |
+| 100-200 | 81% | 67% | 74% | **97%** |
+| 200-300 | 89% | 77% | 64% | 74% |
+| 300-500 | 84% | 62% | 64% | 68% |
+
+- **The first 200 rounds are now even**: median gems by round 200 68 against
+  their 67, gold by round 100 279 against 266. Gem captures pay 11 (v19 8),
+  deaths to monsters by round 200 halved (0.52 against v19's 0.88).
+- **After round 200 we fall behind**: gold drops to 64% of theirs, gems to
+  68-74%. Deaths to champions by round 200 are still 1.86 against 1.13.
+
+Data: `v22-1600-groups.tsv`, `v22-1600-unranked.json`, `v22-1600-report.txt`.
+
+## Why v22 falls behind after round 200 (server games + activity log)
+
+Per game per 100 rounds, us / them (server, 250 games):
+
+| | 0-200 | 200-300 | 300-500 |
+|---|---|---|---|
+| monster damage | 5,628 / 6,047 | 4,660 / 6,425 | 4,678 / 7,076 |
+| camp clears | 4.0 / 3.7 | 3.5 / 4.0 | 3.1 / 4.0 |
+| deaths to champions | 0.9 / 0.6 | 1.2 / 0.6 | 1.4 / 0.8 |
+| kills | 0.5 / 0.9 | 0.5 / 1.2 | 0.7 / 1.4 |
+| emblems finished | 0.8 / 1.1 | 1.5 / 2.5 | 1.9 / 3.0 |
+| gems per gem capture | 16.1 / 14.0 | 14.6 / 15.5 | 15.9 / 17.2 |
+
+1. **We hit monsters less after round 200** (-17%) while they hit more
+   (+6%, then +17%). v19 stayed flat (~5,400). In the local activity log v22
+   walks to camps on 38% of turns (v21: 33%) and hits camps on 15% (v21:
+   17%): with distance_weight 6 it crosses the map for gem groups once the
+   nearby ones are on cooldown.
+2. **We lose the mid-game fights about 2 to 1**: 1.2-1.4 deaths to
+   champions per 100 rounds against their 0.6-0.8, and half their kills.
+   Fighting and chasing rise from 6% of turns before 200 to 9-11% after.
+3. **The item gap follows from the gold gap**: both sides spend ~95% of what
+   they earn after 200; they finish 2.5-3 emblems per 100 rounds to our
+   1.5-1.9.
+
+Gem capture size is now even, so that problem is solved.
+
+# v23 (v22 + no lone chases all game, earlier lone retreat, late distance and grouping) (2026-10-23)
+
+v23 went 60-190 (24%) against v22's 76-174 (30%); worse than v22 against
+19 opponents, better against 10. Per game per 100 rounds after round 200,
+us / them:
+
+| | v22 200-300 | v23 200-300 | v22 300-500 | v23 300-500 |
+|---|---|---|---|---|
+| monster damage | 4,660 / 6,425 | 5,326 / 6,418 | 4,678 / 7,076 | 5,304 / 7,283 |
+| deaths to champions | 1.2 / 0.6 | 0.9 / 0.5 | 1.4 / 0.8 | 1.1 / 0.5 |
+| kills | 0.5 / 1.2 | 0.5 / 0.9 | 0.7 / 1.4 | 0.4 / 1.1 |
+| gems collected | 34.9 / 47.5 | 40.3 / 51.0 | 38.0 / 55.8 | 39.7 / 61.6 |
+| gems banked | 30.9 / 37.6 | 29.2 / 40.9 | 27.9 / 43.2 | 28.7 / 51.8 |
+
+Our own farming improved as intended (monster damage +13-14%, fewer
+deaths, more gems collected), but the opponent's improved more: with us no
+longer chasing, they died less (0.5 a window against 0.6-0.8) and banked
+far more (51.8 against 43.2 per 100 rounds late). Kills are zero-sum: the
+chases v22 made cost us deaths but also cost the opponent deaths, gems and
+farming time. Being passive gave that up.
+
+Data: `v23-1600-groups.tsv`, `v23-1600-unranked.json`, `v23-1600-report.txt`.
+
+# v24 (v22 + own-half preference and costlier walking after round 200) (2026-10-23)
+
+v24 went 75-175 (30%), the same as v22 (76-174) and v19; better than v22
+against 17 opponents, worse against 16. After round 200 (server, us / them):
+
+| per 100 rounds | v22 200-300 | v24 200-300 | v22 300-500 | v24 300-500 |
+|---|---|---|---|---|
+| monster damage | 4,660 / 6,425 | 4,809 / 5,956 | 4,678 / 7,076 | 5,192 / 7,157 |
+| camp clears | 3.5 / 4.0 | 3.6 / 3.9 | 3.1 / 4.0 | 3.5 / 4.3 |
+| deaths to champions | 1.2 / 0.6 | 1.0 / 0.6 | 1.4 / 0.8 | 1.2 / 0.6 |
+| gems banked | 30.9 / 37.6 | 27.0 / 37.8 | 27.9 / 43.2 | 28.6 / 48.1 |
+
+Own half, rounds 200-500 (halves.py): gems from our half 19.9 (v22 18.9)
+against the opponent's 27.2 from theirs; the opponent took 7.2 from ours (v22
+6.0). Our share of clears on our own half barely moved (67% against 65%):
+on the server we already farm mostly our half. Locally (against v19/v20) it
+went 47% -> 58%, so the local test overstated the change.
+
+# How the 1600-1650 teams farm differently (1,496 games, v19-v24 batches)
+
+`opponents.py` (report: `opponents-report.txt`). Rounds 0-500, us / them.
+
+**The same champion farms much better on their side**, per 100 rounds:
+
+| champion | gold | gems | monster damage | deaths | kills |
+|---|---|---|---|---|---|
+| Ryth | 57 / 87 | 7 / 11 | 1,265 / 1,461 | 0.33 / 0.18 | 0.10 / 0.25 |
+| Vesper Vale | 83 / 135 | 8 / 12 | 1,522 / 1,644 | 0.31 / 0.16 | 0.15 / 0.33 |
+| Heart of Ruin | 54 / 97 | 7 / 12 | 594 / 1,296 | 0.33 / 0.18 | 0.13 / 0.23 |
+| Marcella | 78 / 106 | 8 / 11 | 1,108 / 1,355 | 0.27 / 0.17 | 0.13 / 0.29 |
+| Vendetta | 56 / 102 | 7 / 13 | 1,110 / 1,681 | 0.29 / 0.18 | 0.10 / 0.27 |
+
+So it's not the draft (they also play these five, 29-65% of games; their
+other picks win no more often), it's how the champions are built and played.
+
+**Builds are the clearest difference.** Shards bought by round 500:
+- Ours: ~70% Health for Ryth, Heart of Ruin, Marcella and Vendetta; emblems
+  are Treasure (41-54%), Jungle, Bruiser Health, Durability Health.
+- Theirs: mostly damage (Strength 48-75%, Heart of Ruin Focus 43%); Power
+  (an emblem worth 6 shards of one stat) is among their most common
+  emblems, Treasure only 10-16% (Vesper Vale 34% first).
+- Their usual order: Jungle (30% less camp damage) first, Durability Health
+  second, then Power of the main stat from the third or fourth emblem.
+- Their first emblem comes earlier: median round 312 per champion against
+  our 346.
+
+Other differences:
+- **Captures:** both sides capture alone ~90% of the time, but their solo
+  captures pay a median 7 gems against our 4: stronger champions solo
+  bigger groups.
+- **Banking:** they tribute 7.9 times a game with a median bag of 18 gems;
+  we tribute 5.2 times with 21. Smaller, more frequent tributes lose fewer
+  gems to deaths.
+- **Deaths:** every one of our champions dies about twice as often as their
+  version of it, and gets about half the kills.
+- **Wards:** we place 117 a game against their 69; not a gap.
+
+# v25 (v22 with the 1600-1650 teams' damage builds) (2026-10-23)
+
+v25 went 54-196 (22%) against v22's 30%; worse against 23 opponents, better
+against 10. Without Treasure most champions earned less gold at every stage
+(250 against v22's 283 per 100 rounds by round 200). Heart of Ruin's monster
+damage didn't change (596 against 594) on a Focus build.
+
+# How the top 20 teams play (779 ranked games, 2026-10-23)
+
+`meta/drafts-20261023-0710.json`, `top20-games.json`, `top20-report.txt`.
+
+- **Same champions as ours:** Vesper Vale 94% of games, Marcella 88%,
+  Heart of Ruin 78%, Ryth 72%, Vendetta 55%.
+- **Same builds as ours for Vesper Vale, Ryth and Vendetta** (Treasure >
+  Jungle > Bruiser/Durability). The 1600-1650 teams' damage builds were
+  the wrong thing to copy.
+- **Different for Marcella and Heart of Ruin**: their Marcella goes Treasure
+  Focus > Durability Health > Bruiser Focus (36% of shards Focus; ours 0%,
+  and our code sets her main stat to Health); their Heart of Ruin's shards
+  are 60% Focus (ours 68% Health).
+- **Their champions farm ~1.5-2.6x more and die a third as often**, per 100
+  rounds by round 500 (top / v19-v24 pooled):
+
+| champion | gold | gems | monster damage | deaths |
+|---|---|---|---|---|
+| Vesper Vale | 153 / 83 | 15 / 8 | 2,193 / 1,522 | 0.10 / 0.31 |
+| Marcella | 138 / 78 | 16 / 8 | 1,639 / 1,108 | 0.11 / 0.27 |
+| Heart of Ruin | 92 / 54 | 12 / 7 | 1,545 / 594 | 0.14 / 0.33 |
+| Ryth | 71 / 57 | 10 / 7 | 1,590 / 1,265 | 0.15 / 0.33 |
+| Vendetta | 107 / 56 | 15 / 7 | 2,019 / 1,110 | 0.13 / 0.29 |
+
+- **Not spread differently**: ~65% of their clears are on their own half,
+  like ours; 95% of their gem captures are by one champion.
+- **Faster**: after round 200, 4.8 clears per 100 rounds (v22 3.2); 36 gems
+  per 100 rounds from their own half (v22 19); a respawned group waits a
+  median 37 rounds for them (v22 57-65). First emblem per champion at
+  median round 262 (ours 346; their Vesper Vale's at 187).
+- **Banking**: 7.6 tributes a game, median bag 22 gems.
+
+Heart of Ruin hits camps on 15.5% of its turns (v22 local activity log),
+like our other champions, so its low damage is per hit. It's a melee
+champion with a self-shield and a Focus-scaled stunning area dash. Our
+try_damage_ability_on only casts on a camp whose own tile is a valid
+target, which a dash's landing tile never is, and try_dash_toward is only
+used to chase champions: the dash is probably never used on camps.
+
+# v26 (v22 + Focus Marcella and Heart of Ruin, dashes on camps) (2026-10-23)
+
+v26 went 87-163 (35%), the best against these 50 teams (v19, v22, v24:
+30%); better than v22 against 20 opponents, worse against 15. 245 of its 250
+games were flagged as errored: its camp dash picked landing tiles from the
+casting range only, and failed with "Forbidden landing tile" (1,603 times in
+32 local games); v27 fixes that.
+
+Per champion, per 100 rounds to round 500 (server, v22 -> v26):
+
+| champion | monster damage | gold | gems | deaths |
+|---|---|---|---|---|
+| Heart of Ruin | 582 -> 1,046 (opponents' Heart of Ruin: 1,135) | 58 -> 63 | 8 -> 9 | 0.33 -> 0.37 |
+| Marcella | 1,078 -> 1,254 | 85 -> 102 | 10 -> 11 | 0.29 -> 0.25 |
+| Ryth | 1,265 -> 1,228 | 61 -> 59 | 8 -> 8 | 0.32 -> 0.32 |
+| Vesper Vale | 1,604 -> 1,497 | 79 -> 75 | 8 -> 7 | 0.31 -> 0.32 |
+| Vendetta | 1,131 -> 1,092 | 56 -> 59 | 8 -> 8 | 0.29 -> 0.30 |
+
+Team, per 100 rounds (v22 -> v26, us / them):
+
+| | 0-200 | 200-300 | 300-500 |
+|---|---|---|---|
+| monster damage | 5,628 -> 5,993 (opp 5,997) | 4,660 -> 4,989 | 4,678 -> 5,376 |
+| gold earned | 283 -> 289 | 292 -> 307 (opp 458 -> 417) | 328 -> 361 (opp 512 -> 478) |
+| gems banked | 20.7 -> 20.6 | 30.9 -> 28.5 | 27.9 -> 32.3 (opp 43.2 -> 46.6) |
+
+Our gold reached 75% of the opponent's in rounds 300-500 (v22: 64%), and the
+opponent earned less, as our champions contest more. Deaths and kills are
+unchanged; own-half gems 20.1 (v22 18.9), the opponent took 5.6 (6.0).
+
+v27 (v26 + reachable dash landings, and no full vision refresh after a dash,
+which had run Heart of Ruin out of fuel), 32 local games against v22's:
+0 bot faults (v26 84), Heart of Ruin out of fuel 70 times (v22 84, v26 317),
+Heart of Ruin monster damage 7,790 per game (v22 3,685), team gold +8%,
+gems +17%, monster damage +11%, deaths unchanged.
+
+# v27 (v26 with the dash fixes) (2026-10-23)
+
+v27 went 68-182 (27%), no errored games, against v26's 87-163 (35%) and
+v22's 30%. But our own play matched v26's almost exactly (per 100 rounds,
+us v27 / v26: gold 288/289, 325/307, 348/361; gems collected 36/36, 38/39,
+41/40; monster damage within 3%), and Heart of Ruin improved further
+(monster damage 1,312 against 1,046, gold 79 against 63).
+
+The difference is the opponent: against v27 they earned 367/440/522 gold
+per 100 rounds (v26's batch: 336/417/478, v22's: 357/458/512), collected
+9-16% more gems and banked 52.6 against 46.6 late, tributing 8.5 times a
+game (7.5). v26's batch looks like the outlier, with weaker opponent
+farming; v27's opponents look like v22's. A batch of 250 games has about
++-3 points of noise, and opponents may update their bots between batches.

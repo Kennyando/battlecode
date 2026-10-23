@@ -1,0 +1,7013 @@
+[
+{
+"match_id": "7d2ea9ac-1299-4fbc-98de-3f04e5ef2650",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "6479c8a7-e317-49d2-a90b-8295b518a581",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "1a374ece-9ebe-4e06-8adf-6961723fe5b7",
+"side": "b",
+"map": "01boss_battle",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "20089d62-2ae0-4bcc-8578-351909d1c3ca",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "b909e698-316b-4217-8bbd-16498726234d",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "14eff81c-4346-41b3-af72-c1bff54fb745",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "d5554620-76bc-4fc4-884e-22c89e35032f",
+"side": "a",
+"map": "00monolith",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "02a8be6b-bf71-4b06-8d1b-fe022b1988ca",
+"side": "a",
+"map": "00eight",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "9030ec62-ce2b-423f-8bd2-b7e53ae68a3f",
+"side": "a",
+"map": "00great_wall",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "92bac01a-d6a4-49e4-97dd-df8d9b025ab0",
+"side": "a",
+"map": "01hooks",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "8e0a639a-00bb-4f6e-80d3-47f3cbd2101a",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "b5ebe34c-b3bd-4842-856d-cad711118acc",
+"side": "b",
+"map": "00split",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "c1fb1e7d-acc0-4ac7-8166-a0f7f9adb510",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "643f64b1-e9c6-480c-bfa3-f61d02c06cf6",
+"side": "b",
+"map": "00rows",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "d88ba0b1-b4ac-4562-a163-f5f3fa32c3a3",
+"side": "b",
+"map": "01hooks",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "0d54fd67-2fa1-4561-bac4-8e3d5cb5a65b",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "40a7d818-d590-408f-9f5d-b526857560f7",
+"side": "b",
+"map": "00elkring",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "184991d0-3021-40a3-a7d2-5eb45990d731",
+"side": "b",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "2cfb3459-d8eb-4591-89e3-bdc1e6479960",
+"side": "b",
+"map": "00packs",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "bcfaacf7-5e9e-4650-8868-f5633ba7909a",
+"side": "b",
+"map": "01starfish",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "fa33a96f-4e7f-49e0-a4ba-e92e4d3509a0",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": ":3"
+},
+{
+"match_id": "a3c870a0-862e-4e3f-8a96-6d9e7021a830",
+"side": "a",
+"map": "00swirl",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": ":3"
+},
+{
+"match_id": "7a813ada-ab82-4615-86ed-c7dc0f7d8b9c",
+"side": "a",
+"map": "01big_world",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": ":3"
+},
+{
+"match_id": "83bbb0a1-1fcd-4c8e-99a6-7b740a1eca40",
+"side": "a",
+"map": "00eight",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": ":3"
+},
+{
+"match_id": "67eaf869-4cad-455d-b355-b08804588438",
+"side": "a",
+"map": "01starfish",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": ":3"
+},
+{
+"match_id": "5cce5324-b854-4cec-a6cc-6f8aed2ebd47",
+"side": "b",
+"map": "01shortcut",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "97c655d9-d477-4ded-b815-87a375b7a1c1",
+"side": "b",
+"map": "01hooks",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "686825c8-c6a3-4840-8209-2fa06b63a286",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "a9e6af1d-790a-4dcd-8bab-116daabcd385",
+"side": "b",
+"map": "00split",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "18e474b2-6d6b-473d-9a62-f6174145f7a9",
+"side": "b",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "1063fcec-b8f3-49d3-9033-e5840e54e713",
+"side": "b",
+"map": "00great_wall",
+"result": "loss",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "c637573d-f861-4bb2-969d-b59fc49c0313",
+"side": "b",
+"map": "00ambush",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "2ba9df65-96db-402b-b730-3178ffb9b91a",
+"side": "b",
+"map": "00pilgrimage",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "25c0e7d0-09c1-467a-a820-2ea64dc7ae25",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "7a1d0582-0fb4-4b36-a48f-17aa9441aff0",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "procless"
+},
+{
+"match_id": "cc044b05-a686-4fb9-81b0-061a96decfc7",
+"side": "a",
+"map": "01fracture",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "7ea1c3c9-bb2d-4218-b5a8-a9a561460940",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "6753da23-3b53-4a2e-8d5d-789266246afd",
+"side": "a",
+"map": "01hooks",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "eb366ce8-e95d-4a1d-8b14-54b0640ad48f",
+"side": "a",
+"map": "00monolith",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "b561fd76-0c93-43be-a41a-490783784e1e",
+"side": "a",
+"map": "00interlock",
+"result": "win",
+"team": "Intercontinental Fish",
+"rank": 1,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "cf60e0c6-82fb-41c0-96b4-4cd5a66744c3",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "5599d8be-0d9b-49d9-97ab-196acfde6e6f",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "5481d17b-bd90-4077-9190-7fd3df497349",
+"side": "b",
+"map": "00fragment",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "1ae1f329-b788-4b73-989e-48f118334216",
+"side": "b",
+"map": "01the_farm",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "4b37a1a7-692b-4040-805d-143912c1be50",
+"side": "b",
+"map": "00expanse",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "89ef9aa8-aa26-4b06-8859-0bc500f9c7d2",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "2c95b9e4-2c0c-4ce9-ba4e-f449aca85d06",
+"side": "a",
+"map": "00fragment",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "e9ba387d-db2e-4a57-8b25-28c20f6fd9e6",
+"side": "a",
+"map": "00ambush",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "e5fa4d99-4343-4650-ac12-67e466af10ab",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "b5f075bf-4a92-458a-a121-e8342aada9ea",
+"side": "a",
+"map": "01fracture",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "d426a6c4-6fc7-4424-a714-62f04f2a4732",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "07ea58c0-abd5-4f53-8cf5-fccd655dddb4",
+"side": "b",
+"map": "00rows",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "cd97e069-1de0-4006-9433-792e28b47bfb",
+"side": "b",
+"map": "01shortcut",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "3fe3de2a-a75c-4eaf-9c8a-9d1f528db27e",
+"side": "b",
+"map": "00gem_fields",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "a8f2a166-79f2-4a31-8223-d06aac86d0b1",
+"side": "b",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "ed6de49f-9c6c-402f-b6ca-28713f4e88d3",
+"side": "a",
+"map": "00interlock",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "667db783-a7db-4905-a846-c15432153f3c",
+"side": "a",
+"map": "01corridors",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "61ff1525-e859-436c-bef3-8870790c25ea",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "ee6a123a-0344-4552-a251-3e68fb958c86",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "c02ee7d1-c975-4106-957a-811bb02fa827",
+"side": "a",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "79db6ce3-a0e8-4e9d-b406-06e7d0ab7730",
+"side": "a",
+"map": "00fragment",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "procless"
+},
+{
+"match_id": "f0b8ee29-fc42-48ed-8db0-331ad3647050",
+"side": "a",
+"map": "00rows",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "procless"
+},
+{
+"match_id": "015f81b0-3d3a-483c-975a-0f0e6fa2b5f3",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "procless"
+},
+{
+"match_id": "6ef482c5-adf1-41ab-9027-4557248e3dc9",
+"side": "a",
+"map": "00monolith",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "procless"
+},
+{
+"match_id": "1cfff683-193b-41df-9aaa-cfc90c14fe0c",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "procless"
+},
+{
+"match_id": "5cce5324-b854-4cec-a6cc-6f8aed2ebd47",
+"side": "a",
+"map": "01shortcut",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "97c655d9-d477-4ded-b815-87a375b7a1c1",
+"side": "a",
+"map": "01hooks",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "686825c8-c6a3-4840-8209-2fa06b63a286",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "a9e6af1d-790a-4dcd-8bab-116daabcd385",
+"side": "a",
+"map": "00split",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "18e474b2-6d6b-473d-9a62-f6174145f7a9",
+"side": "a",
+"map": "00pilgrimage",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "029a6733-c8c4-4de4-beaa-2ac4008952d0",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "8b08a389-d626-447e-ba15-1310ce3626ae",
+"side": "a",
+"map": "00stampede",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "901370a2-26c0-46d4-a79b-13fd5eb61f89",
+"side": "a",
+"map": "00expanse",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "87adf9cf-c27c-4827-a4ea-508a45e3bc05",
+"side": "a",
+"map": "00corners",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "ae0a4494-e1fb-4782-88ba-58c59fa2f669",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "57f0d695-12ac-4e57-a2db-4daf7a28e4e6",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "e4d1380c-12b0-4247-a953-f80982cea346",
+"side": "a",
+"map": "01gold_rush",
+"result": "loss",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "89fa6429-7d50-4779-b721-0807b587b7c1",
+"side": "a",
+"map": "00quadrants",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "a203fcde-1b71-4a0c-a2f7-4927ab605be3",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "655ef828-9240-4be9-8f94-44563890f783",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": "prism best girl",
+"rank": 2,
+"opp_id": ":3"
+},
+{
+"match_id": "e89ca55f-2379-43bf-9480-4af6b156652b",
+"side": "a",
+"map": "00pilgrimage",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "4df45d9b-9b5b-4f92-87fd-e1df43c1126c",
+"side": "a",
+"map": "00gemfight",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "b1dc084b-2fb6-45fd-88ac-8f1d7a9631e5",
+"side": "a",
+"map": "01shortcut",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "e54088a4-7ae7-4f8a-a6fc-3dfc248ca744",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "d2b16275-f15a-42d2-95cc-de9a0ae7a5d8",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "89ef9aa8-aa26-4b06-8859-0bc500f9c7d2",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "2c95b9e4-2c0c-4ce9-ba4e-f449aca85d06",
+"side": "b",
+"map": "00fragment",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "e9ba387d-db2e-4a57-8b25-28c20f6fd9e6",
+"side": "b",
+"map": "00ambush",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "e5fa4d99-4343-4650-ac12-67e466af10ab",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "b5f075bf-4a92-458a-a121-e8342aada9ea",
+"side": "b",
+"map": "01fracture",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "22de1ff7-d1fa-4c41-b20e-27eacc814697",
+"side": "a",
+"map": "01corridors",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "cfb56a23-3215-4796-a26e-d3e1aa8e6833",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "05e129c2-2ed8-4a20-8e2d-8ea80afe6068",
+"side": "a",
+"map": "01gold_rush",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "602aded1-b8ac-47ad-9781-6476c297c339",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "d694ebae-2183-44e6-ab25-f2c609c504e3",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "b3e38359-9a25-4a5a-b4c1-7cb31a839d00",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "procless"
+},
+{
+"match_id": "c5794775-19c0-4537-b852-d3599e9bda6d",
+"side": "b",
+"map": "01shortcut",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "procless"
+},
+{
+"match_id": "d6fb730f-6ef6-466a-ae0f-a7e636240879",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "procless"
+},
+{
+"match_id": "b671d080-a8e3-4a9e-ab37-a5da2175f061",
+"side": "b",
+"map": "01elk_arena",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "procless"
+},
+{
+"match_id": "c0126a24-5475-4fd5-bde1-97cde48058fc",
+"side": "b",
+"map": "00rows",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "procless"
+},
+{
+"match_id": "fa33a96f-4e7f-49e0-a4ba-e92e4d3509a0",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "a3c870a0-862e-4e3f-8a96-6d9e7021a830",
+"side": "b",
+"map": "00swirl",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "7a813ada-ab82-4615-86ed-c7dc0f7d8b9c",
+"side": "b",
+"map": "01big_world",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "83bbb0a1-1fcd-4c8e-99a6-7b740a1eca40",
+"side": "b",
+"map": "00eight",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "67eaf869-4cad-455d-b355-b08804588438",
+"side": "b",
+"map": "01starfish",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "ed916df3-2d28-4a1c-b4b8-c35e83224d09",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "print dont int"
+},
+{
+"match_id": "2a361159-703d-4572-bad0-234338b38943",
+"side": "b",
+"map": "01gold_rush",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "print dont int"
+},
+{
+"match_id": "046fd12d-ad54-40ac-9ad9-a98644be3227",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "print dont int"
+},
+{
+"match_id": "680dac82-c0be-41d1-8b99-a6d903e5eab2",
+"side": "b",
+"map": "01fracture",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "print dont int"
+},
+{
+"match_id": "4ef90eea-0b07-437d-81c6-e653ffbdbfc8",
+"side": "b",
+"map": "00ambush",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "print dont int"
+},
+{
+"match_id": "eca7e06d-0119-4e35-a7a8-17376e4fbacf",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "a1e2fd23-76f2-495a-a66c-efda43ab1186",
+"side": "b",
+"map": "00split",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "3d52666b-d7ea-4a2b-ac16-8c3677e9d807",
+"side": "b",
+"map": "01starfish",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "e5f93d5f-5d2b-4aaf-8d8a-047e1a8796b4",
+"side": "b",
+"map": "01boss_battle",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "fdaf5052-ba3e-4859-aa5b-f3ef01d4460f",
+"side": "b",
+"map": "01starvation",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "57f0d695-12ac-4e57-a2db-4daf7a28e4e6",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "e4d1380c-12b0-4247-a953-f80982cea346",
+"side": "b",
+"map": "01gold_rush",
+"result": "win",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "89fa6429-7d50-4779-b721-0807b587b7c1",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "a203fcde-1b71-4a0c-a2f7-4927ab605be3",
+"side": "b",
+"map": "00gemfight",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "655ef828-9240-4be9-8f94-44563890f783",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": ":3",
+"rank": 3,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "7d2ea9ac-1299-4fbc-98de-3f04e5ef2650",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "6479c8a7-e317-49d2-a90b-8295b518a581",
+"side": "a",
+"map": "00monolith",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "1a374ece-9ebe-4e06-8adf-6961723fe5b7",
+"side": "a",
+"map": "01boss_battle",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "20089d62-2ae0-4bcc-8578-351909d1c3ca",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "b909e698-316b-4217-8bbd-16498726234d",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "bca02d25-b962-4df4-adfa-86ba5ea654d9",
+"side": "a",
+"map": "00monolith",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "d90b7e56-0158-4184-80f2-ab037e31445f",
+"side": "a",
+"map": "00quadrants",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "d4001500-a07e-4d18-abfb-c57a99149fcb",
+"side": "a",
+"map": "00corners",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "facc4d11-bcbe-43f4-a419-01c95e57f77a",
+"side": "a",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "bca0dbf9-c1b3-4a01-9d85-cd1720b56d8f",
+"side": "a",
+"map": "01starfish",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "2d9f8b77-fdcf-4d59-8ffa-5c3fefb0220a",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "040a6cd9-964d-4220-ba84-bdad63ae1da6",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "9cb4f04a-b2de-449e-9100-efd6c9c64ca4",
+"side": "a",
+"map": "00corners",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "dd223a09-1f00-4c87-9c48-eb9d3dfb3069",
+"side": "a",
+"map": "00fragment",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "5719de36-be40-4e41-b382-0610e3c64dea",
+"side": "a",
+"map": "00interlock",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "b3e38359-9a25-4a5a-b4c1-7cb31a839d00",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": ":3"
+},
+{
+"match_id": "c5794775-19c0-4537-b852-d3599e9bda6d",
+"side": "a",
+"map": "01shortcut",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": ":3"
+},
+{
+"match_id": "d6fb730f-6ef6-466a-ae0f-a7e636240879",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": ":3"
+},
+{
+"match_id": "b671d080-a8e3-4a9e-ab37-a5da2175f061",
+"side": "a",
+"map": "01elk_arena",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": ":3"
+},
+{
+"match_id": "c0126a24-5475-4fd5-bde1-97cde48058fc",
+"side": "a",
+"map": "00rows",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": ":3"
+},
+{
+"match_id": "79db6ce3-a0e8-4e9d-b406-06e7d0ab7730",
+"side": "b",
+"map": "00fragment",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "f0b8ee29-fc42-48ed-8db0-331ad3647050",
+"side": "b",
+"map": "00rows",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "015f81b0-3d3a-483c-975a-0f0e6fa2b5f3",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "6ef482c5-adf1-41ab-9027-4557248e3dc9",
+"side": "b",
+"map": "00monolith",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "1cfff683-193b-41df-9aaa-cfc90c14fe0c",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "4b7a24e0-1e72-4fb4-9a29-1d0df145ab6f",
+"side": "b",
+"map": "00eight",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "b99b16f8-9e7f-497c-ace0-eb31cab69c2a",
+"side": "b",
+"map": "00rows",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "1dca05ab-8fdf-4b81-89ac-820d346c220e",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "047371ca-6608-4bb2-8a48-7e9a9cd915b8",
+"side": "b",
+"map": "00gemfight",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "68cad0bf-3fe5-4db6-b9af-dca9212b792f",
+"side": "b",
+"map": "00ambush",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "1063fcec-b8f3-49d3-9033-e5840e54e713",
+"side": "a",
+"map": "00great_wall",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "c637573d-f861-4bb2-969d-b59fc49c0313",
+"side": "a",
+"map": "00ambush",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "2ba9df65-96db-402b-b730-3178ffb9b91a",
+"side": "a",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "25c0e7d0-09c1-467a-a820-2ea64dc7ae25",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "7a1d0582-0fb4-4b36-a48f-17aa9441aff0",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "56b55ded-e7a7-4b1b-8cde-2fcedfa7d467",
+"side": "a",
+"map": "01starfish",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "70c8ad06-3abc-4b5c-bfae-20e2672b8f36",
+"side": "a",
+"map": "00expanse",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "82dc99c7-d03d-4873-9a4e-d9b0ef117341",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "318987d9-e56f-4367-adc2-14b899ce78c5",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "40452879-b26f-4cb9-9f3c-11b9bda49886",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "procless",
+"rank": 4,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "e89ca55f-2379-43bf-9480-4af6b156652b",
+"side": "b",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": ":3"
+},
+{
+"match_id": "4df45d9b-9b5b-4f92-87fd-e1df43c1126c",
+"side": "b",
+"map": "00gemfight",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": ":3"
+},
+{
+"match_id": "b1dc084b-2fb6-45fd-88ac-8f1d7a9631e5",
+"side": "b",
+"map": "01shortcut",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": ":3"
+},
+{
+"match_id": "e54088a4-7ae7-4f8a-a6fc-3dfc248ca744",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": ":3"
+},
+{
+"match_id": "d2b16275-f15a-42d2-95cc-de9a0ae7a5d8",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": ":3"
+},
+{
+"match_id": "bca02d25-b962-4df4-adfa-86ba5ea654d9",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "d90b7e56-0158-4184-80f2-ab037e31445f",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "d4001500-a07e-4d18-abfb-c57a99149fcb",
+"side": "b",
+"map": "00corners",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "facc4d11-bcbe-43f4-a419-01c95e57f77a",
+"side": "b",
+"map": "00pilgrimage",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "bca0dbf9-c1b3-4a01-9d85-cd1720b56d8f",
+"side": "b",
+"map": "01starfish",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "5de5ed9c-abf9-4abb-8d90-c00e58411300",
+"side": "a",
+"map": "00lanes",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "print dont int"
+},
+{
+"match_id": "c0043991-933e-484d-9b22-520401e386ad",
+"side": "a",
+"map": "00pilgrimage",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "print dont int"
+},
+{
+"match_id": "162f7dd0-9a62-4f18-a07c-775b5e9ef06e",
+"side": "a",
+"map": "01broken_curve",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "print dont int"
+},
+{
+"match_id": "ac7e743b-18fa-453d-a342-c2c68b587a2b",
+"side": "a",
+"map": "00collision",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "print dont int"
+},
+{
+"match_id": "f96df771-aa70-4711-947e-0641d18854a2",
+"side": "a",
+"map": "00interlock",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "print dont int"
+},
+{
+"match_id": "ed6de49f-9c6c-402f-b6ca-28713f4e88d3",
+"side": "b",
+"map": "00interlock",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "667db783-a7db-4905-a846-c15432153f3c",
+"side": "b",
+"map": "01corridors",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "61ff1525-e859-436c-bef3-8870790c25ea",
+"side": "b",
+"map": "00gem_fields",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "ee6a123a-0344-4552-a251-3e68fb958c86",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "c02ee7d1-c975-4106-957a-811bb02fa827",
+"side": "b",
+"map": "00pilgrimage",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "3b70a5b6-8c68-46e6-9b36-0410781dda95",
+"side": "a",
+"map": "01fracture",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "e5cb0333-1c39-42dc-9d4b-f039162799bb",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "9c02e1d5-ca21-40fd-a37c-4b2b5cd34c0f",
+"side": "a",
+"map": "01the_farm",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "858dee6a-2e02-4ae7-8d54-450a8fb760f9",
+"side": "a",
+"map": "01big_world",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "65f39f59-7ea9-4112-8eef-893ab60915d2",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "1a940713-7988-4edb-8537-4078814dbbdb",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "23ad6cdb-9520-4afd-bda4-f35965a4ff5b",
+"side": "b",
+"map": "01boss_battle",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "9d20d1f6-92a7-4eaa-bfbe-925d8dd2d68e",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "304939c3-1784-4252-b13d-a2c6fe5f55ef",
+"side": "b",
+"map": "00corners",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "97906716-e6e0-46c0-9e74-864383ef4e9b",
+"side": "b",
+"map": "00swirl",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "6920259b-f159-4063-be5f-853e0c63a408",
+"side": "b",
+"map": "00lanes",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "7772c864-263f-47b6-bf28-105e83610ebe",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "e00f9a25-4611-447d-83ef-6f1afdf7c222",
+"side": "b",
+"map": "00elkring",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "e50f371c-101d-4546-a043-62e62317ff57",
+"side": "b",
+"map": "01gold_rush",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "456648f8-890b-403e-8af6-b833f7e6160f",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "56b55ded-e7a7-4b1b-8cde-2fcedfa7d467",
+"side": "b",
+"map": "01starfish",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "70c8ad06-3abc-4b5c-bfae-20e2672b8f36",
+"side": "b",
+"map": "00expanse",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "82dc99c7-d03d-4873-9a4e-d9b0ef117341",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "318987d9-e56f-4367-adc2-14b899ce78c5",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "40452879-b26f-4cb9-9f3c-11b9bda49886",
+"side": "b",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "policy wonk",
+"rank": 5,
+"opp_id": "procless"
+},
+{
+"match_id": "f956d008-47fa-4819-94ca-e9848536e6ff",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "c58c51b2-b90d-4b62-9c8f-a53c0582e893",
+"side": "b",
+"map": "00fragment",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "6d0498e7-2ab0-4b31-8592-60d08125a822",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "415fd8a0-8ba0-4ea9-bb11-190c9346ca5f",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "4d3e3912-dfee-4673-8535-0ceaecf5a846",
+"side": "b",
+"map": "01corridors",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "9347bb31-9a35-4485-815d-0c88a5212996",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "print dont int"
+},
+{
+"match_id": "3471dcf0-4d1f-47b7-8caa-b6af6398c37b",
+"side": "b",
+"map": "00expanse",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "print dont int"
+},
+{
+"match_id": "cbb86f2d-c397-40d8-a3ae-6ad82856894f",
+"side": "b",
+"map": "00ambush",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "print dont int"
+},
+{
+"match_id": "bcd8c288-5dd6-48c3-9af7-e8b2366319cc",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "print dont int"
+},
+{
+"match_id": "959ccccf-fe0c-491c-8f28-7583755de6d4",
+"side": "b",
+"map": "00eight",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "print dont int"
+},
+{
+"match_id": "d426a6c4-6fc7-4424-a714-62f04f2a4732",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "07ea58c0-abd5-4f53-8cf5-fccd655dddb4",
+"side": "a",
+"map": "00rows",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "cd97e069-1de0-4006-9433-792e28b47bfb",
+"side": "a",
+"map": "01shortcut",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "3fe3de2a-a75c-4eaf-9c8a-9d1f528db27e",
+"side": "a",
+"map": "00gem_fields",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "a8f2a166-79f2-4a31-8223-d06aac86d0b1",
+"side": "a",
+"map": "00pilgrimage",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "0d54fd67-2fa1-4561-bac4-8e3d5cb5a65b",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "40a7d818-d590-408f-9f5d-b526857560f7",
+"side": "a",
+"map": "00elkring",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "184991d0-3021-40a3-a7d2-5eb45990d731",
+"side": "a",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "2cfb3459-d8eb-4591-89e3-bdc1e6479960",
+"side": "a",
+"map": "00packs",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "bcfaacf7-5e9e-4650-8868-f5633ba7909a",
+"side": "a",
+"map": "01starfish",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "e43e7d28-250f-40e1-8732-f98f60f12ef6",
+"side": "b",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "5ef3a76a-6a8f-41c5-a384-f8936a782488",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "0da6543c-4407-4a1a-80de-b0d563e56e65",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "32957883-592d-429e-a28b-c6bf247a8bba",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "26b92234-f4cd-4b03-b084-c0729cc4f5d2",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "3a033139-19d5-42e1-9d18-ee5640bc2777",
+"side": "a",
+"map": "01gold_rush",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "83b733d1-7ec9-47af-ad2f-b125fc0451ae",
+"side": "a",
+"map": "00elkring",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "713fd512-29cd-42ad-ac55-aa719d31baf8",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "883a0105-fb88-4d69-8546-fd1a4abb7ab2",
+"side": "a",
+"map": "00ambush",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "640912cb-09a9-4e41-864b-b8c8077bdef3",
+"side": "a",
+"map": "00lanes",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "fb420134-b9e9-4cf9-b17e-a7c49a02065f",
+"side": "b",
+"map": "01big_world",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "7d09b8bd-c1c5-453b-bf74-8d386b2cbba2",
+"side": "b",
+"map": "01broken_curve",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "348dcd88-552c-4f39-b036-7af34e828c55",
+"side": "b",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "2a6464b4-8c67-469e-b645-e954b58c28e2",
+"side": "b",
+"map": "00elkring",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "5764f32e-1817-4302-9f22-c18fa71f4dea",
+"side": "b",
+"map": "00lanes",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "64bb3771-9237-4cc9-87de-216940298cbf",
+"side": "a",
+"map": "01starfish",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "hello"
+},
+{
+"match_id": "761e6879-1f04-4973-8d11-0a6a847ef1cf",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "hello"
+},
+{
+"match_id": "cd770890-e87f-43f0-bdb6-75bc2eeed307",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "hello"
+},
+{
+"match_id": "99880687-a823-410a-8c84-4c67a2b9b5b8",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "hello"
+},
+{
+"match_id": "65708328-4ca9-43d4-a008-e795888b95b5",
+"side": "a",
+"map": "01shortcut",
+"result": "win",
+"team": "Trzy Kwaterki",
+"rank": 6,
+"opp_id": "hello"
+},
+{
+"match_id": "cf60e0c6-82fb-41c0-96b4-4cd5a66744c3",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "5599d8be-0d9b-49d9-97ab-196acfde6e6f",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "5481d17b-bd90-4077-9190-7fd3df497349",
+"side": "a",
+"map": "00fragment",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "1ae1f329-b788-4b73-989e-48f118334216",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "4b37a1a7-692b-4040-805d-143912c1be50",
+"side": "a",
+"map": "00expanse",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "14eff81c-4346-41b3-af72-c1bff54fb745",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "d5554620-76bc-4fc4-884e-22c89e35032f",
+"side": "b",
+"map": "00monolith",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "02a8be6b-bf71-4b06-8d1b-fe022b1988ca",
+"side": "b",
+"map": "00eight",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "9030ec62-ce2b-423f-8bd2-b7e53ae68a3f",
+"side": "b",
+"map": "00great_wall",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "92bac01a-d6a4-49e4-97dd-df8d9b025ab0",
+"side": "b",
+"map": "01hooks",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "22de1ff7-d1fa-4c41-b20e-27eacc814697",
+"side": "b",
+"map": "01corridors",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": ":3"
+},
+{
+"match_id": "cfb56a23-3215-4796-a26e-d3e1aa8e6833",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": ":3"
+},
+{
+"match_id": "05e129c2-2ed8-4a20-8e2d-8ea80afe6068",
+"side": "b",
+"map": "01gold_rush",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": ":3"
+},
+{
+"match_id": "602aded1-b8ac-47ad-9781-6476c297c339",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": ":3"
+},
+{
+"match_id": "d694ebae-2183-44e6-ab25-f2c609c504e3",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": ":3"
+},
+{
+"match_id": "194e902a-76ed-42b8-bb9f-d31e4460ba33",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "df7f4d90-d5e8-4197-b6fa-c82e90669509",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "4886e18b-ad04-4aeb-87ec-b1fd413258b5",
+"side": "b",
+"map": "01fracture",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "4e494ae8-2463-4b5f-a007-731b2401e06e",
+"side": "b",
+"map": "01starfish",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "bab4172f-c25c-464f-83f4-39e67c432cf9",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "3b70a5b6-8c68-46e6-9b36-0410781dda95",
+"side": "b",
+"map": "01fracture",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "e5cb0333-1c39-42dc-9d4b-f039162799bb",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "9c02e1d5-ca21-40fd-a37c-4b2b5cd34c0f",
+"side": "b",
+"map": "01the_farm",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "858dee6a-2e02-4ae7-8d54-450a8fb760f9",
+"side": "b",
+"map": "01big_world",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "65f39f59-7ea9-4112-8eef-893ab60915d2",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "4b7a24e0-1e72-4fb4-9a29-1d0df145ab6f",
+"side": "a",
+"map": "00eight",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "procless"
+},
+{
+"match_id": "b99b16f8-9e7f-497c-ace0-eb31cab69c2a",
+"side": "a",
+"map": "00rows",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "procless"
+},
+{
+"match_id": "1dca05ab-8fdf-4b81-89ac-820d346c220e",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "procless"
+},
+{
+"match_id": "047371ca-6608-4bb2-8a48-7e9a9cd915b8",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "procless"
+},
+{
+"match_id": "68cad0bf-3fe5-4db6-b9af-dca9212b792f",
+"side": "a",
+"map": "00ambush",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "procless"
+},
+{
+"match_id": "029a6733-c8c4-4de4-beaa-2ac4008952d0",
+"side": "b",
+"map": "00gemfight",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "8b08a389-d626-447e-ba15-1310ce3626ae",
+"side": "b",
+"map": "00stampede",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "901370a2-26c0-46d4-a79b-13fd5eb61f89",
+"side": "b",
+"map": "00expanse",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "87adf9cf-c27c-4827-a4ea-508a45e3bc05",
+"side": "b",
+"map": "00corners",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "ae0a4494-e1fb-4782-88ba-58c59fa2f669",
+"side": "b",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "prism best girl"
+},
+{
+"match_id": "401f815f-3711-40ff-9c5b-6ca5d6ae87af",
+"side": "a",
+"map": "01boss_battle",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "77642f99-6aa8-4db8-a191-1eee03ccb5bc",
+"side": "a",
+"map": "00quadrants",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "97ae6c3d-5ab9-4c66-a750-3ef637e36a01",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "e1fc7e7b-6a87-47a6-9257-f177440eec75",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "7c816a10-7f3b-40fe-bf8d-722481d8d5fe",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Univardisty of Shingtonwash",
+"rank": 7,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "16a892cd-5fc4-4295-a717-da6693371a08",
+"side": "b",
+"map": "01corridors",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "e9b4db30-cd84-4c14-b9f6-a87e3a0793da",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "dcd8a486-2c4e-42b1-8d12-111708c48e29",
+"side": "b",
+"map": "00lost_world",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "d1f78587-5ef9-43c3-8f98-a8d2457e2a58",
+"side": "b",
+"map": "00pilgrimage",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "87eb6537-b0bc-4fd3-887a-7810996c74cd",
+"side": "b",
+"map": "00elkring",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "b7470dc5-3f8a-4bf4-a494-270e611f6f51",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "0201a094-55a6-4c1d-8b40-17682e25ccd9",
+"side": "b",
+"map": "00elkring",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "b037c9f3-00ea-45c7-8f3c-7467d649928e",
+"side": "b",
+"map": "00stampede",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "57da2f75-7820-4a36-bb9c-a9cfd331fb6c",
+"side": "b",
+"map": "01corridors",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "3122fd7e-0747-4352-ac92-362a87ce4043",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "8e0a639a-00bb-4f6e-80d3-47f3cbd2101a",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "b5ebe34c-b3bd-4842-856d-cad711118acc",
+"side": "a",
+"map": "00split",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "c1fb1e7d-acc0-4ac7-8166-a0f7f9adb510",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "643f64b1-e9c6-480c-bfa3-f61d02c06cf6",
+"side": "a",
+"map": "00rows",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "d88ba0b1-b4ac-4562-a163-f5f3fa32c3a3",
+"side": "a",
+"map": "01hooks",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "30a535d2-2981-4b8d-8785-f44d409436dd",
+"side": "a",
+"map": "00great_wall",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "print dont int"
+},
+{
+"match_id": "07eca848-67c8-4075-b7bb-bc102ce67c67",
+"side": "a",
+"map": "00packs",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "print dont int"
+},
+{
+"match_id": "2fb20ebb-88c3-430b-900f-92e7a9975aa7",
+"side": "a",
+"map": "00gem_fields",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "print dont int"
+},
+{
+"match_id": "c837677e-ab09-4fbd-aebe-3ee845707cc8",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "print dont int"
+},
+{
+"match_id": "fce73211-d8ce-4b77-8721-733096436228",
+"side": "a",
+"map": "01starvation",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "print dont int"
+},
+{
+"match_id": "73b54372-1565-4e06-9181-3e05743f5762",
+"side": "b",
+"map": "00pilgrimage",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "d481dc6d-8221-40c7-bbf1-3a3585f622d6",
+"side": "b",
+"map": "00stampede",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "f298cfd7-fab4-45bc-88f1-4a49069da7a9",
+"side": "b",
+"map": "00elkring",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "1e643cea-53e1-4540-b67e-dcc3b1ccd8af",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "bcfbb13e-46c0-4b3b-acc1-8f8b7dd4d6f0",
+"side": "b",
+"map": "00lanes",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "3a033139-19d5-42e1-9d18-ee5640bc2777",
+"side": "b",
+"map": "01gold_rush",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "83b733d1-7ec9-47af-ad2f-b125fc0451ae",
+"side": "b",
+"map": "00elkring",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "713fd512-29cd-42ad-ac55-aa719d31baf8",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "883a0105-fb88-4d69-8546-fd1a4abb7ab2",
+"side": "b",
+"map": "00ambush",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "640912cb-09a9-4e41-864b-b8c8077bdef3",
+"side": "b",
+"map": "00lanes",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "6920259b-f159-4063-be5f-853e0c63a408",
+"side": "a",
+"map": "00lanes",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "7772c864-263f-47b6-bf28-105e83610ebe",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "e00f9a25-4611-447d-83ef-6f1afdf7c222",
+"side": "a",
+"map": "00elkring",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "e50f371c-101d-4546-a043-62e62317ff57",
+"side": "a",
+"map": "01gold_rush",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "456648f8-890b-403e-8af6-b833f7e6160f",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "401f815f-3711-40ff-9c5b-6ca5d6ae87af",
+"side": "b",
+"map": "01boss_battle",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "77642f99-6aa8-4db8-a191-1eee03ccb5bc",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "97ae6c3d-5ab9-4c66-a750-3ef637e36a01",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "e1fc7e7b-6a87-47a6-9257-f177440eec75",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "7c816a10-7f3b-40fe-bf8d-722481d8d5fe",
+"side": "b",
+"map": "00stampede",
+"result": "win",
+"team": "new team(4)",
+"rank": 8,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "f956d008-47fa-4819-94ca-e9848536e6ff",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "c58c51b2-b90d-4b62-9c8f-a53c0582e893",
+"side": "a",
+"map": "00fragment",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "6d0498e7-2ab0-4b31-8592-60d08125a822",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "415fd8a0-8ba0-4ea9-bb11-190c9346ca5f",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "4d3e3912-dfee-4673-8535-0ceaecf5a846",
+"side": "a",
+"map": "01corridors",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "7d7716b4-0f02-4795-a56d-cc1299c2c4e2",
+"side": "a",
+"map": "01islands",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Noobot"
+},
+{
+"match_id": "3c30d5fa-1b33-4fe4-9b93-edd8a940c773",
+"side": "a",
+"map": "00interlock",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Noobot"
+},
+{
+"match_id": "46719a9a-e98f-4521-a57f-d1023ea6950b",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Noobot"
+},
+{
+"match_id": "0c98bca3-a671-4388-a289-4978ab76cf39",
+"side": "a",
+"map": "00ambush",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Noobot"
+},
+{
+"match_id": "f50c6d4f-999d-41a3-bb4e-cb9c47eeef6a",
+"side": "a",
+"map": "01shortcut",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Noobot"
+},
+{
+"match_id": "2d9f8b77-fdcf-4d59-8ffa-5c3fefb0220a",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "procless"
+},
+{
+"match_id": "040a6cd9-964d-4220-ba84-bdad63ae1da6",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "procless"
+},
+{
+"match_id": "9cb4f04a-b2de-449e-9100-efd6c9c64ca4",
+"side": "b",
+"map": "00corners",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "procless"
+},
+{
+"match_id": "dd223a09-1f00-4c87-9c48-eb9d3dfb3069",
+"side": "b",
+"map": "00fragment",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "procless"
+},
+{
+"match_id": "5719de36-be40-4e41-b382-0610e3c64dea",
+"side": "b",
+"map": "00interlock",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "procless"
+},
+{
+"match_id": "194e902a-76ed-42b8-bb9f-d31e4460ba33",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "df7f4d90-d5e8-4197-b6fa-c82e90669509",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "4886e18b-ad04-4aeb-87ec-b1fd413258b5",
+"side": "a",
+"map": "01fracture",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "4e494ae8-2463-4b5f-a007-731b2401e06e",
+"side": "a",
+"map": "01starfish",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "bab4172f-c25c-464f-83f4-39e67c432cf9",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Univardisty of Shingtonwash"
+},
+{
+"match_id": "73b54372-1565-4e06-9181-3e05743f5762",
+"side": "a",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "d481dc6d-8221-40c7-bbf1-3a3585f622d6",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "f298cfd7-fab4-45bc-88f1-4a49069da7a9",
+"side": "a",
+"map": "00elkring",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "1e643cea-53e1-4540-b67e-dcc3b1ccd8af",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "bcfbb13e-46c0-4b3b-acc1-8f8b7dd4d6f0",
+"side": "a",
+"map": "00lanes",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "1a940713-7988-4edb-8537-4078814dbbdb",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "23ad6cdb-9520-4afd-bda4-f35965a4ff5b",
+"side": "a",
+"map": "01boss_battle",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "9d20d1f6-92a7-4eaa-bfbe-925d8dd2d68e",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "304939c3-1784-4252-b13d-a2c6fe5f55ef",
+"side": "a",
+"map": "00corners",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "97906716-e6e0-46c0-9e74-864383ef4e9b",
+"side": "a",
+"map": "00swirl",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "eca7e06d-0119-4e35-a7a8-17376e4fbacf",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": ":3"
+},
+{
+"match_id": "a1e2fd23-76f2-495a-a66c-efda43ab1186",
+"side": "a",
+"map": "00split",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": ":3"
+},
+{
+"match_id": "3d52666b-d7ea-4a2b-ac16-8c3677e9d807",
+"side": "a",
+"map": "01starfish",
+"result": "win",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": ":3"
+},
+{
+"match_id": "e5f93d5f-5d2b-4aaf-8d8a-047e1a8796b4",
+"side": "a",
+"map": "01boss_battle",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": ":3"
+},
+{
+"match_id": "fdaf5052-ba3e-4859-aa5b-f3ef01d4460f",
+"side": "a",
+"map": "01starvation",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": ":3"
+},
+{
+"match_id": "cc044b05-a686-4fb9-81b0-061a96decfc7",
+"side": "b",
+"map": "01fracture",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "7ea1c3c9-bb2d-4218-b5a8-a9a561460940",
+"side": "b",
+"map": "00gem_fields",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "6753da23-3b53-4a2e-8d5d-789266246afd",
+"side": "b",
+"map": "01hooks",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "eb366ce8-e95d-4a1d-8b14-54b0640ad48f",
+"side": "b",
+"map": "00monolith",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "b561fd76-0c93-43be-a41a-490783784e1e",
+"side": "b",
+"map": "00interlock",
+"result": "loss",
+"team": "Pantheon",
+"rank": 9,
+"opp_id": "Intercontinental Fish"
+},
+{
+"match_id": "708bdffe-857b-431c-9043-76bcc6ec088b",
+"side": "b",
+"map": "01big_world",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "c46b21b1-51be-4bee-b2b4-36271b971455",
+"side": "b",
+"map": "01hooks",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "7b2c311e-c0cb-463f-b0d5-de0c622864b0",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "d233d923-ed82-44b9-8580-6644d561c14b",
+"side": "b",
+"map": "00monolith",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "4eb9d923-b4fe-49b9-8e13-ff548045fb6e",
+"side": "b",
+"map": "00ambush",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "b7470dc5-3f8a-4bf4-a494-270e611f6f51",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "0201a094-55a6-4c1d-8b40-17682e25ccd9",
+"side": "a",
+"map": "00elkring",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "b037c9f3-00ea-45c7-8f3c-7467d649928e",
+"side": "a",
+"map": "00stampede",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "57da2f75-7820-4a36-bb9c-a9cfd331fb6c",
+"side": "a",
+"map": "01corridors",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "3122fd7e-0747-4352-ac92-362a87ce4043",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "339c73fa-ee33-49ea-9ab8-41958a955e7e",
+"side": "a",
+"map": "00lost_world",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "722c623f-c066-4775-983a-c58beb59d539",
+"side": "a",
+"map": "00split",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "6571e481-533d-4441-94a4-4f167aa52797",
+"side": "a",
+"map": "00expanse",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "7bd04c1e-a1cc-4d7d-be9c-8f1c3e0e9bac",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "f7b38804-d617-4261-ac83-8b09eeb8a461",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "ded089f3-7e72-4788-98f4-48863c4249fb",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "4e64f461-fb02-41ed-9ae9-b301221a62c6",
+"side": "a",
+"map": "00lanes",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "42edf143-4c69-4e8c-9f85-29f1496c2ada",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "ba91f439-9c6d-4144-bcc6-b6cbb404ab43",
+"side": "a",
+"map": "00elkring",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "ac8c0a6c-1705-4d0b-83eb-0373088e8a9c",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "48c98aa2-48a6-4f02-8b51-317ba77cb1ba",
+"side": "a",
+"map": "00interlock",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "hello"
+},
+{
+"match_id": "e33a6dbe-5e51-4fe5-a5a8-0cdd620cefd4",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "hello"
+},
+{
+"match_id": "e53d241e-583e-470b-9ee1-caf07b87e66e",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "hello"
+},
+{
+"match_id": "21e233b0-fce2-41e1-a2fb-c0a227d90923",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "hello"
+},
+{
+"match_id": "5efc973a-9329-4e9d-b448-153eae2763b9",
+"side": "a",
+"map": "01shortcut",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "hello"
+},
+{
+"match_id": "ac67680f-0624-4308-9280-4d61151169db",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Noobot"
+},
+{
+"match_id": "8f4970ae-4921-402e-92c4-8604b5bd08a8",
+"side": "b",
+"map": "00stampede",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Noobot"
+},
+{
+"match_id": "6574c599-aef0-4754-92be-1771fc918947",
+"side": "b",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Noobot"
+},
+{
+"match_id": "6250af4b-0a48-4da8-8a12-8e45d42f479e",
+"side": "b",
+"map": "01hooks",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Noobot"
+},
+{
+"match_id": "4d97d33b-03b1-4ff8-bf86-28dc5b7094e5",
+"side": "b",
+"map": "00gem_fields",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Noobot"
+},
+{
+"match_id": "fb420134-b9e9-4cf9-b17e-a7c49a02065f",
+"side": "a",
+"map": "01big_world",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "7d09b8bd-c1c5-453b-bf74-8d386b2cbba2",
+"side": "a",
+"map": "01broken_curve",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "348dcd88-552c-4f39-b036-7af34e828c55",
+"side": "a",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "2a6464b4-8c67-469e-b645-e954b58c28e2",
+"side": "a",
+"map": "00elkring",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "5764f32e-1817-4302-9f22-c18fa71f4dea",
+"side": "a",
+"map": "00lanes",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "845a5dd5-a23e-4d2b-9833-75d6c15be5c8",
+"side": "b",
+"map": "00eight",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "c02f756b-99fb-4002-a2b9-6c9f63f32baa",
+"side": "b",
+"map": "00great_wall",
+"result": "win",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "75799821-6ddf-4ae6-89a8-540b3574f4b5",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "0cfae720-d6a8-4ece-9269-d79fc8d4fba7",
+"side": "b",
+"map": "01elk_arena",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "d3e1e67a-bb54-4989-b5e5-a79243348497",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": "Sponge(Albert and Bob)",
+"rank": 10,
+"opp_id": "print dont int"
+},
+{
+"match_id": "708bdffe-857b-431c-9043-76bcc6ec088b",
+"side": "a",
+"map": "01big_world",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "c46b21b1-51be-4bee-b2b4-36271b971455",
+"side": "a",
+"map": "01hooks",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "7b2c311e-c0cb-463f-b0d5-de0c622864b0",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "d233d923-ed82-44b9-8580-6644d561c14b",
+"side": "a",
+"map": "00monolith",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "4eb9d923-b4fe-49b9-8e13-ff548045fb6e",
+"side": "a",
+"map": "00ambush",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "9347bb31-9a35-4485-815d-0c88a5212996",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "3471dcf0-4d1f-47b7-8caa-b6af6398c37b",
+"side": "a",
+"map": "00expanse",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "cbb86f2d-c397-40d8-a3ae-6ad82856894f",
+"side": "a",
+"map": "00ambush",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "bcd8c288-5dd6-48c3-9af7-e8b2366319cc",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "959ccccf-fe0c-491c-8f28-7583755de6d4",
+"side": "a",
+"map": "00eight",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "5de5ed9c-abf9-4abb-8d90-c00e58411300",
+"side": "b",
+"map": "00lanes",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "c0043991-933e-484d-9b22-520401e386ad",
+"side": "b",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "162f7dd0-9a62-4f18-a07c-775b5e9ef06e",
+"side": "b",
+"map": "01broken_curve",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "ac7e743b-18fa-453d-a342-c2c68b587a2b",
+"side": "b",
+"map": "00collision",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "f96df771-aa70-4711-947e-0641d18854a2",
+"side": "b",
+"map": "00interlock",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "policy wonk"
+},
+{
+"match_id": "30a535d2-2981-4b8d-8785-f44d409436dd",
+"side": "b",
+"map": "00great_wall",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "07eca848-67c8-4075-b7bb-bc102ce67c67",
+"side": "b",
+"map": "00packs",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "2fb20ebb-88c3-430b-900f-92e7a9975aa7",
+"side": "b",
+"map": "00gem_fields",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "c837677e-ab09-4fbd-aebe-3ee845707cc8",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "fce73211-d8ce-4b77-8721-733096436228",
+"side": "b",
+"map": "01starvation",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "11a23141-db4c-4347-9605-af74b7669d55",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "02ee9525-8aee-4c24-8e8a-b4ea4ed43e2c",
+"side": "a",
+"map": "00ambush",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "9882cb32-e45f-4f8d-8e85-adb33e42319a",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "56e31e32-625d-41af-8277-0db319b0123b",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "8dc9257a-742e-4e1a-86bb-0127ee395c39",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "ed916df3-2d28-4a1c-b4b8-c35e83224d09",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": ":3"
+},
+{
+"match_id": "2a361159-703d-4572-bad0-234338b38943",
+"side": "a",
+"map": "01gold_rush",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": ":3"
+},
+{
+"match_id": "046fd12d-ad54-40ac-9ad9-a98644be3227",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": ":3"
+},
+{
+"match_id": "680dac82-c0be-41d1-8b99-a6d903e5eab2",
+"side": "a",
+"map": "01fracture",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": ":3"
+},
+{
+"match_id": "4ef90eea-0b07-437d-81c6-e653ffbdbfc8",
+"side": "a",
+"map": "00ambush",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": ":3"
+},
+{
+"match_id": "fa2f3c73-99ec-4116-92af-eb9712a76261",
+"side": "b",
+"map": "01the_farm",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Noobot"
+},
+{
+"match_id": "ee0f5d1d-fbe2-480b-bc32-f389e60684c9",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Noobot"
+},
+{
+"match_id": "9d0f473a-4f3d-4a44-bd4b-f5871138650e",
+"side": "b",
+"map": "00swirl",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Noobot"
+},
+{
+"match_id": "a2448de5-d4b7-45dd-aa91-783d7ea9243f",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Noobot"
+},
+{
+"match_id": "cb9660f4-7263-4c89-a892-e406c082cb81",
+"side": "b",
+"map": "00fragment",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Noobot"
+},
+{
+"match_id": "845a5dd5-a23e-4d2b-9833-75d6c15be5c8",
+"side": "a",
+"map": "00eight",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "c02f756b-99fb-4002-a2b9-6c9f63f32baa",
+"side": "a",
+"map": "00great_wall",
+"result": "loss",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "75799821-6ddf-4ae6-89a8-540b3574f4b5",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "0cfae720-d6a8-4ece-9269-d79fc8d4fba7",
+"side": "a",
+"map": "01elk_arena",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "d3e1e67a-bb54-4989-b5e5-a79243348497",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": "print dont int",
+"rank": 11,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "9135805d-c845-465a-a234-6e91fa041ded",
+"side": "a",
+"map": "00elkring",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Noobot"
+},
+{
+"match_id": "9ccbc2e7-e13e-48a6-9095-946343942a70",
+"side": "a",
+"map": "01starfish",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Noobot"
+},
+{
+"match_id": "2a535b27-c104-41a5-bf39-f62f3f840470",
+"side": "a",
+"map": "00split",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Noobot"
+},
+{
+"match_id": "542a03f6-5a8a-4474-9a2f-5d6b4f990352",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Noobot"
+},
+{
+"match_id": "5af20f8a-58e1-44cd-a928-b620d0746508",
+"side": "a",
+"map": "00gemfight",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Noobot"
+},
+{
+"match_id": "43f2af4f-d822-47ff-8cc0-8c21d87f4bc7",
+"side": "b",
+"map": "00gemfight",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "3fb7e4b5-4174-45e4-aae3-2f993bafa85d",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "b0ea4b14-6267-4e6e-98f0-207071cbc774",
+"side": "b",
+"map": "00elkring",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "a2be1309-d80c-4174-b3aa-dc000639c4fe",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "2b68241f-46aa-4f1a-adad-33da8202bb6b",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "765a7fff-7590-4c8e-aa45-9ad9b38351c2",
+"side": "b",
+"map": "00expanse",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "f214f8a6-53e9-4c25-b6e1-743c0e6a46af",
+"side": "b",
+"map": "01gold_rush",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "c3c75cdf-73ec-44f1-a07f-ac33aee5e09f",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "2d5ca8fc-4e08-46b8-a1c5-45f2d43139dd",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "8acc4194-ab2c-4c9d-9171-29cb5a85af65",
+"side": "b",
+"map": "00rows",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "ded089f3-7e72-4788-98f4-48863c4249fb",
+"side": "b",
+"map": "00stampede",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "4e64f461-fb02-41ed-9ae9-b301221a62c6",
+"side": "b",
+"map": "00lanes",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "42edf143-4c69-4e8c-9f85-29f1496c2ada",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "ba91f439-9c6d-4144-bcc6-b6cbb404ab43",
+"side": "b",
+"map": "00elkring",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "ac8c0a6c-1705-4d0b-83eb-0373088e8a9c",
+"side": "b",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "e43e7d28-250f-40e1-8732-f98f60f12ef6",
+"side": "a",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "5ef3a76a-6a8f-41c5-a384-f8936a782488",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "0da6543c-4407-4a1a-80de-b0d563e56e65",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "32957883-592d-429e-a28b-c6bf247a8bba",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "26b92234-f4cd-4b03-b084-c0729cc4f5d2",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "780333f5-ddf2-47e7-8d00-57e2d3c551d3",
+"side": "a",
+"map": "00gem_fields",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "ed5d36db-4489-4bc6-8615-6884c60607d0",
+"side": "a",
+"map": "00corners",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "a2146335-28ce-44ec-8938-5a35ca5f2e7a",
+"side": "a",
+"map": "01elk_arena",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "5d8a6adb-1c85-4b15-8e95-c82d7dec7c26",
+"side": "a",
+"map": "01gold_rush",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "2dc47080-ca93-416d-8641-008b2e191437",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "488659c4-e0fb-4f13-88bc-c2b4747d169d",
+"side": "a",
+"map": "00monolith",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "hello"
+},
+{
+"match_id": "7a60ecbe-9ecc-4b92-87a6-253f95086074",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "hello"
+},
+{
+"match_id": "aa97d28f-dfc3-4ef2-8c20-87a1640150d0",
+"side": "a",
+"map": "01fracture",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "hello"
+},
+{
+"match_id": "2a457b05-d9d1-4911-90ac-d626187d3402",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "hello"
+},
+{
+"match_id": "f9128401-8d40-4d76-8275-d6159cf34b5b",
+"side": "a",
+"map": "00lanes",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "hello"
+},
+{
+"match_id": "ea5dfcf4-4007-4ef5-9264-9834f84bac85",
+"side": "b",
+"map": "00great_wall",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "2f09a92f-0dac-48a5-9c9d-1a7b73967650",
+"side": "b",
+"map": "01shortcut",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "c8521594-207f-405a-98de-314bcfcc4118",
+"side": "b",
+"map": "01broken_curve",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "16163e5a-d3d1-40c0-95cd-ad6af8099948",
+"side": "b",
+"map": "01elk_arena",
+"result": "win",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "9c785bf6-d159-4ffa-8e2f-126e16a83cfb",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Zarzorki",
+"rank": 12,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "3ba73f73-a3fa-45ba-9c8f-114a59c1cbe2",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "11f51ae1-56c9-4e18-a7eb-e10e0fe3125c",
+"side": "b",
+"map": "00stampede",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "7c6acc94-8a2c-4911-8611-fb25e353cbd8",
+"side": "b",
+"map": "01big_world",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "22890a4d-c7bf-4828-a379-b19de42e18e0",
+"side": "b",
+"map": "00lost_world",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "3ee5bb10-7c74-4431-988f-e05d9f883e5e",
+"side": "b",
+"map": "01elk_arena",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "6ae62e23-1982-417e-83a7-a0b6e35d3b31",
+"side": "b",
+"map": "01the_farm",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "f17a25fd-f558-4d79-b6dc-56dd1212da5a",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "50f599de-5ebe-4f2d-990e-38e9c4a340c2",
+"side": "b",
+"map": "01shortcut",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "ea4112ca-57a0-43d3-87bb-0f8cfb2dd830",
+"side": "b",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "8d6a7c37-55d9-4f3b-96f2-3aa11a2db8f3",
+"side": "b",
+"map": "01elk_arena",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "43202fb9-fa4a-4e97-9fd6-de3e6981dbeb",
+"side": "a",
+"map": "01starvation",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "cce82fc6-b0a5-4f36-9b5c-a2b773ab4484",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "90483afc-330c-44fa-ad95-db5635d8ebf0",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "749c21b2-621e-4467-aed2-22cb1db8863b",
+"side": "a",
+"map": "00corners",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "7fdc2a72-48a0-4c11-918a-c15846331ac8",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "1a5540f1-1a77-44ff-b122-96d78f2901e9",
+"side": "a",
+"map": "00fragment",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Noobot"
+},
+{
+"match_id": "a1489347-882b-459d-af78-20ab8cdb2a75",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Noobot"
+},
+{
+"match_id": "6344c9ec-5d0f-4501-b19c-ed90ec0afb4d",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Noobot"
+},
+{
+"match_id": "9d1918af-89c4-4b0f-b3c0-a14dae9ae74c",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Noobot"
+},
+{
+"match_id": "e824c0ae-7395-4e21-a02a-347aeb1d8cfc",
+"side": "a",
+"map": "00packs",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Noobot"
+},
+{
+"match_id": "48c98aa2-48a6-4f02-8b51-317ba77cb1ba",
+"side": "b",
+"map": "00interlock",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "e33a6dbe-5e51-4fe5-a5a8-0cdd620cefd4",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "e53d241e-583e-470b-9ee1-caf07b87e66e",
+"side": "b",
+"map": "00gemfight",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "21e233b0-fce2-41e1-a2fb-c0a227d90923",
+"side": "b",
+"map": "00stampede",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "5efc973a-9329-4e9d-b448-153eae2763b9",
+"side": "b",
+"map": "01shortcut",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "97151313-5d15-4dc9-bf5b-e1aa382b35a4",
+"side": "a",
+"map": "01broken_curve",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "39beaded-4217-4204-ba92-f36675e2a538",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "a2ba3e00-0822-421f-b9d5-887dc6ab0add",
+"side": "a",
+"map": "00rows",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "435b24ec-18da-43a4-a5b6-ff9d441c91a4",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "04e6fae6-7792-49f0-aae1-de9a6c55730a",
+"side": "a",
+"map": "00split",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "488659c4-e0fb-4f13-88bc-c2b4747d169d",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "7a60ecbe-9ecc-4b92-87a6-253f95086074",
+"side": "b",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "aa97d28f-dfc3-4ef2-8c20-87a1640150d0",
+"side": "b",
+"map": "01fracture",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "2a457b05-d9d1-4911-90ac-d626187d3402",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "f9128401-8d40-4d76-8275-d6159cf34b5b",
+"side": "b",
+"map": "00lanes",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "64bb3771-9237-4cc9-87de-216940298cbf",
+"side": "b",
+"map": "01starfish",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "761e6879-1f04-4973-8d11-0a6a847ef1cf",
+"side": "b",
+"map": "00stampede",
+"result": "win",
+"team": "hello",
+"rank": 13,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "cd770890-e87f-43f0-bdb6-75bc2eeed307",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "99880687-a823-410a-8c84-4c67a2b9b5b8",
+"side": "b",
+"map": "00gem_fields",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "65708328-4ca9-43d4-a008-e795888b95b5",
+"side": "b",
+"map": "01shortcut",
+"result": "loss",
+"team": "hello",
+"rank": 13,
+"opp_id": "Trzy Kwaterki"
+},
+{
+"match_id": "9135805d-c845-465a-a234-6e91fa041ded",
+"side": "b",
+"map": "00elkring",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "9ccbc2e7-e13e-48a6-9095-946343942a70",
+"side": "b",
+"map": "01starfish",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "2a535b27-c104-41a5-bf39-f62f3f840470",
+"side": "b",
+"map": "00split",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "542a03f6-5a8a-4474-9a2f-5d6b4f990352",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "5af20f8a-58e1-44cd-a928-b620d0746508",
+"side": "b",
+"map": "00gemfight",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "7d7716b4-0f02-4795-a56d-cc1299c2c4e2",
+"side": "b",
+"map": "01islands",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "3c30d5fa-1b33-4fe4-9b93-edd8a940c773",
+"side": "b",
+"map": "00interlock",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "46719a9a-e98f-4521-a57f-d1023ea6950b",
+"side": "b",
+"map": "00gem_fields",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "0c98bca3-a671-4388-a289-4978ab76cf39",
+"side": "b",
+"map": "00ambush",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "f50c6d4f-999d-41a3-bb4e-cb9c47eeef6a",
+"side": "b",
+"map": "01shortcut",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Pantheon"
+},
+{
+"match_id": "89af2a3b-40b0-448d-b326-2800a06452f3",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "2dddf3d7-d9f7-4af3-9892-f7a1499751b1",
+"side": "b",
+"map": "01hooks",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "6f1cdb35-bf18-46ff-a2b1-ebb292c6937b",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "992bd5e8-d1cc-434b-9a3e-20f81cd9f218",
+"side": "b",
+"map": "00monolith",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "604534f9-9329-43f0-a431-409a616d676f",
+"side": "b",
+"map": "01shortcut",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "1a5540f1-1a77-44ff-b122-96d78f2901e9",
+"side": "b",
+"map": "00fragment",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "hello"
+},
+{
+"match_id": "a1489347-882b-459d-af78-20ab8cdb2a75",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "hello"
+},
+{
+"match_id": "6344c9ec-5d0f-4501-b19c-ed90ec0afb4d",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "hello"
+},
+{
+"match_id": "9d1918af-89c4-4b0f-b3c0-a14dae9ae74c",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "hello"
+},
+{
+"match_id": "e824c0ae-7395-4e21-a02a-347aeb1d8cfc",
+"side": "b",
+"map": "00packs",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "hello"
+},
+{
+"match_id": "a111f760-1fc7-4efa-b1f4-4c027a568e8c",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "f060b56d-787f-4673-a145-103527937209",
+"side": "b",
+"map": "00packs",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "35553a3e-04a6-4fe2-8c86-804e9fb70829",
+"side": "b",
+"map": "00ambush",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "9504e95c-4c07-41c9-815b-b3f23f7a1afb",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "a85b900b-6db1-4874-87fb-dc5d3df961b7",
+"side": "b",
+"map": "01islands",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "ac67680f-0624-4308-9280-4d61151169db",
+"side": "a",
+"map": "00monolith",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "8f4970ae-4921-402e-92c4-8604b5bd08a8",
+"side": "a",
+"map": "00stampede",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "6574c599-aef0-4754-92be-1771fc918947",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "6250af4b-0a48-4da8-8a12-8e45d42f479e",
+"side": "a",
+"map": "01hooks",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "4d97d33b-03b1-4ff8-bf86-28dc5b7094e5",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "fa2f3c73-99ec-4116-92af-eb9712a76261",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "print dont int"
+},
+{
+"match_id": "ee0f5d1d-fbe2-480b-bc32-f389e60684c9",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "print dont int"
+},
+{
+"match_id": "9d0f473a-4f3d-4a44-bd4b-f5871138650e",
+"side": "a",
+"map": "00swirl",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "print dont int"
+},
+{
+"match_id": "a2448de5-d4b7-45dd-aa91-783d7ea9243f",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "print dont int"
+},
+{
+"match_id": "cb9660f4-7263-4c89-a892-e406c082cb81",
+"side": "a",
+"map": "00fragment",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "print dont int"
+},
+{
+"match_id": "14e0ccf2-e116-4563-885c-7ef67fc43d6d",
+"side": "b",
+"map": "01starvation",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "4b4965fa-9cf8-443f-a629-cc64cd08fc77",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "31ecc9df-3d1c-4672-8a0b-737994866758",
+"side": "b",
+"map": "00corners",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "7a0eabfc-632b-48d6-a27b-4cf6cac4b896",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "dcb6123f-9af1-4f1b-89b1-5ad28f9b40cb",
+"side": "b",
+"map": "01fracture",
+"result": "loss",
+"team": "Noobot",
+"rank": 14,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "bca5a70b-9747-498a-b586-ee1cb12765e0",
+"side": "b",
+"map": "01fracture",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "d16436a3-9abf-44cd-840b-f2573865af0e",
+"side": "b",
+"map": "01the_farm",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "21c4d7ad-bba4-4073-8d21-585429730289",
+"side": "b",
+"map": "00great_wall",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "3cd2c8af-c7ed-4196-b933-b02d1bcff620",
+"side": "b",
+"map": "01big_world",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "b8d3e561-e796-45fd-8a91-4c3aed5730ee",
+"side": "b",
+"map": "00packs",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "6ae62e23-1982-417e-83a7-a0b6e35d3b31",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "hello"
+},
+{
+"match_id": "f17a25fd-f558-4d79-b6dc-56dd1212da5a",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "hello"
+},
+{
+"match_id": "50f599de-5ebe-4f2d-990e-38e9c4a340c2",
+"side": "a",
+"map": "01shortcut",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "hello"
+},
+{
+"match_id": "ea4112ca-57a0-43d3-87bb-0f8cfb2dd830",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "hello"
+},
+{
+"match_id": "8d6a7c37-55d9-4f3b-96f2-3aa11a2db8f3",
+"side": "a",
+"map": "01elk_arena",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "hello"
+},
+{
+"match_id": "9a6fb0c7-85e2-42d0-8068-5f1a64c634bf",
+"side": "a",
+"map": "01islands",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "b45f31f2-8415-4a14-b6e2-80152f9f8262",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "bf9067b2-d5bb-4fae-895a-a219524f7291",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "c1f2f305-275a-4ada-b163-a03950a78224",
+"side": "a",
+"map": "00fragment",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "3866f39f-077e-4b40-97f9-1097d0e1d30d",
+"side": "a",
+"map": "00eight",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "73390df9-b1b6-486f-aad3-359e3cd5fc06",
+"side": "a",
+"map": "00gem_fields",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "5fc0782d-d79e-4244-86ef-299cb6bb1400",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "36505df2-84a3-476e-853f-8287c82abfdd",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "56ed56f4-4a91-4abc-8b21-11e75d94afae",
+"side": "a",
+"map": "00swirl",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "abc38f20-bfe6-4b20-9073-5a25d37eceea",
+"side": "a",
+"map": "01yellow_brick_road",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "11a23141-db4c-4347-9605-af74b7669d55",
+"side": "b",
+"map": "00road_of_riches",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "print dont int"
+},
+{
+"match_id": "02ee9525-8aee-4c24-8e8a-b4ea4ed43e2c",
+"side": "b",
+"map": "00ambush",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "print dont int"
+},
+{
+"match_id": "9882cb32-e45f-4f8d-8e85-adb33e42319a",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "print dont int"
+},
+{
+"match_id": "56e31e32-625d-41af-8277-0db319b0123b",
+"side": "b",
+"map": "00gemfight",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "print dont int"
+},
+{
+"match_id": "8dc9257a-742e-4e1a-86bb-0127ee395c39",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "print dont int"
+},
+{
+"match_id": "780333f5-ddf2-47e7-8d00-57e2d3c551d3",
+"side": "b",
+"map": "00gem_fields",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "ed5d36db-4489-4bc6-8615-6884c60607d0",
+"side": "b",
+"map": "00corners",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "a2146335-28ce-44ec-8938-5a35ca5f2e7a",
+"side": "b",
+"map": "01elk_arena",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "5d8a6adb-1c85-4b15-8e95-c82d7dec7c26",
+"side": "b",
+"map": "01gold_rush",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "2dc47080-ca93-416d-8641-008b2e191437",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "7ac4f816-65a2-42a7-86f4-419cafd8c17e",
+"side": "a",
+"map": "01corridors",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "b642a8a4-954d-468d-9440-47010e5c9a6c",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "2e8361e1-3271-4621-ae57-262252a53a11",
+"side": "a",
+"map": "00interlock",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "6f85a317-78e6-4e6c-be8f-4a2ad7394b7b",
+"side": "a",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "8dd56b1c-d1e5-4323-9b23-fa7ef6a34b72",
+"side": "a",
+"map": "00great_wall",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "14e0ccf2-e116-4563-885c-7ef67fc43d6d",
+"side": "a",
+"map": "01starvation",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Noobot"
+},
+{
+"match_id": "4b4965fa-9cf8-443f-a629-cc64cd08fc77",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Noobot"
+},
+{
+"match_id": "31ecc9df-3d1c-4672-8a0b-737994866758",
+"side": "a",
+"map": "00corners",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Noobot"
+},
+{
+"match_id": "7a0eabfc-632b-48d6-a27b-4cf6cac4b896",
+"side": "a",
+"map": "00quadrants",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Noobot"
+},
+{
+"match_id": "dcb6123f-9af1-4f1b-89b1-5ad28f9b40cb",
+"side": "a",
+"map": "01fracture",
+"result": "win",
+"team": "EMPEROR Tung",
+"rank": 15,
+"opp_id": "Noobot"
+},
+{
+"match_id": "6c312d1d-6a21-445c-b9d2-c3a0dd6d513e",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "f178b2ae-5555-4e48-8297-1f6955893b4d",
+"side": "a",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "156973d9-12d4-4c5e-b62f-8bff39f05073",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "f91fc93f-8780-4820-8d45-6c2d54ef9d69",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "6bad881d-30fa-45ec-99ff-000db6030001",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "a3b0df2b-2d6a-4ca8-b823-e99c044c0307",
+"side": "a",
+"map": "00expanse",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "107eaae6-81c9-4563-85b8-68c79514c04a",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "464122ea-7a4f-4102-833f-be701ca33ecf",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "a4d7622a-e97d-437e-824c-2dcbdedd8ddf",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "376cc40a-f22a-4268-af13-20903b4b4ab8",
+"side": "a",
+"map": "01boss_battle",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Ad Astra"
+},
+{
+"match_id": "765a7fff-7590-4c8e-aa45-9ad9b38351c2",
+"side": "a",
+"map": "00expanse",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "f214f8a6-53e9-4c25-b6e1-743c0e6a46af",
+"side": "a",
+"map": "01gold_rush",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "c3c75cdf-73ec-44f1-a07f-ac33aee5e09f",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "2d5ca8fc-4e08-46b8-a1c5-45f2d43139dd",
+"side": "a",
+"map": "00monolith",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "8acc4194-ab2c-4c9d-9171-29cb5a85af65",
+"side": "a",
+"map": "00rows",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "25c03ade-4920-4304-bdce-2c22d85e44b6",
+"side": "b",
+"map": "00rows",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "43752ab5-fe51-4e90-b378-453e38f22354",
+"side": "b",
+"map": "01hooks",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "c0f73984-f719-4441-a366-a6bfe23a488a",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "da3aaf2c-4e00-4446-8df0-3ab0bae52299",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "134cdaa4-2497-41bc-97ea-d348e13fc24b",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "dadd1062-954b-4c3c-838e-34744d1fe9b9",
+"side": "a",
+"map": "00corners",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "bd968124-d399-4f0b-8c3d-30b98a5e14b1",
+"side": "a",
+"map": "00lost_world",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "c1a2b671-f91f-4371-9730-bc0fa3f751f6",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "66e67cc0-2ee5-4802-8b58-a99c93ac0641",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "1791c78b-bf5c-4355-bc8b-08e9f1149be7",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "207ecaf2-206f-4c94-a658-d34c011ec1f6",
+"side": "a",
+"map": "00contest",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "d46cfe84-135c-4569-b3be-40376ade9843",
+"side": "a",
+"map": "00interlock",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "18dfaf64-bb06-4a67-b429-09de67dd2690",
+"side": "a",
+"map": "00fragment",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "9f85beab-7d68-4afa-8533-8e6a9fc0c896",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "5a6329c3-46e5-466d-9bff-c6d6949e361c",
+"side": "a",
+"map": "00ambush",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "d8c173f1-5f35-421d-8d3b-1667f8571228",
+"side": "a",
+"map": "00great_wall",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "603c9306-3cfb-44c5-a476-9bb329c4fa54",
+"side": "a",
+"map": "00stampede",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "40c3e662-2e9e-4d35-ae97-a7d8a9911a84",
+"side": "a",
+"map": "00lost_world",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "f675bf95-41d9-4f91-a974-c644013118c8",
+"side": "a",
+"map": "01islands",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "7f39e681-6664-4ad9-aeaa-a076d35f40c2",
+"side": "a",
+"map": "00swirl",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "c6fdc57f-c602-4036-a043-75b7c213f185",
+"side": "a",
+"map": "01concentrated_wealth",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "11062a15-9e2b-4d9e-83cd-f589c0757169",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "32e5237c-3088-4f7b-8947-f7ab1a7de85f",
+"side": "a",
+"map": "01starvation",
+"result": "win",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "8ce06649-7b44-448c-a6a7-547746b085cb",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "fea9d61c-e1ac-4e3d-b070-615c01d69b97",
+"side": "a",
+"map": "00gemfight",
+"result": "loss",
+"team": "Tartarus",
+"rank": 16,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "16a892cd-5fc4-4295-a717-da6693371a08",
+"side": "a",
+"map": "01corridors",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "e9b4db30-cd84-4c14-b9f6-a87e3a0793da",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "dcd8a486-2c4e-42b1-8d12-111708c48e29",
+"side": "a",
+"map": "00lost_world",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "d1f78587-5ef9-43c3-8f98-a8d2457e2a58",
+"side": "a",
+"map": "00pilgrimage",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "87eb6537-b0bc-4fd3-887a-7810996c74cd",
+"side": "a",
+"map": "00elkring",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "new team(4)"
+},
+{
+"match_id": "99d36758-87f0-45f4-8de5-52b0317ef5fe",
+"side": "a",
+"map": "00lanes",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "347a8cc5-cc21-483e-8d3c-771d24be1b3a",
+"side": "a",
+"map": "00ambush",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "ace3a6b5-58b2-42b2-96a2-b334a4f7c664",
+"side": "a",
+"map": "01corridors",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "51197954-2ed9-418c-b3f9-545073250c9d",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "075d55b7-658b-47cb-ae27-59c0bc0f8ca0",
+"side": "a",
+"map": "01fracture",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "43202fb9-fa4a-4e97-9fd6-de3e6981dbeb",
+"side": "b",
+"map": "01starvation",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "hello"
+},
+{
+"match_id": "cce82fc6-b0a5-4f36-9b5c-a2b773ab4484",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "hello"
+},
+{
+"match_id": "90483afc-330c-44fa-ad95-db5635d8ebf0",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "hello"
+},
+{
+"match_id": "749c21b2-621e-4467-aed2-22cb1db8863b",
+"side": "b",
+"map": "00corners",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "hello"
+},
+{
+"match_id": "7fdc2a72-48a0-4c11-918a-c15846331ac8",
+"side": "b",
+"map": "01the_farm",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "hello"
+},
+{
+"match_id": "73390df9-b1b6-486f-aad3-359e3cd5fc06",
+"side": "b",
+"map": "00gem_fields",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "5fc0782d-d79e-4244-86ef-299cb6bb1400",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "36505df2-84a3-476e-853f-8287c82abfdd",
+"side": "b",
+"map": "00quadrants",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "56ed56f4-4a91-4abc-8b21-11e75d94afae",
+"side": "b",
+"map": "00swirl",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "abc38f20-bfe6-4b20-9073-5a25d37eceea",
+"side": "b",
+"map": "01yellow_brick_road",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "8c77c672-e0e5-4e2d-a4ef-16036accd157",
+"side": "b",
+"map": "00rows",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "ce7c10b7-469a-4051-a6e6-ede53c1d7851",
+"side": "b",
+"map": "00fragment",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "F\u00fcrFortnite"
+},
+{
+"match_id": "b50c7c91-42e0-4a85-b42e-b1a777bc66da",
+"side": "b",
+"map": "00fragment",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "BBL"
+},
+{
+"match_id": "73876e10-d31e-4ff5-8643-73784553b7ce",
+"side": "b",
+"map": "01corridors",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "BBL"
+},
+{
+"match_id": "745a764e-e170-48f0-8c3d-a8f5bbde3066",
+"side": "a",
+"map": "00gemfight",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "e2a6d6dd-121c-4e4a-a6f7-ad0166b9e582",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "69bdb1b6-5439-4fbb-9976-4a94e6d5bb4e",
+"side": "a",
+"map": "01big_world",
+"result": "win",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "22e45049-a8fe-4df3-a2ab-fcbddae6b41e",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "loss",
+"team": "NEETCoders",
+"rank": 17,
+"opp_id": "the ruliad"
+},
+{
+"match_id": "bca5a70b-9747-498a-b586-ee1cb12765e0",
+"side": "a",
+"map": "01fracture",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "d16436a3-9abf-44cd-840b-f2573865af0e",
+"side": "a",
+"map": "01the_farm",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "21c4d7ad-bba4-4073-8d21-585429730289",
+"side": "a",
+"map": "00great_wall",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "3cd2c8af-c7ed-4196-b933-b02d1bcff620",
+"side": "a",
+"map": "01big_world",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "b8d3e561-e796-45fd-8a91-4c3aed5730ee",
+"side": "a",
+"map": "00packs",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "43f2af4f-d822-47ff-8cc0-8c21d87f4bc7",
+"side": "a",
+"map": "00gemfight",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "3fb7e4b5-4174-45e4-aae3-2f993bafa85d",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "b0ea4b14-6267-4e6e-98f0-207071cbc774",
+"side": "a",
+"map": "00elkring",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "a2be1309-d80c-4174-b3aa-dc000639c4fe",
+"side": "a",
+"map": "00monolith",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "2b68241f-46aa-4f1a-adad-33da8202bb6b",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "339c73fa-ee33-49ea-9ab8-41958a955e7e",
+"side": "b",
+"map": "00lost_world",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "722c623f-c066-4775-983a-c58beb59d539",
+"side": "b",
+"map": "00split",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "6571e481-533d-4441-94a4-4f167aa52797",
+"side": "b",
+"map": "00expanse",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "7bd04c1e-a1cc-4d7d-be9c-8f1c3e0e9bac",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "f7b38804-d617-4261-ac83-8b09eeb8a461",
+"side": "b",
+"map": "00stampede",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Sponge(Albert and Bob)"
+},
+{
+"match_id": "25c03ade-4920-4304-bdce-2c22d85e44b6",
+"side": "a",
+"map": "00rows",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "43752ab5-fe51-4e90-b378-453e38f22354",
+"side": "a",
+"map": "01hooks",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "c0f73984-f719-4441-a366-a6bfe23a488a",
+"side": "a",
+"map": "01broken_curve",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "da3aaf2c-4e00-4446-8df0-3ab0bae52299",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "134cdaa4-2497-41bc-97ea-d348e13fc24b",
+"side": "a",
+"map": "00collision",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "8c77c672-e0e5-4e2d-a4ef-16036accd157",
+"side": "a",
+"map": "00rows",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "ce7c10b7-469a-4051-a6e6-ede53c1d7851",
+"side": "a",
+"map": "00fragment",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "97151313-5d15-4dc9-bf5b-e1aa382b35a4",
+"side": "b",
+"map": "01broken_curve",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "hello"
+},
+{
+"match_id": "39beaded-4217-4204-ba92-f36675e2a538",
+"side": "b",
+"map": "01islands",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "hello"
+},
+{
+"match_id": "a2ba3e00-0822-421f-b9d5-887dc6ab0add",
+"side": "b",
+"map": "00rows",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "hello"
+},
+{
+"match_id": "435b24ec-18da-43a4-a5b6-ff9d441c91a4",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "hello"
+},
+{
+"match_id": "04e6fae6-7792-49f0-aae1-de9a6c55730a",
+"side": "b",
+"map": "00split",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "hello"
+},
+{
+"match_id": "26f4bee5-0ecc-46b7-92b1-eba78bf44a66",
+"side": "b",
+"map": "01starfish",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "1d6c436f-1c3b-4295-9188-e2f55b5a2d5b",
+"side": "b",
+"map": "01boss_battle",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "eba2a1cb-071c-418f-a0c2-31826f40140a",
+"side": "b",
+"map": "00great_wall",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "6064c2eb-b7fd-46ee-95f2-8a94fc54431e",
+"side": "b",
+"map": "00elkring",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "8d76ce4a-6d51-4249-8e4c-eb1b00b10dc1",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "ea5dfcf4-4007-4ef5-9264-9834f84bac85",
+"side": "a",
+"map": "00great_wall",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "2f09a92f-0dac-48a5-9c9d-1a7b73967650",
+"side": "a",
+"map": "01shortcut",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "c8521594-207f-405a-98de-314bcfcc4118",
+"side": "a",
+"map": "01broken_curve",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "16163e5a-d3d1-40c0-95cd-ad6af8099948",
+"side": "a",
+"map": "01elk_arena",
+"result": "loss",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "9c785bf6-d159-4ffa-8e2f-126e16a83cfb",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "F\u00fcrFortnite",
+"rank": 18,
+"opp_id": "Zarzorki"
+},
+{
+"match_id": "3ba73f73-a3fa-45ba-9c8f-114a59c1cbe2",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "hello"
+},
+{
+"match_id": "11f51ae1-56c9-4e18-a7eb-e10e0fe3125c",
+"side": "a",
+"map": "00stampede",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "hello"
+},
+{
+"match_id": "7c6acc94-8a2c-4911-8611-fb25e353cbd8",
+"side": "a",
+"map": "01big_world",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "hello"
+},
+{
+"match_id": "22890a4d-c7bf-4828-a379-b19de42e18e0",
+"side": "a",
+"map": "00lost_world",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "hello"
+},
+{
+"match_id": "3ee5bb10-7c74-4431-988f-e05d9f883e5e",
+"side": "a",
+"map": "01elk_arena",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "hello"
+},
+{
+"match_id": "a3b0df2b-2d6a-4ca8-b823-e99c044c0307",
+"side": "b",
+"map": "00expanse",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "107eaae6-81c9-4563-85b8-68c79514c04a",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "464122ea-7a4f-4102-833f-be701ca33ecf",
+"side": "b",
+"map": "00gem_fields",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "a4d7622a-e97d-437e-824c-2dcbdedd8ddf",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "376cc40a-f22a-4268-af13-20903b4b4ab8",
+"side": "b",
+"map": "01boss_battle",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "9a6fb0c7-85e2-42d0-8068-5f1a64c634bf",
+"side": "b",
+"map": "01islands",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "b45f31f2-8415-4a14-b6e2-80152f9f8262",
+"side": "b",
+"map": "01broken_curve",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "bf9067b2-d5bb-4fae-895a-a219524f7291",
+"side": "b",
+"map": "01the_farm",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "c1f2f305-275a-4ada-b163-a03950a78224",
+"side": "b",
+"map": "00fragment",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "3866f39f-077e-4b40-97f9-1097d0e1d30d",
+"side": "b",
+"map": "00eight",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "3e6e1436-925e-4d0b-8348-d7d9d1395b3c",
+"side": "b",
+"map": "01starvation",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "dee48843-b3cd-41c6-9775-4a0473bc7cf7",
+"side": "b",
+"map": "00packs",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "f513f6e4-70e3-4c88-b0d1-f83c12f7f0cc",
+"side": "b",
+"map": "00swirl",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "b5eb857e-2256-4a20-8d08-4716f97a7fd2",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "7588c112-a576-4455-84e9-e909c6b96683",
+"side": "b",
+"map": "00great_wall",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "a111f760-1fc7-4efa-b1f4-4c027a568e8c",
+"side": "a",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Noobot"
+},
+{
+"match_id": "f060b56d-787f-4673-a145-103527937209",
+"side": "a",
+"map": "00packs",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Noobot"
+},
+{
+"match_id": "35553a3e-04a6-4fe2-8c86-804e9fb70829",
+"side": "a",
+"map": "00ambush",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Noobot"
+},
+{
+"match_id": "9504e95c-4c07-41c9-815b-b3f23f7a1afb",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Noobot"
+},
+{
+"match_id": "a85b900b-6db1-4874-87fb-dc5d3df961b7",
+"side": "a",
+"map": "01islands",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Noobot"
+},
+{
+"match_id": "afdffafc-6b1f-49c8-ac9c-c09ef779944b",
+"side": "b",
+"map": "01shortcut",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "23ff8f2b-12cb-432d-8441-21d827696214",
+"side": "b",
+"map": "00corners",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "60a157c0-993e-4b8c-b1b1-cb0a64d00ae5",
+"side": "b",
+"map": "01fracture",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "cc712c87-b306-499b-acb8-4ce648d1de42",
+"side": "b",
+"map": "01big_world",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "00004979-4a03-4b82-9e84-3fd305a093fa",
+"side": "b",
+"map": "00road_of_riches",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "16bdfa06-dc7a-49ce-919a-925b0e6a8ac7",
+"side": "b",
+"map": "01fracture",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "249ccfec-357b-42b8-b4cd-c759b00c5d6e",
+"side": "b",
+"map": "00contest",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "2f11a21f-5c8d-4b81-9e2f-4b7da1853659",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "66d78af4-2e8c-4c3d-9709-b1e4cd8c2b04",
+"side": "b",
+"map": "00monolith",
+"result": "win",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "1983cb85-0ae7-4047-aeb5-bfb58352fc34",
+"side": "b",
+"map": "00lost_world",
+"result": "loss",
+"team": "Ad Astra",
+"rank": 19,
+"opp_id": "Let's LARP again"
+},
+{
+"match_id": "25885567-f607-40f0-8c76-75138d7aec3d",
+"side": "a",
+"map": "00split",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "subscribe to caterpillow"
+},
+{
+"match_id": "2e22c34e-a5b9-4f81-87c5-d48d654d7a18",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "subscribe to caterpillow"
+},
+{
+"match_id": "8a4dc1dd-d4c3-4948-bcdc-69cb3019a76f",
+"side": "a",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "subscribe to caterpillow"
+},
+{
+"match_id": "e3d0e233-6970-4e30-84ae-55790db71d7a",
+"side": "a",
+"map": "01elk_arena",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "subscribe to caterpillow"
+},
+{
+"match_id": "4ddcc5af-99e9-422e-b1ba-03fe40993c06",
+"side": "a",
+"map": "00packs",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "subscribe to caterpillow"
+},
+{
+"match_id": "43b2822e-6423-400e-939f-e899b1bcd0ef",
+"side": "a",
+"map": "00great_wall",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "aff69368-d0c6-4193-93fd-2c7f57c9de96",
+"side": "a",
+"map": "00packs",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "34baf0f5-afbc-4eb6-9369-2d2783175c65",
+"side": "a",
+"map": "01elk_arena",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "d1d635a8-adc5-4d37-8fea-f996ea425eb1",
+"side": "a",
+"map": "00quadrants",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "1d165704-6ee0-4081-a55b-c5ee57f356ef",
+"side": "a",
+"map": "00contest",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "dromedaries"
+},
+{
+"match_id": "ee6d11ad-eaff-43c9-838c-6608b83ed863",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "7ba700b2-2bd3-4383-92a4-afea71703e00",
+"side": "b",
+"map": "00expanse",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "2ca1f2ee-5348-40c8-a813-cf4925262520",
+"side": "b",
+"map": "01starvation",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "93bbabf3-3f69-4d1a-af84-3ed80dd7917a",
+"side": "b",
+"map": "00swirl",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "1e0103e8-6f28-4611-b95b-b42f4e07ed6b",
+"side": "b",
+"map": "00corners",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "\u3072\u306a\u306a\u30fc"
+},
+{
+"match_id": "ddd6eec7-466f-4a42-8fb7-da7187a6e6cf",
+"side": "a",
+"map": "01boss_battle",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "99a58d95-a6e7-47e4-8d89-6aa69027abb6",
+"side": "a",
+"map": "00gem_fields",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "f58e93b0-774e-438d-9cb8-ed45a3fdb091",
+"side": "a",
+"map": "01fracture",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "f1343038-c63e-4796-9839-9f7500362e63",
+"side": "a",
+"map": "00eight",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "2941fc6c-0335-4672-aae8-ff044b54ddc4",
+"side": "a",
+"map": "00great_wall",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Nanyang Technological University"
+},
+{
+"match_id": "22290063-a464-4254-83e7-b74dccd58409",
+"side": "b",
+"map": "00lost_world",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EggsAfter11AM"
+},
+{
+"match_id": "ba6fe76f-d4f8-421e-84df-bdc866c69414",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EggsAfter11AM"
+},
+{
+"match_id": "1a218080-2f6c-465e-b3c2-220a86e3891b",
+"side": "b",
+"map": "01corridors",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EggsAfter11AM"
+},
+{
+"match_id": "4333e2c5-bf52-4530-9659-53e1f152bae9",
+"side": "b",
+"map": "00quadrants",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EggsAfter11AM"
+},
+{
+"match_id": "b76151aa-2e86-4bfb-9d78-9e9a00ac0458",
+"side": "b",
+"map": "00swirl",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EggsAfter11AM"
+},
+{
+"match_id": "207ecaf2-206f-4c94-a658-d34c011ec1f6",
+"side": "b",
+"map": "00contest",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "d46cfe84-135c-4569-b3be-40376ade9843",
+"side": "b",
+"map": "00interlock",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "18dfaf64-bb06-4a67-b429-09de67dd2690",
+"side": "b",
+"map": "00fragment",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "9f85beab-7d68-4afa-8533-8e6a9fc0c896",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "5a6329c3-46e5-466d-9bff-c6d6949e361c",
+"side": "b",
+"map": "00ambush",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "Tartarus"
+},
+{
+"match_id": "7ac4f816-65a2-42a7-86f4-419cafd8c17e",
+"side": "b",
+"map": "01corridors",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "b642a8a4-954d-468d-9440-47010e5c9a6c",
+"side": "b",
+"map": "00collision",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "2e8361e1-3271-4621-ae57-262252a53a11",
+"side": "b",
+"map": "00interlock",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "6f85a317-78e6-4e6c-be8f-4a2ad7394b7b",
+"side": "b",
+"map": "00pilgrimage",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "8dd56b1c-d1e5-4323-9b23-fa7ef6a34b72",
+"side": "b",
+"map": "00great_wall",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "EMPEROR Tung"
+},
+{
+"match_id": "745a764e-e170-48f0-8c3d-a8f5bbde3066",
+"side": "b",
+"map": "00gemfight",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "e2a6d6dd-121c-4e4a-a6f7-ad0166b9e582",
+"side": "b",
+"map": "00reverse_spiral",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "69bdb1b6-5439-4fbb-9976-4a94e6d5bb4e",
+"side": "b",
+"map": "01big_world",
+"result": "loss",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "NEETCoders"
+},
+{
+"match_id": "22e45049-a8fe-4df3-a2ab-fcbddae6b41e",
+"side": "b",
+"map": "00rushbait_v2",
+"result": "win",
+"team": "the ruliad",
+"rank": 20,
+"opp_id": "NEETCoders"
+}
+]
