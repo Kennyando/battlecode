@@ -556,3 +556,38 @@ The opening is quicker (gold by round 50 +38%, more of our half farmed in
 rounds 0-200, respawned groups re-cleared 7 rounds sooner), but it fades:
 gems by round 200 are lower, rounds 200-500 are unchanged, and deaths and
 banking are the same. Not better than v31.
+
+# v36-v40: shopping, camp dashes, lone waits (2026-10-25)
+
+ab.py, 6 seeds x 8 maps (v38-v40: 9, with 00reverse-spiral) x v22/v27 x
+both sides, to round 500; difference per game against the base named.
+
+- **Recalls already staggered.** In the 30 traced games, when one of our
+  champions gets home no teammate is there 88% of the time (top 20: 78%),
+  and 9% of our trips home leave a camp fight with a monster awake (8%).
+  They go home 17.6 times a game to v31's 7.7: smaller, more frequent
+  buys.
+- **v36** (v35, shop_gold 258 -> 150, no recall next to an awake monster):
+  gems -10.8 +- 5.7, banked -11.2 +- 5.9, gold -59 +- 56, deaths +0.0
+  (tune.py score -0.12). More trips home cost more than smaller buys gain;
+  the top teams can afford them because they earn twice the gold.
+- **v37** (v36 + v34's travel dash, no enemy in sight, camp walks only):
+  gems +18.6 +- 6.6, banked +15.1 +- 6.2, gold +40 +- 62, deaths +0.5 +- 0.2
+  (+7%; v33/v34, which also dashed to altars: +12-18%). Score +0.36, the
+  first positive in this series.
+- **v38** (v37, give up after lonely_give_up_turns (6) at a live group no
+  teammate claims; v31-v37 waited give_up_turns, 48). From a server game
+  on 00reverse_spiral where Marcella stood 34 rounds alone at a two-wolf
+  group: choose_camp counts dead, banking and recalling allies as free to
+  come. Against v37: gems +6.1 +- 3.7, banked +5.1 +- 3.6, deaths -0.0,
+  score +0.09. **Best version; submitted 2026-10-25.**
+- **v39** (v38, danger_penalty 27 -> 108): gems -18.4 +- 6.5, gold
+  -194 +- 60, deaths +0.6 +- 0.2 (+8%), score -0.55. Avoiding camps near
+  sightings means longer walks and more fights, not fewer; run4's 27 stays.
+- **v40** (v38, lonely_give_up_turns 0): gold -147 +- 36, gems -11.9 +- 4.6,
+  deaths +0.5 +- 0.2, score -0.43. Teammates often claim a group a few turns
+  after the first champion arrives; leaving at once also puts the group on
+  its 92-round cooldown.
+
+v38 still carries v36's shop_gold 150, which cost ~11 gems on its own;
+v38 with 258 is untested.
