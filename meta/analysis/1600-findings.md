@@ -449,3 +449,64 @@ groups easy detours, which may explain gold up and gems down (not checked
 clear by clear). Deaths didn't move on the server (locally -11%), and kills
 traded back are still 5%. The opponents also farmed ~10% more gold than in v28's
 batch, so part of the comparison is the opponents.
+
+# The top 20's drafts and builds (800 ranked games, 2026-10-24)
+
+`scripts/scrape_drafts.py --top 20 --matches 40` (`meta/drafts-20261024-1427.json`),
+`scripts/builds.py` (`top20-builds-20261024.txt`, against v31's batch).
+
+- Drafts: their most common line-ups by team size are ours for 5 picks
+  (HoR, Marcella, Ryth, Vendetta, Vesper Vale, 37%) and 4 picks (no
+  Vendetta, 34%); for 3 picks theirs is HoR + Marcella + Vesper Vale (35%),
+  ours HoR + Ryth + Vesper Vale. Tavi is up to 23% of drafts (+9).
+- Builds: Vesper Vale, Ryth and Vendetta open as ours. Per emblem slot,
+  their most common Marcella (Treasure Focus > Durability Health > Bruiser
+  Focus) and a top-3 Heart of Ruin are ours too; Health-first openings are
+  close behind. The difference is volume: by round 500 their Vesper Vale
+  has 4.9 emblems to our 2.1, and they buy several shards at a time.
+
+# How the top teams farm, turn by turn (30 replays, 2026-10-24)
+
+`scripts/replay_trace/` reads server replays through the visualiser's
+engine (positions every round, every move, attack and cast). Games:
+Intercontinental Fish vs Univardisty of Shingtonwash, Mite vs procless,
+willow best girl vs prism best girl (15 games, both sides), and 15 of
+v31's batch games on similar maps (`replay-trace-20261024/`). Rounds 1-500.
+
+| share of champion turns | top 20 | v31 | v31's opponents |
+|---|---|---|---|
+| hitting camps | 20% | 13% | 16% |
+| walking | 56% | 45% | 49% |
+| idle / waiting | 7% | 16% | 14% |
+| dead | 7% | 20% | 13% |
+
+- Splitting is the same: ~4 champions out in 2.5 clusters, split 3+ ways
+  44-47% of rounds, about half of clears solo.
+- They farm their own half: 77% of camp hits (v31 58%; middle 19% / 35%).
+- They kill camps ~15% faster per champion (68 health per round per
+  helper against 59) and clear 23 groups a game to our 19.5.
+- They dash to travel. Casts per 100 turns alive: Vesper Vale's dash 7.1
+  (ours 1.1), Vendetta's 7.8 (0.6), 81-82% of them away from enemies and
+  camp fights; Heart of Ruin's 9.8 (4.2), 53% travel (ours 82% onto camps).
+  Overall they cast 246 abilities a game, we 120.
+- Mite and willow best girl start a recall on most turns and still act.
+
+## Travel dashes: v33 and v34 (not kept)
+
+ab.py, 192 games each against v31 (difference per game):
+
+| | v33 (dash when ready) | v34 (only with no enemy in sight) |
+|---|---|---|
+| gems collected | +29 +- 9 | +23 +- 10 |
+| gems banked | +21 +- 10 | +16 +- 11 |
+| gold | +169 +- 88 | +126 +- 79 |
+| deaths | +1.3 +- 0.3 (+18%) | +0.9 +- 0.3 (+12.5%) |
+| deaths to champions per game (v31 5.8) | 7.4 | 6.7 |
+| tune.py score | -0.03 | -0.06 |
+
+Both farm more and die more; neither beats v31 once deaths count. v34
+never dashes with an enemy in view and still dies more, so the dash being
+on cooldown in a fight is only part of it (arriving at contested camps
+sooner is a guess, not checked). v33 and v34 also stop scout_ward acting
+on a turn a tribute or recall starts (engine error 35, 4 a game with
+dashes).

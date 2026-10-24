@@ -1,0 +1,68 @@
+== Drafts (share of games with the champion)
+  champion             top20       v31
+  Vesper Vale            93%      100%
+  Marcella               86%       83%
+  Heart of Ruin          77%      100%
+  Ryth                   64%      100%
+  Vendetta               61%       65%
+  Tavi                   23%        0%
+  Prism                  16%        0%
+  Willow                 13%        0%
+  Varg                   11%        0%
+  Cassi                   6%        0%
+  Issac                   6%        0%
+  Stellar                 2%        0%
+  Ren                     1%        0%
+
+  top20 (799 games), most common line-ups:
+     25%  Heart of Ruin + Marcella + Ryth + Vendetta + Vesper Vale
+      7%  Marcella + Ryth + Tavi + Vendetta + Vesper Vale
+      6%  Heart of Ruin + Marcella + Ryth + Vesper Vale
+      5%  Heart of Ruin + Marcella + Vesper Vale
+
+  v31 (250 games), most common line-ups:
+     65%  Heart of Ruin + Marcella + Ryth + Vendetta + Vesper Vale
+     18%  Heart of Ruin + Marcella + Ryth + Vesper Vale
+     17%  Heart of Ruin + Ryth + Vesper Vale
+
+== Builds per champion (shards bought by round 500)
+
+  Vesper Vale
+    top20   stat: Strength 73%, Health 27%
+            kind: Bruiser 46%, Treasure 15%, Power 13%, Durability 12%, Jungle 11%
+            first emblem median round 164; first three: Treasure Strength > Jungle Strength > Bruiser Health (10%)
+    v31     stat: Strength 73%, Health 27%
+            kind: Treasure 37%, Jungle 27%, Bruiser 26%, Durability 10%
+            first emblem median round 230; first three: Treasure Strength > Jungle Strength > Bruiser Health (53%)
+
+  Marcella
+    top20   stat: Focus 39%, Health 35%, Strength 26%
+            kind: Bruiser 46%, Treasure 17%, Jungle 15%, Durability 11%, Monster 5%
+            first emblem median round 214; first three: Treasure Health > Jungle Strength > Bruiser Health (7%)
+    v31     stat: Focus 75%, Health 25%
+            kind: Treasure 39%, Bruiser 36%, Durability 25%
+            first emblem median round 293; first three: Treasure Focus > Durability Health > Bruiser Focus (42%)
+
+  Heart of Ruin
+    top20   stat: Focus 59%, Health 39%, Strength 2%
+            kind: Bruiser 27%, Treasure 26%, Jungle 21%, Durability 13%, Power 8%
+            first emblem median round 258; first three: Treasure Health > Jungle Focus > Bruiser Health (8%)
+    v31     stat: Focus 85%, Health 15%
+            kind: Treasure 44%, Jungle 29%, Durability 15%, Bruiser 11%, Power 1%
+            first emblem median round 280; first three: Treasure Focus > Durability Health > Jungle Focus (29%)
+
+  Ryth
+    top20   stat: Health 68%, Strength 31%, Focus 0%
+            kind: Treasure 28%, Bruiser 27%, Jungle 25%, Durability 15%, Power 2%
+            first emblem median round 331; first three: Treasure Health > Jungle Strength > Bruiser Health (20%)
+    v31     stat: Health 70%, Strength 30%
+            kind: Treasure 51%, Jungle 28%, Bruiser 16%, Durability 5%
+            first emblem median round 322; first three: Treasure Health > Jungle Strength > Bruiser Health (54%)
+
+  Vendetta
+    top20   stat: Strength 57%, Health 43%
+            kind: Bruiser 31%, Treasure 26%, Jungle 21%, Durability 15%, Power 4%
+            first emblem median round 231; first three: Treasure Health > Jungle Strength > Bruiser Health (15%)
+    v31     stat: Health 70%, Strength 30%
+            kind: Treasure 54%, Jungle 28%, Bruiser 13%, Durability 5%
+            first emblem median round 348; first three: Treasure Health > Jungle Strength > Bruiser Health (59%)

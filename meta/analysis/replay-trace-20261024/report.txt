@@ -1,0 +1,169 @@
+
+######## Intercontinental Fish (5 team-games, rounds 1-500)
+  turns: walking 67%, hitting camp 18%, idle / waiting 6%, dead 4%, channel (recall/tribute) 4%, fighting champion 1%
+  recall starts per game 23
+  camp hits per game 606: basic attacks 85%, abilities 15%; on own half 88%, middle 10%, enemy half 2%
+  ability casts per game 280: on camps 31%, on champions 4%, other (self/ally/ground) 65%
+  out on the map: 4.8 champions in 2.4 clusters on average; split 3+ ways 40% of rounds
+  clears per game 18.6; per clear: median 8 rounds from first hit, helpers 2.7 (solo 38%)
+  time to clear by helpers: 1: 3 rounds (35), 2: 8 rounds (13), 3+: 15 rounds (45)
+  kill speed on groups of 1000+ health: median 61 health per round per helper, 196 per round in all (49 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Vesper Vale      26%    51%     9%     2%     7% | 12.2 (0.3)
+    Heart of Ruin    18%    67%     7%     2%     2% | 12.5 (4.4)
+    Vendetta         20%    63%     8%     1%     2% | 12.5 (4.0)
+    Cassi            16%    73%     3%     0%     5% |  6.5 (4.8)
+    Issac            14%    74%     3%     0%     5% | 10.8 (2.1)
+    Varg             18%    70%     4%     0%     6% |  5.7 (4.5)
+    Ryth              7%    84%     5%     2%     0% |  7.0 (3.8)
+
+######## Univardisty of Shingtonwash (5 team-games, rounds 1-500)
+  turns: walking 59%, hitting camp 19%, idle / waiting 10%, dead 6%, channel (recall/tribute) 5%, fighting champion 1%
+  recall starts per game 23
+  camp hits per game 569: basic attacks 82%, abilities 18%; on own half 96%, middle 3%, enemy half 1%
+  ability casts per game 237: on camps 43%, on champions 3%, other (self/ally/ground) 55%
+  out on the map: 4.0 champions in 2.8 clusters on average; split 3+ ways 58% of rounds
+  clears per game 22.2; per clear: median 9 rounds from first hit, helpers 1.8 (solo 56%)
+  time to clear by helpers: 1: 4 rounds (62), 2: 19 rounds (19), 3+: 18 rounds (30)
+  kill speed on groups of 1000+ health: median 52 health per round per helper, 134 per round in all (59 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Vesper Vale      22%    56%    10%     2%     6% | 10.7 (0.8)
+    Ryth             17%    58%    10%     1%     8% |  6.8 (5.5)
+    Varg             15%    54%    10%     1%    16% | 13.6 (4.0)
+    Heart of Ruin    34%    51%     7%     3%     0% | 21.6 (9.3)
+    Prism            19%    63%    15%     0%     0% |  9.9 (9.0)
+    Willow           16%    47%    15%     1%    18% |  4.0 (0.5)
+    Ren              13%    64%    10%     0%     6% |  6.9 (3.0)
+    Marcella         20%    62%    12%     0%     0% |  8.0 (6.4)
+    Cassi            23%    69%     6%     0%     0% |  8.8 (6.6)
+    Issac            38%    51%     4%     0%     0% | 12.4 (4.6)
+    Stellar           4%    82%     8%     0%     0% |  4.0 (3.8)
+    Vendetta         13%    78%     3%     0%     0% |  7.8 (2.2)
+    Tavi             17%    67%    11%     3%     0% |  7.4 (1.8)
+
+######## Mite (5 team-games, rounds 1-500)
+  turns: walking 52%, hitting camp 21%, channel (recall/tribute) 13%, dead 6%, fighting champion 5%, idle / waiting 2%
+  recall starts per game 1916
+  camp hits per game 647: basic attacks 86%, abilities 14%; on own half 62%, middle 36%, enemy half 2%
+  ability casts per game 252: on camps 35%, on champions 15%, other (self/ally/ground) 50%
+  out on the map: 2.0 champions in 1.7 clusters on average; split 3+ ways 0% of rounds
+  clears per game 25.0; per clear: median 10 rounds from first hit, helpers 2.0 (solo 42%)
+  time to clear by helpers: 1: 5 rounds (53), 2: 12 rounds (38), 3+: 12 rounds (34)
+  kill speed on groups of 1000+ health: median 78 health per round per helper, 169 per round in all (92 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Vesper Vale      29%    47%     3%     4%     5% | 13.0 (1.4)
+    Marcella         20%    62%     1%     4%     0% |  7.9 (5.4)
+    Vendetta         19%    49%     4%     7%     5% | 13.1 (3.6)
+    Ryth             14%    65%     1%     6%     4% |  8.1 (4.3)
+    Tavi             17%    50%     1%     4%    23% |  8.7 (2.7)
+    Heart of Ruin    31%    35%     3%     7%     6% | 16.2 (7.7)
+
+######## procless (5 team-games, rounds 1-500)
+  turns: walking 49%, hitting camp 21%, idle / waiting 13%, dead 7%, channel (recall/tribute) 5%, fighting champion 5%
+  recall starts per game 25
+  camp hits per game 614: basic attacks 84%, abilities 16%; on own half 66%, middle 32%, enemy half 2%
+  ability casts per game 247: on camps 40%, on champions 13%, other (self/ally/ground) 47%
+  out on the map: 3.7 champions in 2.7 clusters on average; split 3+ ways 56% of rounds
+  clears per game 19.8; per clear: median 15 rounds from first hit, helpers 1.8 (solo 46%)
+  time to clear by helpers: 1: 14 rounds (46), 2: 16 rounds (26), 3+: 15 rounds (27)
+  kill speed on groups of 1000+ health: median 64 health per round per helper, 113 per round in all (74 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Heart of Ruin    23%    44%    16%     5%     8% | 13.0 (4.8)
+    Vesper Vale      22%    41%    16%     8%     8% | 11.8 (1.7)
+    Ryth             15%    57%    10%     5%     9% |  7.9 (4.5)
+    Marcella         22%    57%    13%     3%     0% |  9.3 (6.6)
+    Vendetta         20%    47%    11%     3%    13% | 12.3 (3.7)
+
+######## willow best girl (5 team-games, rounds 1-500)
+  turns: walking 54%, hitting camp 17%, channel (recall/tribute) 12%, dead 11%, fighting champion 4%, idle / waiting 1%
+  recall starts per game 1754
+  camp hits per game 461: basic attacks 84%, abilities 16%; on own half 66%, middle 16%, enemy half 18%
+  ability casts per game 224: on camps 32%, on champions 17%, other (self/ally/ground) 51%
+  out on the map: 2.1 champions in 1.5 clusters on average; split 3+ ways 0% of rounds
+  clears per game 25.8; per clear: median 6 rounds from first hit, helpers 1.5 (solo 63%)
+  time to clear by helpers: 1: 4 rounds (81), 2: 8 rounds (33), 3+: 18 rounds (15)
+  kill speed on groups of 1000+ health: median 113 health per round per helper, 216 per round in all (53 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Prism            15%    55%     1%     3%    15% |  8.3 (5.0)
+    Vesper Vale      21%    49%     1%     6%     7% | 12.4 (0.8)
+    Heart of Ruin    24%    47%     1%     4%    10% | 14.6 (5.6)
+    Marcella         12%    64%     0%     6%     9% |  7.0 (3.0)
+    Willow           11%    59%     3%     2%    19% |  6.3 (0.9)
+
+######## prism best girl (5 team-games, rounds 1-500)
+  turns: walking 54%, hitting camp 21%, idle / waiting 9%, dead 7%, channel (recall/tribute) 5%, fighting champion 5%
+  recall starts per game 25
+  camp hits per game 559: basic attacks 84%, abilities 16%; on own half 86%, middle 13%, enemy half 2%
+  ability casts per game 238: on camps 38%, on champions 20%, other (self/ally/ground) 43%
+  out on the map: 3.7 champions in 2.1 clusters on average; split 3+ ways 26% of rounds
+  clears per game 26.4; per clear: median 6 rounds from first hit, helpers 1.9 (solo 42%)
+  time to clear by helpers: 1: 2 rounds (56), 2: 9 rounds (43), 3+: 21 rounds (33)
+  kill speed on groups of 1000+ health: median 82 health per round per helper, 194 per round in all (47 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Prism            22%    57%     7%     4%     7% | 11.2 (6.9)
+    Vesper Vale      26%    41%    10%     5%    12% | 10.6 (0.6)
+    Heart of Ruin    19%    58%    11%     4%     3% | 13.4 (4.2)
+    Marcella         15%    60%    10%     5%     4% |  8.7 (4.0)
+    Ryth             14%    59%     9%     6%     8% |  8.8 (3.7)
+    Vendetta         40%    50%     4%     0%     0% | 14.2 (8.0)
+
+######## ALL TOP TEAMS (30 team-games, rounds 1-500)
+  turns: walking 56%, hitting camp 20%, channel (recall/tribute) 7%, idle / waiting 7%, dead 7%, fighting champion 3%
+  recall starts per game 628
+  camp hits per game 576: basic attacks 84%, abilities 16%; on own half 77%, middle 19%, enemy half 4%
+  ability casts per game 246: on camps 36%, on champions 12%, other (self/ally/ground) 52%
+  out on the map: 4.0 champions in 2.5 clusters on average; split 3+ ways 44% of rounds
+  clears per game 23.0; per clear: median 9 rounds from first hit, helpers 1.9 (solo 48%)
+  time to clear by helpers: 1: 4 rounds (333), 2: 11 rounds (172), 3+: 16 rounds (184)
+  kill speed on groups of 1000+ health: median 68 health per round per helper, 157 per round in all (374 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Vesper Vale      24%    47%     8%     4%     7% | 11.8 (0.9)
+    Heart of Ruin    23%    52%     8%     4%     6% | 14.3 (5.5)
+    Marcella         18%    61%     6%     4%     3% |  8.3 (4.9)
+    Ryth             14%    62%     7%     4%     7% |  7.8 (4.4)
+    Vendetta         20%    55%     7%     3%     5% | 12.5 (3.9)
+    Prism            18%    57%     6%     3%     9% |  9.8 (6.5)
+    Varg             16%    60%     7%     1%    12% | 10.4 (4.2)
+    Cassi            18%    72%     4%     0%     4% |  7.0 (5.2)
+    Issac            19%    69%     4%     0%     4% | 11.1 (2.6)
+    Willow           13%    54%     8%     2%    18% |  5.4 (0.8)
+    Tavi             17%    54%     4%     4%    17% |  8.3 (2.5)
+    Ren              13%    64%    10%     0%     6% |  6.9 (3.0)
+    Stellar           4%    82%     8%     0%     0% |  4.0 (3.8)
+
+######## v31 (us) (15 team-games, rounds 1-500)
+  turns: walking 45%, dead 20%, idle / waiting 16%, hitting camp 13%, fighting champion 3%, channel (recall/tribute) 2%
+  recall starts per game 13
+  camp hits per game 370: basic attacks 84%, abilities 16%; on own half 58%, middle 35%, enemy half 6%
+  ability casts per game 120: on camps 51%, on champions 21%, other (self/ally/ground) 28%
+  out on the map: 3.5 champions in 2.5 clusters on average; split 3+ ways 47% of rounds
+  clears per game 19.5; per clear: median 8 rounds from first hit, helpers 1.6 (solo 57%)
+  time to clear by helpers: 1: 3 rounds (167), 2: 17 rounds (79), 3+: 18 rounds (47)
+  kill speed on groups of 1000+ health: median 59 health per round per helper, 112 per round in all (148 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Heart of Ruin    14%    38%    19%     3%    24% |  5.7 (4.0)
+    Vesper Vale      17%    44%    11%     4%    22% |  4.5 (0.7)
+    Ryth             13%    51%    17%     3%    13% |  7.1 (4.1)
+    Marcella         10%    47%    16%     3%    22% |  6.1 (3.1)
+    Vendetta         11%    50%    18%     2%    16% |  4.0 (2.1)
+
+######## v31's 1600-1650 opponents (15 team-games, rounds 1-500)
+  turns: walking 49%, hitting camp 16%, idle / waiting 14%, dead 13%, fighting champion 4%, channel (recall/tribute) 4%
+  recall starts per game 23
+  camp hits per game 477: basic attacks 83%, abilities 17%; on own half 67%, middle 26%, enemy half 6%
+  ability casts per game 209: on camps 39%, on champions 18%, other (self/ally/ground) 43%
+  out on the map: 3.7 champions in 2.6 clusters on average; split 3+ ways 48% of rounds
+  clears per game 17.7; per clear: median 10 rounds from first hit, helpers 1.8 (solo 57%)
+  time to clear by helpers: 1: 4 rounds (151), 2: 15 rounds (59), 3+: 16 rounds (55)
+  kill speed on groups of 1000+ health: median 61 health per round per helper, 113 per round in all (152 clears)
+  per champion (share of its turns): hitting camp / walking / idle / fighting / dead | casts per 100 turns (on camps)
+    Marcella         14%    54%    14%     6%     8% |  7.4 (4.0)
+    Vesper Vale      22%    44%    17%     3%    10% | 11.4 (1.9)
+    Vendetta         16%    49%    11%     3%    15% | 13.1 (4.1)
+    Ryth             17%    49%    10%     7%    13% |  8.5 (4.4)
+    Varg             19%    53%    13%     4%     7% |  8.1 (4.6)
+    Heart of Ruin    15%    43%    17%     1%    19% | 12.1 (4.7)
+    Cassi            10%    47%    12%     2%    27% |  3.2 (1.9)
+    Issac            10%    36%    23%     1%    27% |  8.2 (2.4)
+    Stellar          12%    56%    12%     5%    12% |  6.7 (3.5)
+    Tavi             15%    46%    12%    14%    12% | 10.0 (1.6)
