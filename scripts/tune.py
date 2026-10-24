@@ -3,7 +3,7 @@
 Each generation the optimiser (separable CMA-ES, no dependencies) proposes a
 batch of candidate settings. Every candidate, plus the unchanged defaults as
 a baseline, plays the same set of games: a few maps from the pool against
---opponents (default the idle bot, v22 and v27). Candidates resign at
+--opponents (default v22 and v27; zz-idle can be added). Candidates resign at
 --resign-round, because the opening decides games (HANDOVER.md) and a short
 game is ~4x faster.
 
@@ -14,9 +14,10 @@ game is ~4x faster.
 Fewer numbers means fewer candidates a generation, so more games each.
 
 A candidate's score is its farming relative to the baseline on the same
-games: gems collected by rounds 100, 200 and 300 and gems banked by the end,
-gold by rounds 100 and 300, minus a penalty for deaths. 0 means "as good as the defaults", +0.3
-means about 10% better across the board.
+games: gold earned and gems collected by rounds 100, 200 and 400, and gems
+banked by the end, minus a penalty for deaths that's as heavy as gold and
+gems together. 0 means "as good as the defaults"; +0.6 means about 10%
+better farming across the board, and -0.6 about 20% more deaths.
 
 Run it from your own terminal; it saves after every generation, so rerunning
 the same command resumes where it stopped:
@@ -78,7 +79,7 @@ SPACE = {
     "distance_weight":   ("int",   2,    20),
     "claim_bonus":       ("int",   0,    200),  # v28 has 88: 100 left it little room up
     "give_up_turns":     ("int",   8,    60),
-    "give_up_cooldown":  ("int",   10,   100),
+    "give_up_cooldown":  ("int",   10,   150),  # run3 ended at 99
     "threat_radius":     ("int",   2,    6),
     "hunt_radius":       ("int",   0,    12),
     "shop_gold":         ("int",   90,   450),
@@ -111,9 +112,20 @@ NAMES = FARMING
 # gold lead often came with no gem lead. gems100 and a heavier gold100 since
 # v21: v20 got bigger gem captures but started slowly (gold by round 100 120
 # against v19's 240 on the server), which these weights would have missed.
-WEIGHTS = {"gold100": 0.5, "gems100": 1.0, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
-DEATH_PENALTY = 0.5
-OPPONENTS = ["zz-idle", "v22", "v27"]
+# run3 (v28, these old weights, deaths 0.5 per death relative to all games,
+# zz-idle in a fifth of the games) moved the centre +0.23, but in 192 ab.py
+# games against v28 it was gems +3% (within noise), gold -8%, deaths +20%:
+# a 20% rise in deaths cost only ~0.1, gold after round 300 never counted,
+# and the idle games rewarded risky farming. Now gold and gems weigh 2.0
+# and 3.0 to round 400 (resign_round), and deaths are a ratio to the
+# baseline's like the rest, weighing 3.0: a death is 60 rounds of a
+# champion (~19% of our turns go to being dead) and hands the killer the
+# bag and 50 gold.
+WEIGHTS = {"gold100": 0.5, "gold200": 0.5, "gold400": 1.0,
+           "gems100": 0.5, "gems200": 1.0, "gems400": 1.5, "banked": 1.0}
+DEATH_PENALTY = 3.0
+OPPONENTS = ["v22", "v27"]
+METRICS = list(WEIGHTS) + ["deaths"]  # log.csv columns
 
 PARAM_LINE = re.compile(r"(inline constexpr [\w:]+ (\w+) = )([-\d.]+)(f?)(;)")
 
@@ -240,10 +252,10 @@ def metrics(stats_path, team):
             tl.setdefault(t["metric"], []).append(t["runs"])
     total = lambda metric, r: sum(at(runs, r) for runs in tl.get(metric, []))
     end = s["match"]["roundsCompleted"]
-    return {"gold100": total("earnedGold", 100), "gold150": total("earnedGold", 150),
+    return {"gold100": total("earnedGold", 100), "gold200": total("earnedGold", 200),
+            "gold400": total("earnedGold", 400),
             "gems100": total("collectedGems", 100), "gems200": total("collectedGems", 200),
-            "gold300": total("earnedGold", 300),
-            "gems300": total("collectedGems", 300), "banked": total("submittedGems", end),
+            "gems400": total("collectedGems", 400), "banked": total("submittedGems", end),
             "deaths": total("deaths", end), "won": s["match"]["outcome"] == team}
 
 
@@ -299,10 +311,10 @@ def score(games, baseline):
     pairs = [(g, b) for g, b in zip(games, baseline) if g and b]
     if not pairs:
         return float("-inf"), {}
-    sums = {k: sum(g[k] for g, _ in pairs) for k in list(WEIGHTS) + ["deaths"]}
-    base = {k: sum(b[k] for _, b in pairs) for k in list(WEIGHTS) + ["deaths"]}
+    sums = {k: sum(g[k] for g, _ in pairs) for k in METRICS}
+    base = {k: sum(b[k] for _, b in pairs) for k in METRICS}
     value = sum(w * (sums[k] / max(base[k], 1.0) - 1) for k, w in WEIGHTS.items())
-    value -= DEATH_PENALTY * (sums["deaths"] - base["deaths"]) / (base["deaths"] + len(pairs))
+    value -= DEATH_PENALTY * (sums["deaths"] / max(base["deaths"], 1.0) - 1)
     per_game = {k: round(v / len(pairs), 1) for k, v in sums.items()}
     return value, per_game
 
@@ -327,7 +339,7 @@ def tune(args):
         sys.exit(f"{run_dir} was started with --seed {saved.get('seed', 0)}; resume it with that seed")
     # ... and its own bot, numbers and opponents (runs before these options
     # existed tuned all numbers of v21 against zz-idle, v19 and v20).
-    setup = {"bot": args.bot, "params": args.params, "opponents": OPPONENTS}
+    setup = {"bot": args.bot, "params": args.params, "opponents": OPPONENTS, "score": 2}
     if saved and saved.get("setup", setup) != setup:
         sys.exit(f"{run_dir} was started with {saved['setup']}; resume it with those options")
     cma = SepCMA(to_unit(defaults), args.sigma, saved.get("cma"))
@@ -336,8 +348,7 @@ def tune(args):
     log_path = run_dir / "log.csv"
     if not log_path.exists():
         with log_path.open("w", newline="") as f:
-            csv.writer(f).writerow(["gen", "candidate", "score", "gold100", "gold150", "gems100", "gems200", "gold300", "gems300",
-                                    "banked", "deaths", "games"] + NAMES)
+            csv.writer(f).writerow(["gen", "candidate", "score"] + METRICS + ["games"] + NAMES)
 
     deadline = time.time() + args.hours * 3600
     print(f"Tuning {len(NAMES)} numbers, {cma.lam} candidates a generation, "
@@ -376,7 +387,7 @@ def tune(args):
                     s, m = float("-inf"), {}
                 scores.append(s if math.isfinite(s) else -10.0)
                 writer.writerow([cma.gen, name, round(s, 4)] + [m.get(k, "") for k in
-                                ["gold100", "gold150", "gems100", "gems200", "gold300", "gems300", "banked", "deaths"]]
+                                METRICS]
                                 + [sum(1 for g in results.get(name, []) if g)]
                                 + [candidates[name][n] for n in NAMES])
                 if math.isfinite(s) and s > best["score"]:

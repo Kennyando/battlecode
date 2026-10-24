@@ -393,3 +393,120 @@ error), none kept:
   batch can tell.
 - Not chasing when hurt lost a quarter of our kills: many kills are hurt
   champions finishing weakened enemies.
+
+# Tuning v28's farming numbers: run3, run4 and v31 (2026-10-24)
+
+`scripts/tune.py` now tunes v28's 16 farming numbers (camp choice, banking,
+ward interval, enemy avoidance) and `--export` turns a run into a bot;
+`scripts/ab.py` checks it against v28 over 192 paired local games (6 seeds
+x 8 maps x v22/v27 x both sides, to round 500).
+
+- **run3** (old score, zz-idle in a fifth of the games, 245 generations):
+  centre +0.23 on its own games. As v30 in ab.py: gems +10 +- 9, gold
+  -196 +- 74 (-8%), deaths +1.6 +- 0.3 (+20%). The old score charged ~0.1
+  for 20% more deaths, never counted gold after round 300, and the idle
+  games rewarded risky farming. Not submitted.
+- **New score** (`tune.py`, score 2): gold 2.0 and gems 3.0 by rounds
+  100/200/400, banked 1.0, deaths 3.0 as a ratio to the baseline's; no
+  zz-idle. It gives v30's A/B games -0.545.
+- **run4** (new score, 277 generations): centre about +0.58. Its biggest
+  moves: gold_weight 0.147 -> 0.003, gold_detour 2 -> 14, capture_stay
+  1 -> 4, effort_weight 15.7 -> 7.0, distance_weight 6 -> 8, claim_bonus
+  88 -> 44, max_claimants 4 -> 3, ward_interval 12 -> 21, danger_memory
+  15 -> 1, danger_penalty 108 -> 27.
+- **v31** is run4's centre with danger_memory kept at 15 (1 nearly ignores
+  sightings). ab.py against v28: deaths -0.9 +- 0.4 (-11%), gems banked
+  -26 +- 11, gold +92 +- 103, gems collected -10 +- 10, monster damage
+  +11%. Of the banked gap, ~4 gems are still carried at round 500 and
+  ~12 more are lost on death (+12 +- 3). With danger_memory 1 deaths were
+  -0.4. v32 (v31 with capture_stay back to 1) was worse on everything
+  (banked -42, lost +17, deaths +0.8), so capture_stay 4 helps as part of
+  run4's set.
+
+## v31's batch
+
+v31 went 75-175 (30%), no errored games, against v28's 67-183 (27%):
+within the +-3 points a batch varies. Data: `v31-1600-groups.tsv`,
+`v31-1600-unranked.json`, `v31-1600-report.txt`.
+
+| | v31 | v28 |
+|---|---|---|
+| camp clears per game per 100 rounds, 0-200 (them) | 4.8 (4.0) | 4.2 (3.7) |
+| camp clears, 200-500 (them) | 4.1 (4.3) | 3.3 (4.1) |
+| own-half utilisation after 200 (them) | 19% (20%) | 15% (19%) |
+| a respawned group waits for its next clear, 0-200 (them) | 56 (48) rounds | 71 (48) |
+| median gold by 200, us/them | 563/694 | 507/630 |
+| median gems by 200, us/them | 60/73 | 66/72 |
+| tributes per game (them) | 5.0 (8.5) | 4.7 (8.3) |
+| first tribute / first emblem per champion | 369 / 289 | 406 / 333 |
+| deaths to champions per game | 5.71 | 5.74 |
+| gems lost per death | 5.4 | 4.9 |
+
+Farming moved the right way: after round 200 we now clear about as many
+groups as the opponent, and Vesper Vale earns 88 gold per 100 rounds
+(v28: 69). But gems by round 200 fell; gold_detour 14 makes gold-only
+groups easy detours, which may explain gold up and gems down (not checked
+clear by clear). Deaths didn't move on the server (locally -11%), and kills
+traded back are still 5%. The opponents also farmed ~10% more gold than in v28's
+batch, so part of the comparison is the opponents.
+
+# The top 20's drafts and builds (800 ranked games, 2026-10-24)
+
+`scripts/scrape_drafts.py --top 20 --matches 40` (`meta/drafts-20261024-1427.json`),
+`scripts/builds.py` (`top20-builds-20261024.txt`, against v31's batch).
+
+- Drafts: their most common line-ups by team size are ours for 5 picks
+  (HoR, Marcella, Ryth, Vendetta, Vesper Vale, 37%) and 4 picks (no
+  Vendetta, 34%); for 3 picks theirs is HoR + Marcella + Vesper Vale (35%),
+  ours HoR + Ryth + Vesper Vale. Tavi is up to 23% of drafts (+9).
+- Builds: Vesper Vale, Ryth and Vendetta open as ours. Per emblem slot,
+  their most common Marcella (Treasure Focus > Durability Health > Bruiser
+  Focus) and a top-3 Heart of Ruin are ours too; Health-first openings are
+  close behind. The difference is volume: by round 500 their Vesper Vale
+  has 4.9 emblems to our 2.1, and they buy several shards at a time.
+
+# How the top teams farm, turn by turn (30 replays, 2026-10-24)
+
+`scripts/replay_trace/` reads server replays through the visualiser's
+engine (positions every round, every move, attack and cast). Games:
+Intercontinental Fish vs Univardisty of Shingtonwash, Mite vs procless,
+willow best girl vs prism best girl (15 games, both sides), and 15 of
+v31's batch games on similar maps (`replay-trace-20261024/`). Rounds 1-500.
+
+| share of champion turns | top 20 | v31 | v31's opponents |
+|---|---|---|---|
+| hitting camps | 20% | 13% | 16% |
+| walking | 56% | 45% | 49% |
+| idle / waiting | 7% | 16% | 14% |
+| dead | 7% | 20% | 13% |
+
+- Splitting is the same: ~4 champions out in 2.5 clusters, split 3+ ways
+  44-47% of rounds, about half of clears solo.
+- They farm their own half: 77% of camp hits (v31 58%; middle 19% / 35%).
+- They kill camps ~15% faster per champion (68 health per round per
+  helper against 59) and clear 23 groups a game to our 19.5.
+- They dash to travel. Casts per 100 turns alive: Vesper Vale's dash 7.1
+  (ours 1.1), Vendetta's 7.8 (0.6), 81-82% of them away from enemies and
+  camp fights; Heart of Ruin's 9.8 (4.2), 53% travel (ours 82% onto camps).
+  Overall they cast 246 abilities a game, we 120.
+- Mite and willow best girl start a recall on most turns and still act.
+
+## Travel dashes: v33 and v34 (not kept)
+
+ab.py, 192 games each against v31 (difference per game):
+
+| | v33 (dash when ready) | v34 (only with no enemy in sight) |
+|---|---|---|
+| gems collected | +29 +- 9 | +23 +- 10 |
+| gems banked | +21 +- 10 | +16 +- 11 |
+| gold | +169 +- 88 | +126 +- 79 |
+| deaths | +1.3 +- 0.3 (+18%) | +0.9 +- 0.3 (+12.5%) |
+| deaths to champions per game (v31 5.8) | 7.4 | 6.7 |
+| tune.py score | -0.03 | -0.06 |
+
+Both farm more and die more; neither beats v31 once deaths count. v34
+never dashes with an enemy in view and still dies more, so the dash being
+on cooldown in a fight is only part of it (arriving at contested camps
+sooner is a guess, not checked). v33 and v34 also stop scout_ward acting
+on a turn a tribute or recall starts (engine error 35, 4 a game with
+dashes).
