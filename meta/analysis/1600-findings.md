@@ -393,3 +393,59 @@ error), none kept:
   batch can tell.
 - Not chasing when hurt lost a quarter of our kills: many kills are hurt
   champions finishing weakened enemies.
+
+# Tuning v28's farming numbers: run3, run4 and v31 (2026-10-24)
+
+`scripts/tune.py` now tunes v28's 16 farming numbers (camp choice, banking,
+ward interval, enemy avoidance) and `--export` turns a run into a bot;
+`scripts/ab.py` checks it against v28 over 192 paired local games (6 seeds
+x 8 maps x v22/v27 x both sides, to round 500).
+
+- **run3** (old score, zz-idle in a fifth of the games, 245 generations):
+  centre +0.23 on its own games. As v30 in ab.py: gems +10 +- 9, gold
+  -196 +- 74 (-8%), deaths +1.6 +- 0.3 (+20%). The old score charged ~0.1
+  for 20% more deaths, never counted gold after round 300, and the idle
+  games rewarded risky farming. Not submitted.
+- **New score** (`tune.py`, score 2): gold 2.0 and gems 3.0 by rounds
+  100/200/400, banked 1.0, deaths 3.0 as a ratio to the baseline's; no
+  zz-idle. It gives v30's A/B games -0.545.
+- **run4** (new score, 277 generations): centre about +0.58. Its biggest
+  moves: gold_weight 0.147 -> 0.003, gold_detour 2 -> 14, capture_stay
+  1 -> 4, effort_weight 15.7 -> 7.0, distance_weight 6 -> 8, claim_bonus
+  88 -> 44, max_claimants 4 -> 3, ward_interval 12 -> 21, danger_memory
+  15 -> 1, danger_penalty 108 -> 27.
+- **v31** is run4's centre with danger_memory kept at 15 (1 nearly ignores
+  sightings). ab.py against v28: deaths -0.9 +- 0.4 (-11%), gems banked
+  -26 +- 11, gold +92 +- 103, gems collected -10 +- 10, monster damage
+  +11%. Of the banked gap, ~4 gems are still carried at round 500 and
+  ~12 more are lost on death (+12 +- 3). With danger_memory 1 deaths were
+  -0.4. v32 (v31 with capture_stay back to 1) was worse on everything
+  (banked -42, lost +17, deaths +0.8), so capture_stay 4 helps as part of
+  run4's set.
+
+## v31's batch
+
+v31 went 75-175 (30%), no errored games, against v28's 67-183 (27%):
+within the +-3 points a batch varies. Data: `v31-1600-groups.tsv`,
+`v31-1600-unranked.json`, `v31-1600-report.txt`.
+
+| | v31 | v28 |
+|---|---|---|
+| camp clears per game per 100 rounds, 0-200 (them) | 4.8 (4.0) | 4.2 (3.7) |
+| camp clears, 200-500 (them) | 4.1 (4.3) | 3.3 (4.1) |
+| own-half utilisation after 200 (them) | 19% (20%) | 15% (19%) |
+| a respawned group waits for its next clear, 0-200 (them) | 56 (48) rounds | 71 (48) |
+| median gold by 200, us/them | 563/694 | 507/630 |
+| median gems by 200, us/them | 60/73 | 66/72 |
+| tributes per game (them) | 5.0 (8.5) | 4.7 (8.3) |
+| first tribute / first emblem per champion | 369 / 289 | 406 / 333 |
+| deaths to champions per game | 5.71 | 5.74 |
+| gems lost per death | 5.4 | 4.9 |
+
+Farming moved the right way: after round 200 we now clear about as many
+groups as the opponent, and Vesper Vale earns 88 gold per 100 rounds
+(v28: 69). But gems by round 200 fell; gold_detour 14 makes gold-only
+groups easy detours, which may explain gold up and gems down (not checked
+clear by clear). Deaths didn't move on the server (locally -11%), and kills
+traded back are still 5%. The opponents also farmed ~10% more gold than in v28's
+batch, so part of the comparison is the opponents.
