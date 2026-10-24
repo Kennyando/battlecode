@@ -534,5 +534,25 @@ who's here 32%, an enemy seen near it 12%, takeable but not hit 10%.
 Waiting turns in the same 6 games: 371 (-18%). ab.py, 192 games against
 v31: gold +118 +- 72, gems +1.7 +- 7.6, banked +0.5 +- 8.8, deaths
 +0.2 +- 0.3 (tune.py score -0.12, from deaths +4%): even locally, where
-waiting is ~5% of turns. Server batch `v35-1600-groups.tsv`, queued
-2026-10-25.
+waiting is ~5% of turns.
+
+## v35's batch
+
+v35 went 70-180 (28%), no errored games: between v28's 27% and v31's 30%,
+within a batch's +-3 points. Data: `v35-1600-groups.tsv`,
+`v35-1600-unranked.json`, `v35-1600-report.txt`.
+
+| | v35 | v31 |
+|---|---|---|
+| median gold by 50 / 200, us/them | 146/130, 582/720 | 106/120, 563/694 |
+| median gems by 50 / 200, us/them | 14/8, 53/68 | 12/8, 60/73 |
+| clears per 100 rounds, 0-200 / 200-500 | 5.0 / 4.0 | 4.8 / 4.1 |
+| own-half utilisation, 0-200 / 200-500 | 25% / 19% | 22% / 19% |
+| a respawned group waits for its next clear, 0-200 | 49 rounds | 56 |
+| deaths to champions per game | 5.85 | 5.71 |
+| tributes per game, first tribute | 4.9, round 369 | 5.0, round 371 |
+
+The opening is quicker (gold by round 50 +38%, more of our half farmed in
+rounds 0-200, respawned groups re-cleared 7 rounds sooner), but it fades:
+gems by round 200 are lower, rounds 200-500 are unchanged, and deaths and
+banking are the same. Not better than v31.
