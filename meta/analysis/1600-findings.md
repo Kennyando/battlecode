@@ -510,3 +510,29 @@ on cooldown in a fight is only part of it (arriving at contested camps
 sooner is a guess, not checked). v33 and v34 also stop scout_ward acting
 on a turn a tribute or recall starts (engine error 35, 4 a game with
 dashes).
+
+# v35 (v31 starting camps early, waiting beside respawns) (2026-10-25)
+
+In the 15 traced server games v31's champions stood idle next to a live
+camp on 9.6% of their turns (top 20 teams: 1.0%) and next to a dead one
+on 7.9% (3.5%). A log of why each waiting turn waited, 6 local games
+against v27, 451 turns: no live monster at the group 46%, too strong for
+who's here 32%, an enemy seen near it 12%, takeable but not hit 10%.
+
+- **Start first**: a champion that claims a group starts it before the
+  rest arrive if enough champions claim it and those already there can
+  take the monsters' hits for start_ahead_turns (10) rounds (can_take).
+- **Don't block respawns**: an occupied spawn tile delays a group's
+  respawn, and v31 waited on the tiles of respawning groups until
+  give_up_turns ran out. v35 waits next to a group the game reports as
+  respawning. (A first version also kept off defeated groups whose reward
+  was still to capture, which needs standing on them: waiting turns rose
+  to 2,819.)
+- Also stops scout_ward acting on a turn a tribute or recall starts
+  (engine error 35, as in v33).
+
+Waiting turns in the same 6 games: 371 (-18%). ab.py, 192 games against
+v31: gold +118 +- 72, gems +1.7 +- 7.6, banked +0.5 +- 8.8, deaths
++0.2 +- 0.3 (tune.py score -0.12, from deaths +4%): even locally, where
+waiting is ~5% of turns. Server batch `v35-1600-groups.tsv`, queued
+2026-10-25.
