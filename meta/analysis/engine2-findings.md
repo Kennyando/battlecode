@@ -115,7 +115,7 @@ No bot faults. Fuel-outs about the same as v21. Champions still lose their
 first 2 turns: `camp_targets()` spends ~290k fuel on round 1 (about 50 SDK
 calls of 3-8k each), and the champion is suspended until it finishes.
 
-## Next steps
+## Earlier next steps (superseded below)
 
 1. **Altar breach** for 02guardians / 02the-pack / 01boss_battle (gold mode
    only wins the tiebreak; opponents who break through win on gems): when no altar is reachable,
@@ -217,5 +217,28 @@ v38 (restored as version 35) replayed the same 38 groups (`v38-paired-groups.tsv
 | v21 | 55 | 36 / 19 | 9 / 6 / 40 | 0 |
 
 Of the games only one of them won, v38 beat the v22 branch 28-15. So the
-fixes belong on v38, which is what v41/v42 are. v42 (version 36) is
-replaying the same groups next (`v42-paired-groups.tsv`).
+fixes belong on v38, which is what v41/v42 are.
+
+## v42 beats v38 on the server
+
+v42 (version 36) replayed the same 38 groups (`v42-paired-groups.tsv`,
+`v42-paired.json`). On the identical 190 games:
+
+| | wins | vs 1470-1560 / 1560-1660 | 3 / 4 / 5 picks | walled-altar maps |
+|---|---|---|---|---|
+| **v42** | **83** | 54 / 29 | 14 / 14 / 55 | 6 |
+| v38 | 76 | 51 / 25 | 14 / 10 / 52 | 2 |
+
+Of the games only one of them won, v42 won 25 and v38 18. On the walled
+maps v42 won 3 gold tiebreaks v38 lost and one 02the-pack game on gems. No
+bot faults. **v42 is the submitted bot (version 36).**
+
+## Next steps
+
+1. **Monolith breach** for 02guardians and 01boss_battle: gold mode wins the
+   gold tiebreak, but opponents who kill the monolith next to the altar win
+   on gems.
+2. **3-champion games**: still 14/33 for both v42 and v38; we lose fights
+   2:1 there. Paired-test `draft_mode = 1` (top-10 drafts with Vendetta).
+3. **Opening fuel**: champions lose their first 2 turns to `camp_targets()`
+   (~290k fuel); it could be computed in the draft and passed in draft memory.
