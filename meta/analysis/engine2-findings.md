@@ -205,5 +205,17 @@ stay in gold mode.
 Alone on 02the-pack: v41 banks 0 gems, v42 964 by round 1076. Against v41
 and v38 there, both sides: 4/4, all by reaching ~1000 gems.
 
-A paired server test of v42 against v38 is next (`v38-paired-groups.tsv`
-holds v38's rerun of the same 38 groups).
+## Paired server results: v38 is the strongest base
+
+v38 (restored as version 35) replayed the same 38 groups (`v38-paired-groups.tsv`,
+`v38-paired.json`). On the identical 190 games:
+
+| | wins | vs 1470-1560 / 1560-1660 | 3 / 4 / 5 picks | walled-altar maps |
+|---|---|---|---|---|
+| **v38** | **76** | 51 / 25 | 14 / 10 / 52 | 2 |
+| v22 (branch) | 63 | 41 / 22 | 12 / 12 / 39 | 5 |
+| v21 | 55 | 36 / 19 | 9 / 6 / 40 | 0 |
+
+Of the games only one of them won, v38 beat the v22 branch 28-15. So the
+fixes belong on v38, which is what v41/v42 are. v42 (version 36) is
+replaying the same groups next (`v42-paired-groups.tsv`).
