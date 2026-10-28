@@ -123,3 +123,44 @@ calls of 3-8k each), and the champion is suspended until it finishes.
    champions move on round 1.
 4. Unranked games for v22 against the v10/v21 opponent lists, judged by gems
    at rounds 100-300.
+
+## v22 on the server (190 unranked games, 2026-10-28)
+
+Submitted as version 32; 38 groups (`v22-groups.tsv`, results in
+`v22-unranked.json`) against teams rated 1470-1660, sides alternated.
+**63-127 (33%).** Against v21's ranked games over the same days:
+
+| | v22 unranked | v21 ranked |
+|---|---|---|
+| vs 1470-1560 | 41/95 (43%) | 641/1250 (51%) |
+| vs 1560-1660 | 22/95 (23%) | 80/210 (38%) |
+| 3 / 4 / 5 picks | 36% / 23% / 37% | 36% / 48% / 54% |
+| walled-altar maps | 5/9 | 22/69 |
+
+In 4-5 pick games (157 v22 summaries, 100 v21) v22 farms slower from the
+start: gold by 100/300/600 200/684/1421 against 259/900/1950, gems by 100
+27 against 36, captures by 600 22 against 32, champion deaths by 600 7
+against 4. Fuel-outs and bot faults are the same. The gap is there before
+any emblem, so it's the movement/claim changes interacting with opponents,
+which mirror games against v21 didn't show. Different opponents and maps,
+so a paired rerun of v21 against the same groups (`--source-group`, same
+maps and sides) is the next test.
+
+## Paired rerun: v22 is better than v21 after all
+
+v21 (resubmitted as version 33) replayed the same 38 groups with
+`--source-group` (same opponent bot versions), the same maps and the same
+sides (`v21-paired-groups.tsv`, `v21-paired.json`):
+
+| 190 identical games | v22 | v21 |
+|---|---|---|
+| wins | **63** | 55 |
+| vs 1470-1560 / 1560-1660 | 41 / 22 | 36 / 19 |
+| 3 / 4 / 5 picks | 12 / 12 / 39 | 9 / 6 / 40 |
+| walled-altar maps | 5 | 0 |
+
+Of the games only one of them won, v22 won 25 and v21 17 (sign test
+p ~ 0.28, so not conclusive on its own). The "worse than v21" table above
+compared v22 against different, weaker opponents in v21's ranked games:
+the test teams were stronger. **Only paired reruns are a fair comparison.**
+The farming gap in the summaries is the opponents' strength, not v22.
