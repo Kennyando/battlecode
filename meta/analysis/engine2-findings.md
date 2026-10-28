@@ -191,5 +191,19 @@ Local, engine 2.0:
 
 Against v38 on all 70 maps, both sides: **80/140**. Fuel-outs are higher
 (~25 a game), mostly on gold-mode maps where it farms and shops far more.
-A paired server test against v38 is next (`v38-paired-groups.tsv` holds
-v38's rerun of the same 38 groups).
+## v42 = v41 plus teleport banking
+
+On 02the-pack the only altar sits inside a 48-wolf ring two tiles thick,
+with open tiles next to the altar. A teleport crystal (10 gold, 3 tiles,
+ignores terrain, 3-turn channel) from just outside lands inside. The draft
+finds the launch tile nearest our spawn and passes it in draft memory bytes
+1-5 (flag 4 in byte 0; gold mode is then off). Champions carry a crystal,
+bank bags of 40+ by teleporting in, and recall home after tributing.
+02guardians and 01boss_battle have no open tile next to the altar, so they
+stay in gold mode.
+
+Alone on 02the-pack: v41 banks 0 gems, v42 964 by round 1076. Against v41
+and v38 there, both sides: 4/4, all by reaching ~1000 gems.
+
+A paired server test of v42 against v38 is next (`v38-paired-groups.tsv`
+holds v38's rerun of the same 38 groups).
