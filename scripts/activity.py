@@ -1,13 +1,13 @@
 """Where our champions' turns go: play local games with the bot's activity log on.
 
-Copies a bot (default bots/v21) to bots/tune-activity with activity_log = 1
+Copies a bot (default bots/v22) to bots/tune-activity with activity_log = 1
 and resign_round set, plays it on a few maps against each opponent from both
 sides, and reads the "ACT" lines it prints every 100 rounds. Prints, per
 100-round window, the share of all champion turns spent on each activity,
 and a per-map summary. The copy is gitignored and the bot itself is not
 changed; activity_log only adds counting, so the games play as they would.
 
-    python scripts/activity.py                          # v21 vs v19 and v20, 8 maps, to round 500
+    python scripts/activity.py                          # v22 vs v20 and v21, 8 maps, to round 500
     python scripts/activity.py --bot v21 --opponents v19 --rounds 300 --maps 00lanes 01hooks
     python scripts/activity.py --reuse                  # re-read the last games without replaying
 
@@ -108,8 +108,8 @@ def read_counts(bundle, side):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--bot", default="v21")
-    parser.add_argument("--opponents", nargs="+", default=["v19", "v20"])
+    parser.add_argument("--bot", default="v22")
+    parser.add_argument("--opponents", nargs="+", default=["v20", "v21"])
     parser.add_argument("--maps", nargs="+", default=DEFAULT_MAPS)
     parser.add_argument("--rounds", type=int, default=500, help="our bot resigns here")
     parser.add_argument("--jobs", type=int, default=4)

@@ -1,9 +1,9 @@
-"""Tune the bot's numbers (bots/v21/src/params.h) by playing local games.
+"""Tune the bot's numbers (bots/v22/src/params.h) by playing local games.
 
 Each generation the optimiser (separable CMA-ES, no dependencies) proposes a
 batch of candidate settings. Every candidate, plus the unchanged defaults as
 a baseline, plays the same set of games: a few maps from the pool against
-the idle bot, v19 and v20. Candidates resign at --resign-round, because the
+the idle bot, v20 and v21. Candidates resign at --resign-round, because the
 opening decides games (HANDOVER.md) and a short game is ~4x faster.
 
 A candidate's score is its farming relative to the baseline on the same
@@ -41,7 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOTS = ROOT / "bots"
-TEMPLATE = BOTS / "v21"
+TEMPLATE = BOTS / "v22"
 PARAMS_FILE = Path("src") / "params.h"
 
 # name: (kind, low, high). Defaults come from the template's params.h.
@@ -87,7 +87,7 @@ NAMES = list(SPACE)
 # against v19's 240 on the server), which these weights would have missed.
 WEIGHTS = {"gold100": 0.5, "gems100": 1.0, "gold300": 0.25, "gems200": 1.0, "gems300": 1.0, "banked": 1.5}
 DEATH_PENALTY = 0.5
-OPPONENTS = ["zz-idle", "v19", "v20"]
+OPPONENTS = ["zz-idle", "v20", "v21"]
 
 PARAM_LINE = re.compile(r"(inline constexpr [\w:]+ (\w+) = )([-\d.]+)(f?)(;)")
 
