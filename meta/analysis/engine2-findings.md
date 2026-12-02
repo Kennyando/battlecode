@@ -233,9 +233,69 @@ Of the games only one of them won, v42 won 25 and v38 18. On the walled
 maps v42 won 3 gold tiebreaks v38 lost and one 02the-pack game on gems. No
 bot faults. **v42 is the submitted bot (version 36).**
 
+## v43: the top 10's drafts lose (paired)
+
+v43 is v42 with `draft_mode = 1` (Vesper Vale, Heart of Ruin, Vendetta for
+3 picks; Vesper, Vendetta, HoR, Marcella for 4; the same five champions in
+a different order for 5). Version 37, the same 38 groups
+(`v43-paired-groups.tsv`, `v43-paired.json`):
+
+| | wins | 3 / 4 / 5 picks |
+|---|---|---|
+| v43 | 65 | 13 / 10 / 42 |
+| **v42** | **83** | 14 / 14 / 55 |
+
+Of the games only one of them won, v42 won 32 and v43 14. Even 5-pick games
+dropped (55 to 42) with the same five champions, so **pick order alone
+matters** (turn order, claim slots). Copying the top teams' drafts doesn't
+transfer to our bot. v42 was resubmitted (version 38).
+
+## v44 = v42 plus a monolith breach
+
+On 02guardians and 01boss_battle the altar's only open neighbour is a
+monolith tile (20,000 health, 200 damage a turn). From `breach_round`
+(500) v44's champions claim that monolith, wait just outside its reach
+until every live teammate is within `breach_gather` (7) tiles, then attack
+together. While its reward waits they capture it (200 gems); while it's
+dead or respawning the altar is open, so gold mode is off and they bank
+normally. Any tribute beats a 0-0 gold tiebreak, since gems are checked
+first.
+
+A first try without gathering (champions in one at a time from round 400)
+killed it by round ~1000 after 32-41 deaths. With gathering, locally:
+
+| | alone vs zz-idle | vs v42, both sides |
+|---|---|---|
+| 02guardians | 989 gems banked, 17 deaths | 2/2, 400 gems each |
+| 01boss_battle | 897 by round 1037, 7 deaths | 2/2, ~970 gems each |
+
+Elsewhere v44 plays the same games as v42.
+
+### On the server: no better than v42
+
+10 groups against the first 10 paired opponents, each 02guardians,
+01boss_battle, 02the_pack, 00contest and 00ambush with sides alternated:
+v44 (version 39) first, then v42 (version 40) replaying them with
+`--source-group` (`v44-walled*.{tsv,json}`, `v42-walled*.{tsv,json}`).
+
+| | v44 | v42 |
+|---|---|---|
+| 01boss_battle | **8/10** | 6/10 |
+| 02guardians | 5/10 | **7/10** |
+| 02the_pack, 00contest, 00ambush (identical code) | 24/30 | 24/30 |
+
+The control maps came out identical, so the pairing holds. On the two
+monolith maps it's 13/20 each. Breaking through opens the altar for both
+teams (the freed tile is reachable from either side on both maps):
+against v42, which stays in gold mode, opponents mostly scored 0; against
+v44 they tributed through our opening (e.g. 230-459 and 200-203 gem
+tiebreaks lost on 02guardians). **v42 stays the submitted bot** (version
+40). A breach would need to hold the freed tile so only we can use it.
+
 ## Next steps
 
-1. **Monolith breach** for 02guardians and 01boss_battle: gold mode wins the
+1. **Monolith breach**: v44 above; only worth retrying if the freed tile
+   can be held so opponents can't tribute through it. for 02guardians and 01boss_battle: gold mode wins the
    gold tiebreak, but opponents who kill the monolith next to the altar win
    on gems.
 2. **3-champion games**: still 14/33 for both v42 and v38; we lose fights
